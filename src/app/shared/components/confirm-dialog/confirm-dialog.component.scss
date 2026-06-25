@@ -1,0 +1,49 @@
+@import '../../../../styles/wise-tokens';
+@import '../../../../styles/typography';
+
+.confirm-dialog {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-xl;
+
+  &__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba($color-ink, 0.45);
+  }
+
+  &__panel {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    background: $color-canvas;
+    border-radius: $radius-xl;
+    padding: $spacing-2xl;
+    box-shadow: $shadow-soft;
+  }
+
+  &__title {
+    @include text-body-md-strong;
+    font-size: 20px;
+    margin: 0 0 $spacing-md;
+    color: $color-ink;
+  }
+
+  &__message {
+    @include text-body-sm;
+    margin: 0 0 $spacing-2xl;
+    color: $color-body;
+    line-height: 1.6;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: $spacing-md;
+    flex-wrap: wrap;
+  }
+}

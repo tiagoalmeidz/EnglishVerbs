@@ -1,0 +1,32 @@
+@import '../../../../styles/wise-tokens';
+@import '../../../../styles/typography';
+
+.evm-badge {
+  @include text-body-sm-strong;
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-xs;
+  padding: $spacing-xs $spacing-md;
+  border-radius: $radius-pill;
+  white-space: nowrap;
+
+  &--positive {
+    background-color: $color-primary-pale;
+    color: $color-positive-deep;
+  }
+
+  &--negative {
+    background-color: $color-negative-bg;
+    color: $color-canvas;
+  }
+
+  &--warning {
+    background-color: $color-warning;
+    color: $color-warning-content;
+  }
+
+  &--neutral {
+    background-color: $color-canvas-soft;
+    color: $color-body;
+  }
+}

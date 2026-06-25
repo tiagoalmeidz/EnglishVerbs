@@ -1,0 +1,220 @@
+{
+  "lessons": [
+    {
+      "id": "present-progressive-01",
+      "moduleId": "present-progressive",
+      "title": "Introdução ao Present Progressive",
+      "order": 1,
+      "explanation": "O Present Progressive (Present Continuous) descreve ações acontecendo agora ou temporárias.",
+      "structure": "Subject + am/is/are + verb-ing",
+      "examples": [
+        {
+          "en": "I am studying now.",
+          "pt": "Estou estudando agora."
+        },
+        {
+          "en": "She is working.",
+          "pt": "Ela está trabalhando."
+        }
+      ],
+      "commonMistakes": [
+        "Use para ações em progresso, não hábitos.",
+        "Always + -ing é raro (exceto crítica)."
+      ]
+    },
+    {
+      "id": "present-progressive-02",
+      "moduleId": "present-progressive",
+      "title": "Forma afirmativa",
+      "order": 2,
+      "explanation": "Am/is/are + verbo com -ing. He/She/It usa is + -ing.",
+      "structure": "I am + -ing | He/She/It is + -ing | You/We/They are + -ing",
+      "examples": [
+        {
+          "en": "They are playing.",
+          "pt": "Eles estão jogando."
+        },
+        {
+          "en": "He is reading.",
+          "pt": "Ele está lendo."
+        }
+      ],
+      "commonMistakes": [
+        "Não esqueça o to be antes do -ing.",
+        "Play → playing (não playying)."
+      ]
+    },
+    {
+      "id": "present-progressive-03",
+      "moduleId": "present-progressive",
+      "title": "Forma negativa",
+      "order": 3,
+      "explanation": "Am not / isn't / aren't + verb-ing.",
+      "structure": "Subject + am/is/are + not + verb-ing",
+      "examples": [
+        {
+          "en": "I am not sleeping.",
+          "pt": "Não estou dormindo."
+        },
+        {
+          "en": "She isn't listening.",
+          "pt": "Ela não está ouvindo."
+        }
+      ],
+      "commonMistakes": [
+        "Isn't studying (não isn't study).",
+        "Am not (I nunca usa isn't)."
+      ]
+    },
+    {
+      "id": "present-progressive-04",
+      "moduleId": "present-progressive",
+      "title": "Forma interrogativa",
+      "order": 4,
+      "explanation": "Am/Is/Are + subject + verb-ing?",
+      "structure": "Am/Is/Are + subject + verb-ing?",
+      "examples": [
+        {
+          "en": "Are you listening?",
+          "pt": "Você está ouvindo?"
+        },
+        {
+          "en": "Is he coming?",
+          "pt": "Ele está vindo?"
+        }
+      ],
+      "commonMistakes": [
+        "Do/Does NÃO se usa com -ing.",
+        "Is she working? (não Does she working?)."
+      ]
+    },
+    {
+      "id": "present-progressive-05",
+      "moduleId": "present-progressive",
+      "title": "Ações agora",
+      "order": 5,
+      "explanation": "Com now, at the moment, right now indicamos ação em curso.",
+      "structure": "Subject + am/is/are + verb-ing + now",
+      "examples": [
+        {
+          "en": "I am eating right now.",
+          "pt": "Estou comendo agora."
+        },
+        {
+          "en": "Look! It is raining.",
+          "pt": "Olha! Está chovendo."
+        }
+      ],
+      "commonMistakes": [
+        "Now/at the moment reforçam o sentido.",
+        "Simple Present para hábitos, não agora."
+      ]
+    },
+    {
+      "id": "present-progressive-06",
+      "moduleId": "present-progressive",
+      "title": "Situações temporárias",
+      "order": 6,
+      "explanation": "Ações que duram um período, mas não são permanentes.",
+      "structure": "Subject + am/is/are + verb-ing (temporary)",
+      "examples": [
+        {
+          "en": "She is staying with us this week.",
+          "pt": "Ela está ficando conosco esta semana."
+        },
+        {
+          "en": "I am learning to drive.",
+          "pt": "Estou aprendendo a dirigir."
+        }
+      ],
+      "commonMistakes": [
+        "Temporário vs permanente.",
+        "This week/this month indicam temporariedade."
+      ]
+    },
+    {
+      "id": "present-progressive-07",
+      "moduleId": "present-progressive",
+      "title": "Regras de -ing",
+      "order": 7,
+      "explanation": "Verbos terminados em -e: remove e + ing. Consoante+vogal+consoante: dobra última.",
+      "structure": "write → writing | run → running | swim → swimming",
+      "examples": [
+        {
+          "en": "He is writing an email.",
+          "pt": "Ele está escrevendo um e-mail."
+        },
+        {
+          "en": "They are running.",
+          "pt": "Eles estão correndo."
+        }
+      ],
+      "commonMistakes": [
+        "Come → coming (não comeing).",
+        "Lie → lying (y→i+ing)."
+      ]
+    },
+    {
+      "id": "present-progressive-08",
+      "moduleId": "present-progressive",
+      "title": "Planos futuros próximos",
+      "order": 8,
+      "explanation": "Present Progressive pode indicar planos já combinados.",
+      "structure": "Subject + am/is/are + verb-ing (future arrangement)",
+      "examples": [
+        {
+          "en": "I am meeting John tomorrow.",
+          "pt": "Vou encontrar John amanhã."
+        },
+        {
+          "en": "We are leaving at 8.",
+          "pt": "Vamos sair às 8."
+        }
+      ],
+      "commonMistakes": [
+        "Plano fixo vs will espontâneo.",
+        "Tomorrow com -ing = plano."
+      ]
+    },
+    {
+      "id": "present-progressive-09",
+      "moduleId": "present-progressive",
+      "title": "Simple Present vs Present Progressive",
+      "order": 9,
+      "explanation": "Hábito (Simple) vs agora (Progressive). Stative verbs não usam -ing.",
+      "structure": "Habit: I work | Now: I am working | Stative: I know",
+      "examples": [
+        {
+          "en": "I work every day, but today I am resting.",
+          "pt": "Trabalho todo dia, mas hoje estou descansando."
+        }
+      ],
+      "commonMistakes": [
+        "Know, like, want → Simple Present.",
+        "Ação em progresso → -ing."
+      ]
+    },
+    {
+      "id": "present-progressive-10",
+      "moduleId": "present-progressive",
+      "title": "Revisão do Present Progressive",
+      "order": 10,
+      "explanation": "Consolide am/is/are + -ing, negativa, interrogativa e usos.",
+      "structure": "Am/Is/Are + (not) + verb-ing",
+      "examples": [
+        {
+          "en": "Are they watching TV now?",
+          "pt": "Eles estão assistindo TV agora?"
+        },
+        {
+          "en": "She isn't working today.",
+          "pt": "Ela não está trabalhando hoje."
+        }
+      ],
+      "commonMistakes": [
+        "Revise spelling -ing.",
+        "Compare com Simple Present."
+      ]
+    }
+  ]
+}

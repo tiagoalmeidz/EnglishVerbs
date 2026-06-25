@@ -1,0 +1,220 @@
+{
+  "lessons": [
+    {
+      "id": "simple-past-01",
+      "moduleId": "simple-past",
+      "title": "Introdução ao Simple Past",
+      "order": 1,
+      "explanation": "O Simple Past descreve ações completas em um momento definido no passado.",
+      "structure": "Subject + verb (past form)",
+      "examples": [
+        {
+          "en": "I visited Paris last year.",
+          "pt": "Visitei Paris no ano passado."
+        },
+        {
+          "en": "She worked yesterday.",
+          "pt": "Ela trabalhou ontem."
+        }
+      ],
+      "commonMistakes": [
+        "Sempre indica passado concluído.",
+        "Use time expressions: yesterday, last week."
+      ]
+    },
+    {
+      "id": "simple-past-02",
+      "moduleId": "simple-past",
+      "title": "Verbos regulares (+ed)",
+      "order": 2,
+      "explanation": "Verbos regulares formam o passado adicionando -ed.",
+      "structure": "Subject + verb + ed",
+      "examples": [
+        {
+          "en": "We played tennis.",
+          "pt": "Jogamos tênis."
+        },
+        {
+          "en": "He watched a movie.",
+          "pt": "Ele assistiu a um filme."
+        }
+      ],
+      "commonMistakes": [
+        "Play → played.",
+        "Verbo base não muda com he/she."
+      ]
+    },
+    {
+      "id": "simple-past-03",
+      "moduleId": "simple-past",
+      "title": "Verbos irregulares",
+      "order": 3,
+      "explanation": "Verbos irregulares têm formas próprias: go→went, see→saw, have→had.",
+      "structure": "Subject + irregular past form",
+      "examples": [
+        {
+          "en": "I went home.",
+          "pt": "Fui para casa."
+        },
+        {
+          "en": "She saw him.",
+          "pt": "Ela o viu."
+        }
+      ],
+      "commonMistakes": [
+        "Memorize formas irregulares.",
+        "Go→went (não goed)."
+      ]
+    },
+    {
+      "id": "simple-past-04",
+      "moduleId": "simple-past",
+      "title": "Negativa com didn't",
+      "order": 4,
+      "explanation": "Didn't + verbo base (sem -ed). Todas as pessoas usam didn't.",
+      "structure": "Subject + didn't + base verb",
+      "examples": [
+        {
+          "en": "I didn't go.",
+          "pt": "Eu não fui."
+        },
+        {
+          "en": "She didn't study.",
+          "pt": "Ela não estudou."
+        }
+      ],
+      "commonMistakes": [
+        "Didn't + base (não didn't went).",
+        "Did not = didn't."
+      ]
+    },
+    {
+      "id": "simple-past-05",
+      "moduleId": "simple-past",
+      "title": "Interrogativa com Did",
+      "order": 5,
+      "explanation": "Did + subject + base verb? Todas as pessoas usam Did.",
+      "structure": "Did + subject + base verb?",
+      "examples": [
+        {
+          "en": "Did you see that?",
+          "pt": "Você viu isso?"
+        },
+        {
+          "en": "Did he call?",
+          "pt": "Ele ligou?"
+        }
+      ],
+      "commonMistakes": [
+        "Did she go? (não went).",
+        "Resposta: Yes, I did. / No, he didn't."
+      ]
+    },
+    {
+      "id": "simple-past-06",
+      "moduleId": "simple-past",
+      "title": "Ortografia do -ed",
+      "order": 6,
+      "explanation": "Consoante+e: +d. Consoante+vogal+consoante: dobra. -y: +ied.",
+      "structure": "live → lived | stop → stopped | study → studied",
+      "examples": [
+        {
+          "en": "She stopped the car.",
+          "pt": "Ela parou o carro."
+        },
+        {
+          "en": "They studied a lot.",
+          "pt": "Eles estudaram muito."
+        }
+      ],
+      "commonMistakes": [
+        "Play → played (vogal+y).",
+        "Stop → stopped."
+      ]
+    },
+    {
+      "id": "simple-past-07",
+      "moduleId": "simple-past",
+      "title": "Expressões de tempo passado",
+      "order": 7,
+      "explanation": "Yesterday, last week, ago, in 2020 indicam passado.",
+      "structure": "Subject + past verb + time expression",
+      "examples": [
+        {
+          "en": "I met her two years ago.",
+          "pt": "Conheci ela há dois anos."
+        },
+        {
+          "en": "We traveled last summer.",
+          "pt": "Viajamos no verão passado."
+        }
+      ],
+      "commonMistakes": [
+        "Ago vem depois: two days ago.",
+        "Last + período: last month."
+      ]
+    },
+    {
+      "id": "simple-past-08",
+      "moduleId": "simple-past",
+      "title": "Was/Were (passado do to be)",
+      "order": 8,
+      "explanation": "To be no passado: was (I/he/she/it), were (you/we/they).",
+      "structure": "I/He/She/It + was | You/We/They + were",
+      "examples": [
+        {
+          "en": "I was tired.",
+          "pt": "Eu estava cansado."
+        },
+        {
+          "en": "They were happy.",
+          "pt": "Eles estavam felizes."
+        }
+      ],
+      "commonMistakes": [
+        "Was/Were substituem am/is/are.",
+        "Was not = wasn't."
+      ]
+    },
+    {
+      "id": "simple-past-09",
+      "moduleId": "simple-past",
+      "title": "Simple Past vs Present Perfect",
+      "order": 9,
+      "explanation": "Simple Past: momento definido. Present Perfect: conexão com presente.",
+      "structure": "Past: I saw him yesterday | Perfect: I have seen him before",
+      "examples": [
+        {
+          "en": "I lived in Rio in 2010.",
+          "pt": "Morei no Rio em 2010."
+        }
+      ],
+      "commonMistakes": [
+        "Yesterday → Simple Past.",
+        "Ever/never → Present Perfect."
+      ]
+    },
+    {
+      "id": "simple-past-10",
+      "moduleId": "simple-past",
+      "title": "Revisão do Simple Past",
+      "order": 10,
+      "explanation": "Consolide regulares, irregulares, did/didn't e was/were.",
+      "structure": "Did + base | Verb+ed | Irregular forms",
+      "examples": [
+        {
+          "en": "Did they finish the project?",
+          "pt": "Eles terminaram o projeto?"
+        },
+        {
+          "en": "She wasn't at home.",
+          "pt": "Ela não estava em casa."
+        }
+      ],
+      "commonMistakes": [
+        "Revise verbos irregulares comuns.",
+        "Pratique did + base."
+      ]
+    }
+  ]
+}

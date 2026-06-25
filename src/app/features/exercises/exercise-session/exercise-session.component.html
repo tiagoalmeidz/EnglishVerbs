@@ -1,0 +1,193 @@
+<section class="exercise-session evm-container" *ngIf="!finished">
+  <nav class="exercise-session__nav">
+    <a [routerLink]="['/modulos', moduleId]" class="exercise-session__back evm-icon-link">
+      <evm-icon name="arrow-left" [size]="16"></evm-icon>
+      Voltar ao módulo
+    </a>
+    <div class="exercise-session__badges">
+      <evm-badge variant="neutral">{{ sessionLabel }}</evm-badge>
+      <evm-badge variant="neutral" *ngIf="currentExercise">
+        {{ currentIndex + 1 }} / {{ exercises.length }}
+      </evm-badge>
+    </div>
+  </nav>
+
+  <evm-progress-bar
+    [value]="progressPercent"
+    label="Progresso da sessão">
+  </evm-progress-bar>
+
+  <evm-card variant="content" *ngIf="currentExercise as exercise">
+    <div class="exercise-session__meta">
+      <evm-badge variant="neutral">{{ formatExerciseType(exercise.type) }}</evm-badge>
+      <evm-badge variant="neutral">{{ exercise.difficulty }}</evm-badge>
+    </div>
+
+    <ng-container *ngFor="let ex of [exercise]; trackBy: trackByExerciseId">
+      <ng-container [ngSwitch]="ex.type">
+        <app-exercise-multiple-choice
+          *ngSwitchCase="'multiple_choice'"
+          [exercise]="ex"
+          [disabled]="showFeedback"
+          (submitted)="onAnswer($event)">
+        </app-exercise-multiple-choice>
+
+        <app-exercise-translation
+          *ngSwitchCase="'translation'"
+          [exercise]="ex"
+          [disabled]="showFeedback"
+          (submitted)="onAnswer($event)">
+        </app-exercise-translation>
+
+        <app-exercise-word-order
+          *ngSwitchCase="'word_order'"
+          [exercise]="ex"
+          [disabled]="showFeedback"
+          (submitted)="onAnswer($event)">
+        </app-exercise-word-order>
+
+        <app-exercise-error-id
+          *ngSwitchCase="'error_identification'"
+          [exercise]="ex"
+          [disabled]="showFeedback"
+          (submitted)="onAnswer($event)">
+        </app-exercise-error-id>
+      </ng-container>
+    </ng-container>
+
+    <app-exercise-feedback
+      *ngIf="showFeedback && currentExercise"
+      [correct]="lastCorrect"
+      [explanation]="currentExercise.explanation"
+      [xpGained]="lastXpGained"
+      [exercise]="currentExercise">
+    </app-exercise-feedback>
+
+    <div class="exercise-session__next" *ngIf="showFeedback">
+      <evm-button variant="primary" (click)="next()">
+        <span class="evm-icon-text">
+          {{ currentIndex >= exercises.length - 1 ? 'Ver resultado' : 'Próxima questão' }}
+          <evm-icon *ngIf="currentIndex < exercises.length - 1" name="arrow-right" [size]="16"></evm-icon>
+        </span>
+      </evm-button>
+    </div>
+  </evm-card>
+
+  <evm-card variant="sage" *ngIf="exercises.length === 0">
+    <p>Nenhum exercício disponível para este módulo.</p>
+    <evm-button variant="primary" (click)="backToModule()">Voltar</evm-button>
+  </evm-card>
+</section>
+
+<section class="exercise-session evm-container" *ngIf="finished && summary">
+  <evm-card variant="green">
+    <h1 class="summary__title">{{ summaryTitle }}</h1>
+    <p class="summary__subtitle">{{ summary.moduleTitle }}</p>
+
+    <div class="summary__stats">
+      <div class="summary__stat">
+        <span class="summary__value">{{ summary.correct }}/{{ summary.total }}</span>
+        <span class="summary__label">Acertos</span>
+      </div>
+      <div class="summary__stat">
+        <span class="summary__value">{{ summary.wrong }}</span>
+        <span class="summary__label">Erros</span>
+      </div>
+      <div class="summary__stat">
+        <span class="summary__value">{{ summary.xpEarned }}</span>
+        <span class="summary__label">XP ganho</span>
+      </div>
+      <div class="summary__stat">
+        <span class="summary__value">{{ getAccuracyPercent(summary) }}%</span>
+        <span class="summary__label">Taxa de acerto</span>
+      </div>
+    </div>
+
+    <div class="summary__level-up" *ngIf="summary.leveledUp">
+      <evm-badge variant="positive">
+        <span class="evm-icon-text">
+          <evm-icon name="party-popper" [size]="14"></evm-icon>
+          Subiu para o nível {{ summary.newLevel }}!
+        </span>
+      </evm-badge>
+    </div>
+  </evm-card>
+
+  <evm-card variant="content" *ngIf="summary.newAchievements.length > 0">
+    <h2 class="summary__achievements-title">Conquistas desbloqueadas</h2>
+    <div class="summary__achievements">
+      <div class="summary__achievement" *ngFor="let id of summary.newAchievements">
+        <span class="summary__achievement-icon">
+          <evm-icon [name]="getAchievementIcon(id)" [size]="24" [boxed]="true" [boxSize]="40"></evm-icon>
+        </span>
+        <span class="summary__achievement-name">{{ getAchievementTitle(id) }}</span>
+      </div>
+    </div>
+  </evm-card>
+
+  <evm-card variant="sage">
+    <h2 class="summary__review-title">Revisar sessão</h2>
+    <p class="summary__review-hint" *ngIf="summary.wrong > 0">
+      Você respondeu {{ summary.correct }}/{{ summary.total }} do módulo. Continue revisando os erros ou refaça tudo quando quiser.
+    </p>
+    <div class="summary__review-actions">
+      <evm-button
+        variant="primary"
+        *ngIf="summary.wrong > 0"
+        (click)="retryWrongAnswers()">
+        Refazer {{ summary.wrong }} errada{{ summary.wrong > 1 ? 's' : '' }}
+      </evm-button>
+      <evm-button variant="secondary" (click)="toggleReview()">
+        {{ showReview ? 'Ocultar respostas' : 'Ver todas as respostas' }}
+      </evm-button>
+      <evm-button variant="secondary" (click)="requestRestartModule()">
+        Refazer módulo inteiro
+      </evm-button>
+    </div>
+  </evm-card>
+
+  <evm-confirm-dialog
+    [visible]="showRestartConfirm"
+    title="Refazer módulo inteiro?"
+    message="Ao refazer o módulo, você perderá todo o progresso desta sessão: respostas, acertos, erros e XP acumulado neste ciclo. Essa ação não pode ser desfeita."
+    confirmText="Sim, refazer módulo"
+    cancelText="Cancelar"
+    (confirmed)="confirmRestartModule()"
+    (cancelled)="cancelRestartModule()">
+  </evm-confirm-dialog>
+
+  <evm-card variant="content" *ngIf="showReview">
+    <h2 class="summary__review-title">Suas respostas ({{ allReviewAnswers.length }}/{{ allExercises.length }})</h2>
+    <div class="review-list">
+      <div
+        class="review-item"
+        *ngFor="let record of allReviewAnswers; trackBy: trackByAnswerId"
+        [class.review-item--correct]="record.correct"
+        [class.review-item--incorrect]="!record.correct">
+        <div class="review-item__header">
+          <evm-badge [variant]="record.correct ? 'positive' : 'negative'">
+            {{ record.correct ? 'Correto' : 'Incorreto' }}
+          </evm-badge>
+          <span class="review-item__type">{{ formatExerciseType(record.type) }}</span>
+        </div>
+        <p class="review-item__prompt">{{ record.prompt }}</p>
+        <div class="review-item__answers">
+          <div class="review-item__answer">
+            <span class="review-item__label">Sua resposta</span>
+            <span class="review-item__text">{{ record.userAnswer }}</span>
+          </div>
+          <div class="review-item__answer" *ngIf="!record.correct">
+            <span class="review-item__label">Resposta correta</span>
+            <span class="review-item__text review-item__text--correct">{{ record.correctAnswer }}</span>
+          </div>
+        </div>
+        <p class="review-item__explanation">{{ record.explanation }}</p>
+      </div>
+    </div>
+  </evm-card>
+
+  <div class="summary__actions">
+    <evm-button variant="secondary" (click)="backToModule()">Voltar ao módulo</evm-button>
+    <evm-button variant="primary" (click)="backToDashboard()">Dashboard</evm-button>
+  </div>
+</section>

@@ -1,0 +1,17 @@
+<div class="shell">
+  <app-header></app-header>
+  <main class="shell__main">
+    <router-outlet></router-outlet>
+  </main>
+  <footer class="shell__footer">
+    <div class="evm-container shell__footer-inner">
+      <evm-ta-logo class="shell__footer-logo" [size]="32" variant="light"></evm-ta-logo>
+      <p>English Verbs — Domine os tempos verbais em inglês</p>
+    </div>
+  </footer>
+
+  <evm-achievement-modal
+    [achievementId]="currentAchievement"
+    (closed)="dismissAchievement()">
+  </evm-achievement-modal>
+</div>

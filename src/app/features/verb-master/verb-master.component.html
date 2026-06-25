@@ -1,0 +1,69 @@
+<section class="verb-master evm-container" *ngIf="view$ | async as view">
+  <header class="verb-master__header">
+    <h1 class="verb-master__title evm-icon-text evm-icon-text--lg">
+      Verb Master
+      <evm-icon name="graduation-cap" [size]="28"></evm-icon>
+    </h1>
+    <p class="verb-master__subtitle">
+      Desafio final com {{ view.questionCount }} questões misturando todos os tempos verbais.
+    </p>
+  </header>
+
+  <evm-card variant="green" *ngIf="view.certified">
+    <h2>Certificação obtida!</h2>
+    <p>Você provou domínio dos tempos verbais com a medalha Verb Master.</p>
+    <evm-badge variant="positive">
+      <span class="evm-icon-text">
+        <evm-icon name="trophy" [size]="14"></evm-icon>
+        Verb Master
+      </span>
+    </evm-badge>
+  </evm-card>
+
+  <evm-card variant="sage" *ngIf="view.hasActiveSession && !view.certified">
+    <h2>Desafio em andamento</h2>
+    <p>{{ view.sessionProgress }}</p>
+    <p class="verb-master__hint">Seu progresso foi salvo. Continue de onde parou.</p>
+    <div class="verb-master__actions">
+      <evm-button variant="primary" (click)="continueChallenge()">Continuar desafio</evm-button>
+      <evm-button variant="secondary" (click)="startChallenge()">Novo desafio</evm-button>
+    </div>
+  </evm-card>
+
+  <evm-card variant="content">
+    <ul class="verb-master__rules">
+      <li>{{ view.questionCount }} exercícios aleatórios de todos os módulos</li>
+      <li>Todas as dificuldades misturadas</li>
+      <li>Certificação com {{ view.passPercent }}% ou mais de acertos</li>
+      <li>Disponível após iniciar todos os módulos</li>
+      <li>Progresso salvo automaticamente — retome quando quiser</li>
+    </ul>
+
+    <div class="verb-master__actions" *ngIf="!view.hasActiveSession">
+      <evm-button
+        variant="primary"
+        [disabled]="!view.eligible || view.certified"
+        (click)="startChallenge()">
+        {{ view.certified ? 'Certificação concluída' : (view.hasFinishedSession ? 'Tentar novamente' : 'Iniciar desafio') }}
+      </evm-button>
+    </div>
+
+    <p class="verb-master__hint" *ngIf="!view.eligible">
+      Inicie todos os módulos (lições ou exercícios) para liberar o Verb Master.
+    </p>
+
+    <p class="verb-master__hint" *ngIf="view.hasFinishedSession && !view.hasActiveSession && !view.certified">
+      {{ view.sessionProgress }}. Você pode tentar um novo desafio.
+    </p>
+  </evm-card>
+</section>
+
+<evm-confirm-dialog
+  [visible]="showRestartConfirm"
+  title="Iniciar novo desafio?"
+  message="Ao iniciar um novo desafio, você perderá o progresso salvo do desafio atual (questões, acertos e posição). Essa ação não pode ser desfeita."
+  confirmText="Sim, novo desafio"
+  cancelText="Cancelar"
+  (confirmed)="confirmRestartChallenge()"
+  (cancelled)="cancelRestartChallenge()">
+</evm-confirm-dialog>

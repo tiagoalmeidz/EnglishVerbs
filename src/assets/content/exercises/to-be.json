@@ -1,0 +1,2148 @@
+{
+  "exercises": [
+    {
+      "id": "to-be-mu-001",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Complete: The API ___ responding.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "The API (singular) usa is.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-002",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Complete: The unit tests ___ not passing.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tests (plural) usa are + not.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-003",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Complete: ___ you ready for the code review?",
+      "options": [
+        "Are",
+        "Is",
+        "Am",
+        "Be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Com you usamos Are no início.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-004",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Complete: I ___ a software developer.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Com I usamos am.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-005",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Complete: The build ___ not green.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Negativa com the build: is not / isn't.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-006",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The deployment scripts _______ (be) ready in the repository for the release.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Scripts (plural) → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-007",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "The production server ___ online right now.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Server (singular) → is.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-008",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The database migrations ___ ready for deploy.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Migrations (plural) → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-009",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you the tech lead on this project?",
+      "options": [
+        "Are",
+        "Is",
+        "Am",
+        "Be"
+      ],
+      "correctIndex": 0,
+      "explanation": "You → Are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-010",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The pull request comments _______ (be) helpful and clear.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Comments (plural) → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-011",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(To Be / Interrogative) _______ the legacy API endpoints _______ (be) protected by OAuth 2.0?",
+      "options": [
+        "Are / protected",
+        "Is / protected",
+        "Are / protecting",
+        "Do / protect"
+      ],
+      "correctIndex": 0,
+      "explanation": "Endpoints (plural) → Are + past participle (passive).",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-012",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(To Be / Interrogative) _______ the staging servers _______ (be) offline during the database migration?",
+      "options": [
+        "Are / still",
+        "Is / still",
+        "Were / still",
+        "Are / being"
+      ],
+      "correctIndex": 0,
+      "explanation": "Servers (plural) → Are + still (complemento após be).",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-013",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(To Be / Interrogative) _______ the CI pipeline results _______ (be) visible on the dashboard?",
+      "options": [
+        "Are / currently",
+        "Is / currently",
+        "Are / current",
+        "Do / currently"
+      ],
+      "correctIndex": 0,
+      "explanation": "Results (plural) → Are currently visible.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-014",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(To Be / Interrogative) _______ your Docker containers _______ (be) running the latest image?",
+      "options": [
+        "Are / still",
+        "Is / still",
+        "Were / still",
+        "Do / still"
+      ],
+      "correctIndex": 0,
+      "explanation": "Containers (plural) → Are still running.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-015",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "(To Be / Interrogative) _______ the production logs _______ (be) stored in Elasticsearch?",
+      "options": [
+        "Are / being",
+        "Is / being",
+        "Are / been",
+        "Do / being"
+      ],
+      "correctIndex": 0,
+      "explanation": "Logs (plural) → Are being stored (passive).",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-016",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(To Be / Interrogative) _______ your unit tests _______ (be) passing on the main branch?",
+      "options": [
+        "Are / still",
+        "Is / still",
+        "Do / still",
+        "Are / pass"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tests (plural) → Are + still (complemento após be).",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-017",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(To Be / Affirmative) The staging servers _______ _______ (be) offline during the database migration.",
+      "options": [
+        "are / still",
+        "is / still",
+        "were / still",
+        "are / being"
+      ],
+      "correctIndex": 0,
+      "explanation": "Servers (plural) → are still offline.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-018",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(To Be / Affirmative) The production API endpoints _______ _______ (be) protected by OAuth 2.0.",
+      "options": [
+        "are / currently",
+        "is / currently",
+        "are / being",
+        "do / not"
+      ],
+      "correctIndex": 0,
+      "explanation": "Endpoints (plural) → are currently protected.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-019",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(To Be / Affirmative) The CI pipeline results _______ _______ (be) visible on the dashboard now.",
+      "options": [
+        "are / now",
+        "is / now",
+        "are / not",
+        "were / now"
+      ],
+      "correctIndex": 0,
+      "explanation": "Results (plural) → are now visible.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-020",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(To Be / Negative) The unit tests _______ _______ (be) passing on the main branch.",
+      "options": [
+        "are / not",
+        "is / not",
+        "are / no",
+        "do / not"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tests (plural) → are not passing.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-021",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(To Be / Negative) _______ the Docker containers _______ (be) connected to the production network?",
+      "options": [
+        "Are / not",
+        "Is / not",
+        "Are / no",
+        "Do / not"
+      ],
+      "correctIndex": 0,
+      "explanation": "Containers (plural) → Are not connected.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-022",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(To Be / Negative) The legacy endpoints _______ _______ (be) exposed without authentication.",
+      "options": [
+        "are / not",
+        "is / not",
+        "are / no",
+        "were / not"
+      ],
+      "correctIndex": 0,
+      "explanation": "Endpoints (plural) → are not exposed.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-023",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Complete: The API ___ responding.",
+      "options": [
+        "are",
+        "be",
+        "is",
+        "am"
+      ],
+      "correctIndex": 2,
+      "explanation": "The API (singular) usa is.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-024",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Complete: The unit tests ___ not passing.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tests (plural) usa are + not.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-025",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "Complete: ___ you ready for the code review?",
+      "options": [
+        "Is",
+        "Am",
+        "Be",
+        "Are"
+      ],
+      "correctIndex": 3,
+      "explanation": "Com you usamos Are no início.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-026",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Complete: I ___ a software developer.",
+      "options": [
+        "are",
+        "be",
+        "am",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanation": "Com I usamos am.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-027",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Complete: The build ___ not green.",
+      "options": [
+        "be",
+        "is",
+        "am",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanation": "Negativa com the build: is not / isn't.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-028",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The deployment scripts _______ (be) ready in the repository for the release.",
+      "options": [
+        "is",
+        "am",
+        "be",
+        "are"
+      ],
+      "correctIndex": 3,
+      "explanation": "Scripts (plural) → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-029",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The production server ___ online right now.",
+      "options": [
+        "am",
+        "be",
+        "is",
+        "are"
+      ],
+      "correctIndex": 2,
+      "explanation": "Server (singular) → is.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-030",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "The database migrations ___ ready for deploy.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "correctIndex": 1,
+      "explanation": "Migrations (plural) → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-031",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you the tech lead on this project?",
+      "options": [
+        "Is",
+        "Am",
+        "Be",
+        "Are"
+      ],
+      "correctIndex": 3,
+      "explanation": "You → Are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-mu-032",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The pull request comments _______ (be) helpful and clear.",
+      "options": [
+        "am",
+        "be",
+        "are",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanation": "Comments (plural) → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-001",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu sou desenvolvedor backend.",
+      "acceptedAnswers": [
+        "I am a backend developer."
+      ],
+      "explanation": "I am a backend developer.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-002",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The staging server is online.",
+      "acceptedAnswers": [
+        "O servidor de staging está online."
+      ],
+      "explanation": "To be = estar/ser.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-003",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Nós estamos em uma sprint review.",
+      "acceptedAnswers": [
+        "We are in a sprint review.",
+        "We are at a sprint review."
+      ],
+      "explanation": "We are in/at a sprint review.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-004",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are not in the standup.",
+      "acceptedAnswers": [
+        "Eles não estão no standup.",
+        "Eles não estão na daily."
+      ],
+      "explanation": "Negativa: are not = aren't.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-005",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele é engenheiro de software.",
+      "acceptedAnswers": [
+        "He is a software engineer."
+      ],
+      "explanation": "He is a software engineer.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-006",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Nós estamos em uma reunião de sprint planning.",
+      "acceptedAnswers": [
+        "We are in a sprint planning meeting.",
+        "We are at a sprint planning meeting."
+      ],
+      "explanation": "We are in/at a meeting.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-007",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The staging environment is stable.",
+      "acceptedAnswers": [
+        "O ambiente de staging está estável."
+      ],
+      "explanation": "Environment is stable.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-008",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu sou desenvolvedor backend.",
+      "acceptedAnswers": [
+        "I am a backend developer."
+      ],
+      "explanation": "I am a backend developer.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-009",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The staging server is online.",
+      "acceptedAnswers": [
+        "O servidor de staging está online."
+      ],
+      "explanation": "To be = estar/ser.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-010",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Nós estamos em uma sprint review.",
+      "acceptedAnswers": [
+        "We are in a sprint review.",
+        "We are at a sprint review."
+      ],
+      "explanation": "We are in/at a sprint review.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-011",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are not in the standup.",
+      "acceptedAnswers": [
+        "Eles não estão no standup.",
+        "Eles não estão na daily."
+      ],
+      "explanation": "Negativa: are not = aren't.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-012",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele é engenheiro de software.",
+      "acceptedAnswers": [
+        "He is a software engineer."
+      ],
+      "explanation": "He is a software engineer.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-013",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Nós estamos em uma reunião de sprint planning.",
+      "acceptedAnswers": [
+        "We are in a sprint planning meeting.",
+        "We are at a sprint planning meeting."
+      ],
+      "explanation": "We are in/at a meeting.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-014",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The staging environment is stable.",
+      "acceptedAnswers": [
+        "O ambiente de staging está estável."
+      ],
+      "explanation": "Environment is stable.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-015",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu sou desenvolvedor backend.",
+      "acceptedAnswers": [
+        "I am a backend developer."
+      ],
+      "explanation": "I am a backend developer.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-016",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The staging server is online.",
+      "acceptedAnswers": [
+        "O servidor de staging está online."
+      ],
+      "explanation": "To be = estar/ser.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-017",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Nós estamos em uma sprint review.",
+      "acceptedAnswers": [
+        "We are in a sprint review.",
+        "We are at a sprint review."
+      ],
+      "explanation": "We are in/at a sprint review.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-018",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are not in the standup.",
+      "acceptedAnswers": [
+        "Eles não estão no standup.",
+        "Eles não estão na daily."
+      ],
+      "explanation": "Negativa: are not = aren't.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-019",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele é engenheiro de software.",
+      "acceptedAnswers": [
+        "He is a software engineer."
+      ],
+      "explanation": "He is a software engineer.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-020",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Nós estamos em uma reunião de sprint planning.",
+      "acceptedAnswers": [
+        "We are in a sprint planning meeting.",
+        "We are at a sprint planning meeting."
+      ],
+      "explanation": "We are in/at a meeting.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-021",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The staging environment is stable.",
+      "acceptedAnswers": [
+        "O ambiente de staging está estável."
+      ],
+      "explanation": "Environment is stable.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-022",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu sou desenvolvedor backend.",
+      "acceptedAnswers": [
+        "I am a backend developer."
+      ],
+      "explanation": "I am a backend developer.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-023",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The staging server is online.",
+      "acceptedAnswers": [
+        "O servidor de staging está online."
+      ],
+      "explanation": "To be = estar/ser.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-024",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Nós estamos em uma sprint review.",
+      "acceptedAnswers": [
+        "We are in a sprint review.",
+        "We are at a sprint review."
+      ],
+      "explanation": "We are in/at a sprint review.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-025",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are not in the standup.",
+      "acceptedAnswers": [
+        "Eles não estão no standup.",
+        "Eles não estão na daily."
+      ],
+      "explanation": "Negativa: are not = aren't.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-026",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele é engenheiro de software.",
+      "acceptedAnswers": [
+        "He is a software engineer."
+      ],
+      "explanation": "He is a software engineer.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-027",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Nós estamos em uma reunião de sprint planning.",
+      "acceptedAnswers": [
+        "We are in a sprint planning meeting.",
+        "We are at a sprint planning meeting."
+      ],
+      "explanation": "We are in/at a meeting.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-028",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The staging environment is stable.",
+      "acceptedAnswers": [
+        "O ambiente de staging está estável."
+      ],
+      "explanation": "Environment is stable.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-029",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu sou desenvolvedor backend.",
+      "acceptedAnswers": [
+        "I am a backend developer."
+      ],
+      "explanation": "I am a backend developer.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-030",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The staging server is online.",
+      "acceptedAnswers": [
+        "O servidor de staging está online."
+      ],
+      "explanation": "To be = estar/ser.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-tr-031",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Nós estamos em uma sprint review.",
+      "acceptedAnswers": [
+        "We are in a sprint review.",
+        "We are at a sprint review."
+      ],
+      "explanation": "We are in/at a sprint review.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-001",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "am",
+        "I",
+        "Brazilian",
+        "a",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "a",
+        "Brazilian",
+        "."
+      ],
+      "explanation": "I am a Brazilian.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-002",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "is",
+        "She",
+        "home",
+        "at",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "at",
+        "home",
+        "."
+      ],
+      "explanation": "She is at home.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-003",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "you",
+        "Are",
+        "ready",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "ready",
+        "?"
+      ],
+      "explanation": "Are you ready?",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-004",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "not",
+        "They",
+        "are",
+        "here",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "not",
+        "here",
+        "."
+      ],
+      "explanation": "They are not here.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-005",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "a",
+        "He",
+        "is",
+        "teacher",
+        "."
+      ],
+      "correctOrder": [
+        "He",
+        "is",
+        "a",
+        "teacher",
+        "."
+      ],
+      "explanation": "He is a teacher.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-006",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "The",
+        "CI",
+        "pipeline",
+        "green",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "CI",
+        "pipeline",
+        "is",
+        "green",
+        "."
+      ],
+      "explanation": "The CI pipeline is green.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-007",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "the",
+        "unit",
+        "tests",
+        "passing",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "the",
+        "unit",
+        "tests",
+        "passing",
+        "?"
+      ],
+      "explanation": "Are the unit tests passing?",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-008",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        ".",
+        "a",
+        "Brazilian",
+        "I",
+        "am"
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "a",
+        "Brazilian",
+        "."
+      ],
+      "explanation": "I am a Brazilian.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-009",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "is",
+        "She",
+        "home",
+        "at",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "at",
+        "home",
+        "."
+      ],
+      "explanation": "She is at home.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-010",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "?",
+        "ready",
+        "Are",
+        "you"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "ready",
+        "?"
+      ],
+      "explanation": "Are you ready?",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-011",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "not",
+        "They",
+        "are",
+        "here",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "not",
+        "here",
+        "."
+      ],
+      "explanation": "They are not here.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-012",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        ".",
+        "teacher",
+        "is",
+        "He",
+        "a"
+      ],
+      "correctOrder": [
+        "He",
+        "is",
+        "a",
+        "teacher",
+        "."
+      ],
+      "explanation": "He is a teacher.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-013",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "The",
+        "CI",
+        "pipeline",
+        "green",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "CI",
+        "pipeline",
+        "is",
+        "green",
+        "."
+      ],
+      "explanation": "The CI pipeline is green.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-014",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "passing",
+        "tests",
+        "unit",
+        "the",
+        "Are"
+      ],
+      "correctOrder": [
+        "Are",
+        "the",
+        "unit",
+        "tests",
+        "passing",
+        "?"
+      ],
+      "explanation": "Are the unit tests passing?",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-015",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "am",
+        "I",
+        "Brazilian",
+        "a",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "a",
+        "Brazilian",
+        "."
+      ],
+      "explanation": "I am a Brazilian.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-016",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        ".",
+        "at",
+        "home",
+        "She",
+        "is"
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "at",
+        "home",
+        "."
+      ],
+      "explanation": "She is at home.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-017",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "you",
+        "Are",
+        "ready",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "ready",
+        "?"
+      ],
+      "explanation": "Are you ready?",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-018",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        ".",
+        "here",
+        "are",
+        "They",
+        "not"
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "not",
+        "here",
+        "."
+      ],
+      "explanation": "They are not here.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-019",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "a",
+        "He",
+        "is",
+        "teacher",
+        "."
+      ],
+      "correctOrder": [
+        "He",
+        "is",
+        "a",
+        "teacher",
+        "."
+      ],
+      "explanation": "He is a teacher.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-020",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "green",
+        "pipeline",
+        "CI",
+        "The",
+        "is"
+      ],
+      "correctOrder": [
+        "The",
+        "CI",
+        "pipeline",
+        "is",
+        "green",
+        "."
+      ],
+      "explanation": "The CI pipeline is green.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-021",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "the",
+        "unit",
+        "tests",
+        "passing",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "the",
+        "unit",
+        "tests",
+        "passing",
+        "?"
+      ],
+      "explanation": "Are the unit tests passing?",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-022",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        ".",
+        "a",
+        "Brazilian",
+        "I",
+        "am"
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "a",
+        "Brazilian",
+        "."
+      ],
+      "explanation": "I am a Brazilian.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-023",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "is",
+        "She",
+        "home",
+        "at",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "at",
+        "home",
+        "."
+      ],
+      "explanation": "She is at home.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-024",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "?",
+        "ready",
+        "Are",
+        "you"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "ready",
+        "?"
+      ],
+      "explanation": "Are you ready?",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-025",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "not",
+        "They",
+        "are",
+        "here",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "not",
+        "here",
+        "."
+      ],
+      "explanation": "They are not here.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-026",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        ".",
+        "teacher",
+        "is",
+        "He",
+        "a"
+      ],
+      "correctOrder": [
+        "He",
+        "is",
+        "a",
+        "teacher",
+        "."
+      ],
+      "explanation": "He is a teacher.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-027",
+      "moduleId": "to-be",
+      "lessonId": "to-be-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "The",
+        "CI",
+        "pipeline",
+        "green",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "CI",
+        "pipeline",
+        "is",
+        "green",
+        "."
+      ],
+      "explanation": "The CI pipeline is green.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-028",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "passing",
+        "tests",
+        "unit",
+        "the",
+        "Are"
+      ],
+      "correctOrder": [
+        "Are",
+        "the",
+        "unit",
+        "tests",
+        "passing",
+        "?"
+      ],
+      "explanation": "Are the unit tests passing?",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-029",
+      "moduleId": "to-be",
+      "lessonId": "to-be-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "am",
+        "I",
+        "Brazilian",
+        "a",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "a",
+        "Brazilian",
+        "."
+      ],
+      "explanation": "I am a Brazilian.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-030",
+      "moduleId": "to-be",
+      "lessonId": "to-be-07",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        ".",
+        "at",
+        "home",
+        "She",
+        "is"
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "at",
+        "home",
+        "."
+      ],
+      "explanation": "She is at home.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-wo-031",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene as palavras:",
+      "words": [
+        "you",
+        "Are",
+        "ready",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "ready",
+        "?"
+      ],
+      "explanation": "Are you ready?",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-001",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are happy.",
+      "correctSentence": "She is happy.",
+      "explanation": "He/She/It usa is, não are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-002",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I is a student.",
+      "correctSentence": "I am a student.",
+      "explanation": "I sempre usa am.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-003",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is friends.",
+      "correctSentence": "They are friends.",
+      "explanation": "They usa are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-004",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He are not here.",
+      "correctSentence": "He is not here.",
+      "explanation": "He usa is na negativa.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-005",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she a doctor?",
+      "correctSentence": "Is she a doctor?",
+      "explanation": "She usa Is na interrogativa.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-006",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The API endpoints is broken.",
+      "correctSentence": "The API endpoints are broken.",
+      "explanation": "Endpoints (plural) → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-007",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I is a full-stack developer.",
+      "correctSentence": "I am a full-stack developer.",
+      "explanation": "I → am.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-008",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are happy.",
+      "correctSentence": "She is happy.",
+      "explanation": "He/She/It usa is, não are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-009",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I is a student.",
+      "correctSentence": "I am a student.",
+      "explanation": "I sempre usa am.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-010",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is friends.",
+      "correctSentence": "They are friends.",
+      "explanation": "They usa are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-011",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He are not here.",
+      "correctSentence": "He is not here.",
+      "explanation": "He usa is na negativa.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-012",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she a doctor?",
+      "correctSentence": "Is she a doctor?",
+      "explanation": "She usa Is na interrogativa.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-013",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The API endpoints is broken.",
+      "correctSentence": "The API endpoints are broken.",
+      "explanation": "Endpoints (plural) → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-014",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I is a full-stack developer.",
+      "correctSentence": "I am a full-stack developer.",
+      "explanation": "I → am.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-015",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are happy.",
+      "correctSentence": "She is happy.",
+      "explanation": "He/She/It usa is, não are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-016",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I is a student.",
+      "correctSentence": "I am a student.",
+      "explanation": "I sempre usa am.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-017",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is friends.",
+      "correctSentence": "They are friends.",
+      "explanation": "They usa are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-018",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He are not here.",
+      "correctSentence": "He is not here.",
+      "explanation": "He usa is na negativa.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-019",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she a doctor?",
+      "correctSentence": "Is she a doctor?",
+      "explanation": "She usa Is na interrogativa.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-020",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The API endpoints is broken.",
+      "correctSentence": "The API endpoints are broken.",
+      "explanation": "Endpoints (plural) → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-021",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I is a full-stack developer.",
+      "correctSentence": "I am a full-stack developer.",
+      "explanation": "I → am.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-022",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are happy.",
+      "correctSentence": "She is happy.",
+      "explanation": "He/She/It usa is, não are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-023",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I is a student.",
+      "correctSentence": "I am a student.",
+      "explanation": "I sempre usa am.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-024",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is friends.",
+      "correctSentence": "They are friends.",
+      "explanation": "They usa are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-025",
+      "moduleId": "to-be",
+      "lessonId": "to-be-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He are not here.",
+      "correctSentence": "He is not here.",
+      "explanation": "He usa is na negativa.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-026",
+      "moduleId": "to-be",
+      "lessonId": "to-be-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she a doctor?",
+      "correctSentence": "Is she a doctor?",
+      "explanation": "She usa Is na interrogativa.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-027",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The API endpoints is broken.",
+      "correctSentence": "The API endpoints are broken.",
+      "explanation": "Endpoints (plural) → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-028",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I is a full-stack developer.",
+      "correctSentence": "I am a full-stack developer.",
+      "explanation": "I → am.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-029",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are happy.",
+      "correctSentence": "She is happy.",
+      "explanation": "He/She/It usa is, não are.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-030",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I is a student.",
+      "correctSentence": "I am a student.",
+      "explanation": "I sempre usa am.",
+      "xpReward": 10
+    },
+    {
+      "id": "to-be-er-031",
+      "moduleId": "to-be",
+      "lessonId": "to-be-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is friends.",
+      "correctSentence": "They are friends.",
+      "explanation": "They usa are.",
+      "xpReward": 10
+    }
+  ]
+}

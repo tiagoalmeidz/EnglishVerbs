@@ -1,0 +1,73 @@
+<section class="module-lessons evm-container" *ngIf="module$ | async as module">
+  <a routerLink="/" class="module-lessons__back evm-icon-link">
+    <evm-icon name="arrow-left" [size]="16"></evm-icon>
+    Voltar ao Dashboard
+  </a>
+
+  <header class="module-lessons__header">
+    <evm-icon class="module-lessons__icon" [name]="module.icon" [size]="28" [boxed]="true" [boxSize]="56"></evm-icon>
+    <div>
+      <h1 class="module-lessons__title">{{ module.title }}</h1>
+      <p class="module-lessons__description">{{ module.description }}</p>
+    </div>
+  </header>
+
+  <evm-card variant="sage" *ngIf="lessons$ | async as lessons">
+    <div class="module-lessons__progress">
+      <evm-progress-bar
+        [value]="lessonProgressPercent(lessons.length)"
+        [label]="'Progresso: ' + progress.getLessonsCompletedCount(moduleId) + ' de ' + lessons.length + ' lições'">
+      </evm-progress-bar>
+      <div class="module-lessons__actions">
+        <evm-button variant="primary" (click)="startOrContinue(lessons)">
+          {{ progress.getLessonsCompletedCount(moduleId) > 0 ? 'Continuar lições' : 'Começar lições' }}
+        </evm-button>
+        <ng-container *ngIf="exerciseAction$ | async as exerciseAction">
+          <evm-button
+            variant="secondary"
+            (click)="onPracticeExercisesClick(exerciseAction)">
+            {{ getExerciseButtonLabel(exerciseAction) }}
+          </evm-button>
+        </ng-container>
+      </div>
+      <p class="module-lessons__accuracy" *ngIf="progress.getModuleAccuracy(moduleId) > 0">
+        Taxa de acerto: {{ progress.getModuleAccuracy(moduleId) }}%
+      </p>
+    </div>
+  </evm-card>
+
+  <div class="module-lessons__list" *ngIf="lessons$ | async as lessons">
+    <button
+      type="button"
+      class="lesson-item"
+      *ngFor="let lesson of lessons"
+      [class.lesson-item--completed]="lesson.completed"
+      (click)="openLesson(lesson.id)">
+      <span class="lesson-item__order">{{ lesson.order }}</span>
+      <div class="lesson-item__body">
+        <h2 class="lesson-item__title">{{ lesson.title }}</h2>
+        <p class="lesson-item__preview">{{ lesson.explanation }}</p>
+      </div>
+      <evm-badge [variant]="lesson.completed ? 'positive' : 'neutral'">
+        {{ lesson.completed ? 'Concluída' : 'Pendente' }}
+      </evm-badge>
+    </button>
+  </div>
+</section>
+
+<evm-confirm-dialog
+  [visible]="showRestartConfirm"
+  title="Refazer exercícios?"
+  message="Ao refazer os exercícios deste módulo, você perderá todo o progresso da sessão: respostas, acertos, erros e XP acumulado neste ciclo. Essa ação não pode ser desfeita."
+  confirmText="Sim, refazer exercícios"
+  cancelText="Cancelar"
+  (confirmed)="confirmRestartExercises()"
+  (cancelled)="cancelRestartExercises()">
+</evm-confirm-dialog>
+
+<section class="module-lessons evm-container" *ngIf="!(module$ | async)">
+  <evm-card variant="sage">
+    <p>Módulo não encontrado.</p>
+    <a routerLink="/"><evm-button variant="primary">Voltar</evm-button></a>
+  </evm-card>
+</section>

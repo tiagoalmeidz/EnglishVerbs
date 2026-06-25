@@ -1,0 +1,36 @@
+@import '../../../styles/wise-tokens';
+@import '../../../styles/typography';
+
+.verb-master {
+  &__header {
+    margin-bottom: $spacing-2xl;
+  }
+
+  &__title {
+    @include text-display-sm;
+    margin: 0 0 $spacing-sm;
+  }
+
+  &__subtitle {
+    @include text-body-md;
+    margin: 0;
+    color: $color-body;
+  }
+
+  &__rules {
+    @include text-body-md;
+    margin: 0 0 $spacing-xl;
+    padding-left: $spacing-xl;
+    line-height: 1.8;
+  }
+
+  &__actions {
+    margin-bottom: $spacing-md;
+  }
+
+  &__hint {
+    @include text-body-sm;
+    margin: 0;
+    color: $color-warning-deep;
+  }
+}

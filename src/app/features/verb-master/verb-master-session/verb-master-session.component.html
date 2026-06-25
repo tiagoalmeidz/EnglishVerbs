@@ -1,0 +1,66 @@
+<section class="verb-master-session evm-container" *ngIf="!finished && !loading">
+  <nav class="verb-master-session__nav">
+    <a routerLink="/verb-master" class="verb-master-session__back evm-icon-link">
+      <evm-icon name="arrow-left" [size]="16"></evm-icon>
+      Voltar ao Verb Master
+    </a>
+    <div class="verb-master-session__badges">
+      <evm-badge variant="neutral" *ngIf="!finished">{{ sessionLabel }}</evm-badge>
+      <evm-badge variant="neutral" *ngIf="currentExercise">
+        {{ currentIndex + 1 }} / {{ exercises.length }}
+      </evm-badge>
+    </div>
+  </nav>
+
+  <evm-progress-bar [value]="progressPercent" label="Progresso do desafio"></evm-progress-bar>
+
+  <evm-card variant="content" *ngIf="currentExercise as exercise">
+    <div class="verb-master-session__meta">
+      <evm-badge variant="neutral">{{ formatExerciseType(exercise.type) }}</evm-badge>
+      <evm-badge variant="neutral">{{ exercise.difficulty }}</evm-badge>
+    </div>
+
+    <ng-container *ngFor="let ex of [exercise]; trackBy: trackByExerciseId">
+      <ng-container [ngSwitch]="ex.type">
+        <app-exercise-multiple-choice *ngSwitchCase="'multiple_choice'" [exercise]="ex" [disabled]="showFeedback" (submitted)="onAnswer($event)"></app-exercise-multiple-choice>
+        <app-exercise-translation *ngSwitchCase="'translation'" [exercise]="ex" [disabled]="showFeedback" (submitted)="onAnswer($event)"></app-exercise-translation>
+        <app-exercise-word-order *ngSwitchCase="'word_order'" [exercise]="ex" [disabled]="showFeedback" (submitted)="onAnswer($event)"></app-exercise-word-order>
+        <app-exercise-error-id *ngSwitchCase="'error_identification'" [exercise]="ex" [disabled]="showFeedback" (submitted)="onAnswer($event)"></app-exercise-error-id>
+      </ng-container>
+    </ng-container>
+
+    <app-exercise-feedback *ngIf="showFeedback && currentExercise" [correct]="lastCorrect" [explanation]="currentExercise.explanation" [xpGained]="lastXpGained" [exercise]="currentExercise"></app-exercise-feedback>
+
+    <div class="verb-master-session__next" *ngIf="showFeedback">
+      <evm-button variant="primary" (click)="next()">
+        <span class="evm-icon-text">
+          {{ currentIndex >= exercises.length - 1 ? 'Ver resultado' : 'Próxima questão' }}
+          <evm-icon *ngIf="currentIndex < exercises.length - 1" name="arrow-right" [size]="16"></evm-icon>
+        </span>
+      </evm-button>
+    </div>
+  </evm-card>
+</section>
+
+<section class="verb-master-session evm-container" *ngIf="loading">
+  <evm-card variant="sage"><p>Preparando desafio...</p></evm-card>
+</section>
+
+<section class="verb-master-session evm-container" *ngIf="finished">
+  <evm-card [variant]="certified ? 'green' : 'sage'">
+    <h1>{{ certified ? 'Parabéns! Você é Verb Master!' : 'Desafio concluído' }}</h1>
+    <p>{{ sessionCorrect }}/{{ exercises.length }} acertos ({{ accuracyPercent }}%) · {{ sessionXp }} XP</p>
+    <p *ngIf="!certified">Você precisa de {{ passPercent }}% para a certificação. Tente novamente!</p>
+    <evm-badge variant="positive" *ngIf="certified">
+      <span class="evm-icon-text">
+        <evm-icon name="trophy" [size]="14"></evm-icon>
+        Certificação Verb Master
+      </span>
+    </evm-badge>
+  </evm-card>
+
+  <div class="verb-master-session__actions">
+    <evm-button variant="primary" (click)="backToVerbMaster()">Voltar ao Verb Master</evm-button>
+    <evm-button variant="secondary" routerLink="/">Dashboard</evm-button>
+  </div>
+</section>

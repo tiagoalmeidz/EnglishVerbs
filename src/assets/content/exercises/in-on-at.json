@@ -1,0 +1,2227 @@
+{
+  "exercises": [
+    {
+      "id": "in-on-at-mu-001",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "The keys are _____ the kitchen counter.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Superfície plana → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-002",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I have a meeting _____ 9:00 AM tomorrow.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "Horário exato → at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-003",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "My birthday is _____ October.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Meses → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-004",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "They love to go skiing _____ winter.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Estações do ano → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-005",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "He lives _____ a beautiful apartment in London.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Espaço/cidade → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-006",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The grocery store is located _____ 55 Main Street.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "Endereço específico → at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-007",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "We usually relax _____ the weekend.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fim de semana (AmE) → on the weekend.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-008",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The project needs to be finished _____ two weeks.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Período de tempo → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-009",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-03",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "She was born _____ July 4th.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Datas → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-010",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I will meet you _____ the bus stop.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ponto específico → at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-011",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-03",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "The report is _____ the desk.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Superfície → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-012",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "My family loves to travel _____ December.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Meses → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-013",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I saw an interesting documentary _____ TV last night.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mídia → on TV.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-014",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "The missing papers were found _____ the drawer.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dentro de → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-015",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "She was born _____ a Tuesday.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dias da semana → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-016",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "There is a lot of traffic _____ the highway today.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vias/estradas → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-017",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "He spent his childhood _____ Brazil.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Países → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-018",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Please write your name _____ the top of the page.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ponto específico → at the top.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-019",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Technology has changed a lot _____ the 21st century.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Séculos/periodos longos → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-020",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I left my sunglasses _____ the kitchen table.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Superfície → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-021",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The API keys are stored _____ the .env file.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dentro de arquivo → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-022",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "We deploy new builds _____ Friday afternoons.",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dias da semana → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-023",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "The standup starts _____ 9:30 AM.",
+      "options": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Horário exato → at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-024",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Our microservices run _____ Docker containers in the cloud.",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dentro de containers → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-025",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "The keys are _____ the kitchen counter.",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "Superfície plana → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-026",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I have a meeting _____ 9:00 AM tomorrow.",
+      "options": [
+        "on",
+        "at",
+        "in"
+      ],
+      "correctIndex": 1,
+      "explanation": "Horário exato → at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-027",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "My birthday is _____ October.",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "correctIndex": 0,
+      "explanation": "Meses → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-028",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "They love to go skiing _____ winter.",
+      "options": [
+        "on",
+        "at",
+        "in"
+      ],
+      "correctIndex": 2,
+      "explanation": "Estações do ano → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-029",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "He lives _____ a beautiful apartment in London.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "Espaço/cidade → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-030",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-07",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "The grocery store is located _____ 55 Main Street.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0,
+      "explanation": "Endereço específico → at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-031",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "We usually relax _____ the weekend.",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fim de semana (AmE) → on the weekend.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-mu-032",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The project needs to be finished _____ two weeks.",
+      "options": [
+        "at",
+        "in",
+        "on"
+      ],
+      "correctIndex": 1,
+      "explanation": "Período de tempo → in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-001",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "As chaves estão no balcão da cozinha.",
+      "acceptedAnswers": [
+        "The keys are on the kitchen counter."
+      ],
+      "explanation": "On para superfície.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-002",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She was born in October.",
+      "acceptedAnswers": [
+        "Ela nasceu em outubro."
+      ],
+      "explanation": "Meses com in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-003",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou te encontrar no ponto de ônibus.",
+      "acceptedAnswers": [
+        "I will meet you at the bus stop."
+      ],
+      "explanation": "At para ponto.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-004",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "I saw a documentary on TV.",
+      "acceptedAnswers": [
+        "Vi um documentário na TV."
+      ],
+      "explanation": "On TV.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-005",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele morou no Brasil na infância.",
+      "acceptedAnswers": [
+        "He spent his childhood in Brazil.",
+        "He lived in Brazil in his childhood."
+      ],
+      "explanation": "Países com in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-006",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "O bug está em produção.",
+      "acceptedAnswers": [
+        "The bug is in production."
+      ],
+      "explanation": "In production (expressão fixa).",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-007",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She works on the frontend team.",
+      "acceptedAnswers": [
+        "Ela trabalha no time de frontend.",
+        "Ela trabalha na equipe de frontend."
+      ],
+      "explanation": "On the team.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-008",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "As chaves estão no balcão da cozinha.",
+      "acceptedAnswers": [
+        "The keys are on the kitchen counter."
+      ],
+      "explanation": "On para superfície.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-009",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She was born in October.",
+      "acceptedAnswers": [
+        "Ela nasceu em outubro."
+      ],
+      "explanation": "Meses com in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-010",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou te encontrar no ponto de ônibus.",
+      "acceptedAnswers": [
+        "I will meet you at the bus stop."
+      ],
+      "explanation": "At para ponto.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-011",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "I saw a documentary on TV.",
+      "acceptedAnswers": [
+        "Vi um documentário na TV."
+      ],
+      "explanation": "On TV.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-012",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele morou no Brasil na infância.",
+      "acceptedAnswers": [
+        "He spent his childhood in Brazil.",
+        "He lived in Brazil in his childhood."
+      ],
+      "explanation": "Países com in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-013",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "O bug está em produção.",
+      "acceptedAnswers": [
+        "The bug is in production."
+      ],
+      "explanation": "In production (expressão fixa).",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-014",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She works on the frontend team.",
+      "acceptedAnswers": [
+        "Ela trabalha no time de frontend.",
+        "Ela trabalha na equipe de frontend."
+      ],
+      "explanation": "On the team.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-015",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "As chaves estão no balcão da cozinha.",
+      "acceptedAnswers": [
+        "The keys are on the kitchen counter."
+      ],
+      "explanation": "On para superfície.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-016",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She was born in October.",
+      "acceptedAnswers": [
+        "Ela nasceu em outubro."
+      ],
+      "explanation": "Meses com in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-017",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou te encontrar no ponto de ônibus.",
+      "acceptedAnswers": [
+        "I will meet you at the bus stop."
+      ],
+      "explanation": "At para ponto.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-018",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "I saw a documentary on TV.",
+      "acceptedAnswers": [
+        "Vi um documentário na TV."
+      ],
+      "explanation": "On TV.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-019",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele morou no Brasil na infância.",
+      "acceptedAnswers": [
+        "He spent his childhood in Brazil.",
+        "He lived in Brazil in his childhood."
+      ],
+      "explanation": "Países com in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-020",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "O bug está em produção.",
+      "acceptedAnswers": [
+        "The bug is in production."
+      ],
+      "explanation": "In production (expressão fixa).",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-021",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-07",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She works on the frontend team.",
+      "acceptedAnswers": [
+        "Ela trabalha no time de frontend.",
+        "Ela trabalha na equipe de frontend."
+      ],
+      "explanation": "On the team.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-022",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "As chaves estão no balcão da cozinha.",
+      "acceptedAnswers": [
+        "The keys are on the kitchen counter."
+      ],
+      "explanation": "On para superfície.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-023",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She was born in October.",
+      "acceptedAnswers": [
+        "Ela nasceu em outubro."
+      ],
+      "explanation": "Meses com in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-024",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou te encontrar no ponto de ônibus.",
+      "acceptedAnswers": [
+        "I will meet you at the bus stop."
+      ],
+      "explanation": "At para ponto.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-025",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "I saw a documentary on TV.",
+      "acceptedAnswers": [
+        "Vi um documentário na TV."
+      ],
+      "explanation": "On TV.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-026",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele morou no Brasil na infância.",
+      "acceptedAnswers": [
+        "He spent his childhood in Brazil.",
+        "He lived in Brazil in his childhood."
+      ],
+      "explanation": "Países com in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-027",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "O bug está em produção.",
+      "acceptedAnswers": [
+        "The bug is in production."
+      ],
+      "explanation": "In production (expressão fixa).",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-028",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She works on the frontend team.",
+      "acceptedAnswers": [
+        "Ela trabalha no time de frontend.",
+        "Ela trabalha na equipe de frontend."
+      ],
+      "explanation": "On the team.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-029",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "As chaves estão no balcão da cozinha.",
+      "acceptedAnswers": [
+        "The keys are on the kitchen counter."
+      ],
+      "explanation": "On para superfície.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-030",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She was born in October.",
+      "acceptedAnswers": [
+        "Ela nasceu em outubro."
+      ],
+      "explanation": "Meses com in.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-tr-031",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou te encontrar no ponto de ônibus.",
+      "acceptedAnswers": [
+        "I will meet you at the bus stop."
+      ],
+      "explanation": "At para ponto.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-001",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "keys",
+        "are",
+        "on",
+        "the",
+        "counter",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "keys",
+        "are",
+        "on",
+        "the",
+        "counter",
+        "."
+      ],
+      "explanation": "On the counter.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-002",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "I",
+        "have",
+        "a",
+        "meeting",
+        "at",
+        "9",
+        "AM",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "a",
+        "meeting",
+        "at",
+        "9",
+        "AM",
+        "."
+      ],
+      "explanation": "At 9 AM.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-003",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-03",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "was",
+        "born",
+        "on",
+        "July",
+        "4th",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "born",
+        "on",
+        "July",
+        "4th",
+        "."
+      ],
+      "explanation": "On + date.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-004",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "papers",
+        "are",
+        "in",
+        "the",
+        "drawer",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "papers",
+        "are",
+        "in",
+        "the",
+        "drawer",
+        "."
+      ],
+      "explanation": "In the drawer.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-005",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "We",
+        "relax",
+        "on",
+        "the",
+        "weekend",
+        "."
+      ],
+      "correctOrder": [
+        "We",
+        "relax",
+        "on",
+        "the",
+        "weekend",
+        "."
+      ],
+      "explanation": "On the weekend.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-006",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "docs",
+        "are",
+        "on",
+        "GitHub",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "docs",
+        "are",
+        "on",
+        "GitHub",
+        "."
+      ],
+      "explanation": "On GitHub (plataforma).",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-007",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "We",
+        "met",
+        "at",
+        "the",
+        "office",
+        "yesterday",
+        "."
+      ],
+      "correctOrder": [
+        "We",
+        "met",
+        "at",
+        "the",
+        "office",
+        "yesterday",
+        "."
+      ],
+      "explanation": "At the office.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-008",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "counter",
+        "the",
+        "on",
+        "are",
+        "keys",
+        "The"
+      ],
+      "correctOrder": [
+        "The",
+        "keys",
+        "are",
+        "on",
+        "the",
+        "counter",
+        "."
+      ],
+      "explanation": "On the counter.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-009",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "I",
+        "have",
+        "a",
+        "meeting",
+        "at",
+        "9",
+        "AM",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "a",
+        "meeting",
+        "at",
+        "9",
+        "AM",
+        "."
+      ],
+      "explanation": "At 9 AM.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-010",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-03",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "4th",
+        "July",
+        "on",
+        "born",
+        "was",
+        "She"
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "born",
+        "on",
+        "July",
+        "4th",
+        "."
+      ],
+      "explanation": "On + date.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-011",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "papers",
+        "are",
+        "in",
+        "the",
+        "drawer",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "papers",
+        "are",
+        "in",
+        "the",
+        "drawer",
+        "."
+      ],
+      "explanation": "In the drawer.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-012",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "weekend",
+        "the",
+        "on",
+        "relax",
+        "We"
+      ],
+      "correctOrder": [
+        "We",
+        "relax",
+        "on",
+        "the",
+        "weekend",
+        "."
+      ],
+      "explanation": "On the weekend.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-013",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "docs",
+        "are",
+        "on",
+        "GitHub",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "docs",
+        "are",
+        "on",
+        "GitHub",
+        "."
+      ],
+      "explanation": "On GitHub (plataforma).",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-014",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "yesterday",
+        "office",
+        "the",
+        "at",
+        "met",
+        "We"
+      ],
+      "correctOrder": [
+        "We",
+        "met",
+        "at",
+        "the",
+        "office",
+        "yesterday",
+        "."
+      ],
+      "explanation": "At the office.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-015",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "keys",
+        "are",
+        "on",
+        "the",
+        "counter",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "keys",
+        "are",
+        "on",
+        "the",
+        "counter",
+        "."
+      ],
+      "explanation": "On the counter.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-016",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "AM",
+        "9",
+        "at",
+        "meeting",
+        "a",
+        "have",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "a",
+        "meeting",
+        "at",
+        "9",
+        "AM",
+        "."
+      ],
+      "explanation": "At 9 AM.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-017",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "was",
+        "born",
+        "on",
+        "July",
+        "4th",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "born",
+        "on",
+        "July",
+        "4th",
+        "."
+      ],
+      "explanation": "On + date.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-018",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "drawer",
+        "the",
+        "in",
+        "are",
+        "papers",
+        "The"
+      ],
+      "correctOrder": [
+        "The",
+        "papers",
+        "are",
+        "in",
+        "the",
+        "drawer",
+        "."
+      ],
+      "explanation": "In the drawer.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-019",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "We",
+        "relax",
+        "on",
+        "the",
+        "weekend",
+        "."
+      ],
+      "correctOrder": [
+        "We",
+        "relax",
+        "on",
+        "the",
+        "weekend",
+        "."
+      ],
+      "explanation": "On the weekend.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-020",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "GitHub",
+        "on",
+        "are",
+        "docs",
+        "The"
+      ],
+      "correctOrder": [
+        "The",
+        "docs",
+        "are",
+        "on",
+        "GitHub",
+        "."
+      ],
+      "explanation": "On GitHub (plataforma).",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-021",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "We",
+        "met",
+        "at",
+        "the",
+        "office",
+        "yesterday",
+        "."
+      ],
+      "correctOrder": [
+        "We",
+        "met",
+        "at",
+        "the",
+        "office",
+        "yesterday",
+        "."
+      ],
+      "explanation": "At the office.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-022",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "counter",
+        "the",
+        "on",
+        "are",
+        "keys",
+        "The"
+      ],
+      "correctOrder": [
+        "The",
+        "keys",
+        "are",
+        "on",
+        "the",
+        "counter",
+        "."
+      ],
+      "explanation": "On the counter.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-023",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "I",
+        "have",
+        "a",
+        "meeting",
+        "at",
+        "9",
+        "AM",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "a",
+        "meeting",
+        "at",
+        "9",
+        "AM",
+        "."
+      ],
+      "explanation": "At 9 AM.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-024",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-03",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "4th",
+        "July",
+        "on",
+        "born",
+        "was",
+        "She"
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "born",
+        "on",
+        "July",
+        "4th",
+        "."
+      ],
+      "explanation": "On + date.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-025",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "papers",
+        "are",
+        "in",
+        "the",
+        "drawer",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "papers",
+        "are",
+        "in",
+        "the",
+        "drawer",
+        "."
+      ],
+      "explanation": "In the drawer.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-026",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "weekend",
+        "the",
+        "on",
+        "relax",
+        "We"
+      ],
+      "correctOrder": [
+        "We",
+        "relax",
+        "on",
+        "the",
+        "weekend",
+        "."
+      ],
+      "explanation": "On the weekend.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-027",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "docs",
+        "are",
+        "on",
+        "GitHub",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "docs",
+        "are",
+        "on",
+        "GitHub",
+        "."
+      ],
+      "explanation": "On GitHub (plataforma).",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-028",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "yesterday",
+        "office",
+        "the",
+        "at",
+        "met",
+        "We"
+      ],
+      "correctOrder": [
+        "We",
+        "met",
+        "at",
+        "the",
+        "office",
+        "yesterday",
+        "."
+      ],
+      "explanation": "At the office.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-029",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "keys",
+        "are",
+        "on",
+        "the",
+        "counter",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "keys",
+        "are",
+        "on",
+        "the",
+        "counter",
+        "."
+      ],
+      "explanation": "On the counter.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-030",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "AM",
+        "9",
+        "at",
+        "meeting",
+        "a",
+        "have",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "a",
+        "meeting",
+        "at",
+        "9",
+        "AM",
+        "."
+      ],
+      "explanation": "At 9 AM.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-wo-031",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-03",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "was",
+        "born",
+        "on",
+        "July",
+        "4th",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "born",
+        "on",
+        "July",
+        "4th",
+        "."
+      ],
+      "explanation": "On + date.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-001",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-09",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "My birthday is at October.",
+      "correctSentence": "My birthday is in October.",
+      "explanation": "Meses → in, não at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-002",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The keys are in the kitchen counter.",
+      "correctSentence": "The keys are on the kitchen counter.",
+      "explanation": "Superfície → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-003",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have a meeting in 9:00 AM.",
+      "correctSentence": "I have a meeting at 9:00 AM.",
+      "explanation": "Horário → at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-004",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She was born in July 4th.",
+      "correctSentence": "She was born on July 4th.",
+      "explanation": "Datas → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-005",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I saw a documentary in TV.",
+      "correctSentence": "I saw a documentary on TV.",
+      "explanation": "Mídia → on TV.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-006",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The sprint ends in Friday.",
+      "correctSentence": "The sprint ends on Friday.",
+      "explanation": "Dias → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-007",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-07",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He works in the DevOps team.",
+      "correctSentence": "He works on the DevOps team.",
+      "explanation": "Team → on the team.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-008",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-09",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "My birthday is at October.",
+      "correctSentence": "My birthday is in October.",
+      "explanation": "Meses → in, não at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-009",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The keys are in the kitchen counter.",
+      "correctSentence": "The keys are on the kitchen counter.",
+      "explanation": "Superfície → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-010",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have a meeting in 9:00 AM.",
+      "correctSentence": "I have a meeting at 9:00 AM.",
+      "explanation": "Horário → at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-011",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She was born in July 4th.",
+      "correctSentence": "She was born on July 4th.",
+      "explanation": "Datas → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-012",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I saw a documentary in TV.",
+      "correctSentence": "I saw a documentary on TV.",
+      "explanation": "Mídia → on TV.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-013",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The sprint ends in Friday.",
+      "correctSentence": "The sprint ends on Friday.",
+      "explanation": "Dias → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-014",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-07",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He works in the DevOps team.",
+      "correctSentence": "He works on the DevOps team.",
+      "explanation": "Team → on the team.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-015",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-09",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "My birthday is at October.",
+      "correctSentence": "My birthday is in October.",
+      "explanation": "Meses → in, não at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-016",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The keys are in the kitchen counter.",
+      "correctSentence": "The keys are on the kitchen counter.",
+      "explanation": "Superfície → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-017",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have a meeting in 9:00 AM.",
+      "correctSentence": "I have a meeting at 9:00 AM.",
+      "explanation": "Horário → at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-018",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-03",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She was born in July 4th.",
+      "correctSentence": "She was born on July 4th.",
+      "explanation": "Datas → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-019",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I saw a documentary in TV.",
+      "correctSentence": "I saw a documentary on TV.",
+      "explanation": "Mídia → on TV.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-020",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The sprint ends in Friday.",
+      "correctSentence": "The sprint ends on Friday.",
+      "explanation": "Dias → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-021",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-07",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He works in the DevOps team.",
+      "correctSentence": "He works on the DevOps team.",
+      "explanation": "Team → on the team.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-022",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-09",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "My birthday is at October.",
+      "correctSentence": "My birthday is in October.",
+      "explanation": "Meses → in, não at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-023",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The keys are in the kitchen counter.",
+      "correctSentence": "The keys are on the kitchen counter.",
+      "explanation": "Superfície → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-024",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have a meeting in 9:00 AM.",
+      "correctSentence": "I have a meeting at 9:00 AM.",
+      "explanation": "Horário → at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-025",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She was born in July 4th.",
+      "correctSentence": "She was born on July 4th.",
+      "explanation": "Datas → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-026",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I saw a documentary in TV.",
+      "correctSentence": "I saw a documentary on TV.",
+      "explanation": "Mídia → on TV.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-027",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-06",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The sprint ends in Friday.",
+      "correctSentence": "The sprint ends on Friday.",
+      "explanation": "Dias → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-028",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-07",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He works in the DevOps team.",
+      "correctSentence": "He works on the DevOps team.",
+      "explanation": "Team → on the team.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-029",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-09",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "My birthday is at October.",
+      "correctSentence": "My birthday is in October.",
+      "explanation": "Meses → in, não at.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-030",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-05",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The keys are in the kitchen counter.",
+      "correctSentence": "The keys are on the kitchen counter.",
+      "explanation": "Superfície → on.",
+      "xpReward": 10
+    },
+    {
+      "id": "in-on-at-er-031",
+      "moduleId": "in-on-at",
+      "lessonId": "in-on-at-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have a meeting in 9:00 AM.",
+      "correctSentence": "I have a meeting at 9:00 AM.",
+      "explanation": "Horário → at.",
+      "xpReward": 10
+    }
+  ]
+}

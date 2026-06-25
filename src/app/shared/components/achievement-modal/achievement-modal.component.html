@@ -1,0 +1,17 @@
+<div
+  class="achievement-modal"
+  *ngIf="achievementId && achievement as item"
+  role="dialog"
+  aria-modal="true">
+  <div class="achievement-modal__backdrop" (click)="close()"></div>
+
+  <div class="achievement-modal__panel" (click)="$event.stopPropagation()">
+    <span class="achievement-modal__icon">
+      <evm-icon [name]="item.icon" [size]="40" [boxed]="true" [boxSize]="72"></evm-icon>
+    </span>
+    <h2 class="achievement-modal__title">Conquista desbloqueada!</h2>
+    <p class="achievement-modal__name">{{ item.title }}</p>
+    <p class="achievement-modal__description">{{ item.description }}</p>
+    <evm-button variant="primary" (click)="close()">Continuar</evm-button>
+  </div>
+</div>

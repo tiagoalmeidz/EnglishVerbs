@@ -1,0 +1,68 @@
+@import '../../../../../styles/wise-tokens';
+@import '../../../../../styles/typography';
+
+.exercise-wo {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xl;
+
+  &__prompt {
+    @include text-body-lg;
+    margin: 0;
+    color: $color-ink;
+  }
+
+  &__label {
+    @include text-body-sm-strong;
+    display: block;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__area {
+    min-height: 56px;
+    padding: $spacing-md;
+    background: $color-canvas-soft;
+    border-radius: $radius-xl;
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-sm;
+    align-items: center;
+  }
+
+  &__pool {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-sm;
+  }
+
+  &__chip {
+    @include text-body-md;
+    min-height: 44px;
+    padding: $spacing-sm $spacing-md;
+    background: $color-canvas;
+    border: 2px solid $color-canvas-soft;
+    border-radius: $radius-pill;
+    cursor: pointer;
+
+    &--selected {
+      border-color: $color-positive;
+      background: $color-primary-pale;
+    }
+
+    &:disabled {
+      cursor: default;
+      opacity: 0.7;
+    }
+  }
+
+  &__placeholder {
+    @include text-body-sm;
+    color: $color-mute;
+  }
+
+  &__actions {
+    display: flex;
+    gap: $spacing-md;
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,219 @@
+@import '../../../../styles/wise-tokens';
+@import '../../../../styles/typography';
+
+.exercise-session {
+  max-width: 720px;
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: $spacing-lg;
+    flex-wrap: wrap;
+    gap: $spacing-md;
+  }
+
+  &__badges {
+    display: flex;
+    gap: $spacing-sm;
+    flex-wrap: wrap;
+  }
+
+  &__back {
+    @include text-body-sm-strong;
+    text-decoration: none;
+    color: $color-body;
+
+    &:hover {
+      color: $color-ink;
+    }
+  }
+
+  &__meta {
+    display: flex;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-xl;
+    flex-wrap: wrap;
+  }
+
+  &__next {
+    margin-top: $spacing-xl;
+  }
+}
+
+.summary {
+  &__title {
+    @include text-display-xs;
+    margin: 0 0 $spacing-sm;
+  }
+
+  &__subtitle {
+    @include text-body-lg;
+    margin: 0 0 $spacing-xl;
+    color: $color-body;
+  }
+
+  &__stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: $spacing-lg;
+    margin-bottom: $spacing-xl;
+
+    @media (max-width: $breakpoint-tablet) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  &__stat {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-xs;
+    text-align: center;
+  }
+
+  &__value {
+    @include text-display-xs;
+    font-size: 28px;
+  }
+
+  &__label {
+    @include text-body-sm;
+    color: $color-mute;
+  }
+
+  &__level-up {
+    margin-top: $spacing-md;
+  }
+
+  &__achievements-title {
+    @include text-body-sm-strong;
+    font-size: 18px;
+    margin: 0 0 $spacing-lg;
+  }
+
+  &__achievements {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-md;
+  }
+
+  &__achievement {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+    padding: $spacing-md;
+    background: $color-primary-pale;
+    border-radius: $radius-xl;
+  }
+
+  &__achievement-icon {
+    display: inline-flex;
+    flex-shrink: 0;
+  }
+
+  &__achievement-name {
+    @include text-body-md-strong;
+  }
+
+  &__actions {
+    display: flex;
+    gap: $spacing-md;
+    margin-top: $spacing-xl;
+    flex-wrap: wrap;
+  }
+
+  &__review-title {
+    @include text-body-sm-strong;
+    font-size: 18px;
+    margin: 0 0 $spacing-lg;
+  }
+
+  &__review-hint {
+    @include text-body-sm;
+    margin: 0 0 $spacing-lg;
+    color: $color-body;
+    line-height: 1.6;
+  }
+
+  &__review-actions {
+    display: flex;
+    gap: $spacing-md;
+    flex-wrap: wrap;
+  }
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.review-item {
+  padding: $spacing-lg;
+  border-radius: $radius-xl;
+  border: 2px solid $color-canvas-soft;
+
+  &--correct {
+    background: $color-primary-pale;
+    border-color: $color-positive;
+  }
+
+  &--incorrect {
+    background: $color-error-soft;
+    border-color: $color-negative;
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $spacing-md;
+    margin-bottom: $spacing-md;
+    flex-wrap: wrap;
+  }
+
+  &__type {
+    @include text-caption;
+    text-transform: capitalize;
+  }
+
+  &__prompt {
+    @include text-body-md-strong;
+    margin: 0 0 $spacing-md;
+  }
+
+  &__answers {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-md;
+  }
+
+  &__answer {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-xs;
+  }
+
+  &__label {
+    @include text-caption;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  &__text {
+    @include text-body-md;
+
+    &--correct {
+      color: $color-positive-deep;
+      font-weight: 600;
+    }
+  }
+
+  &__explanation {
+    @include text-body-sm;
+    margin: 0;
+    color: $color-body;
+    line-height: 1.6;
+  }
+}

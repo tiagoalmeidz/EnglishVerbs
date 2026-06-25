@@ -1,0 +1,10 @@
+<button
+  [type]="type"
+  class="evm-button"
+  [class.evm-button--primary]="variant === 'primary'"
+  [class.evm-button--secondary]="variant === 'secondary'"
+  [class.evm-button--tertiary]="variant === 'tertiary'"
+  [class.evm-button--full]="fullWidth"
+  [disabled]="disabled">
+  <ng-content></ng-content>
+</button>

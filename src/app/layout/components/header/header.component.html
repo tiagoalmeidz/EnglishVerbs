@@ -1,0 +1,35 @@
+<header class="header">
+  <div class="header__inner evm-container">
+    <a routerLink="/" class="header__brand">
+      <evm-ta-logo class="header__logo" [size]="40"></evm-ta-logo>
+      <span class="header__title">English Verbs</span>
+    </a>
+
+    <nav class="header__nav">
+      <a routerLink="/" routerLinkActive="header__link--active" [routerLinkActiveOptions]="{ exact: true }">
+        Dashboard
+      </a>
+      <a routerLink="/estatisticas" routerLinkActive="header__link--active">
+        Estatísticas
+      </a>
+      <a routerLink="/revisao" routerLinkActive="header__link--active">
+        Revisão
+      </a>
+      <a routerLink="/verb-master" routerLinkActive="header__link--active">
+        Verb Master
+      </a>
+    </nav>
+
+    <div class="header__stats">
+      <evm-badge variant="positive">
+        <evm-icon name="zap" [size]="14"></evm-icon>
+        {{ progress.xp }} XP
+      </evm-badge>
+      <evm-badge variant="neutral">
+        <evm-icon name="flame" [size]="14"></evm-icon>
+        {{ progress.streak }} dias
+      </evm-badge>
+      <evm-badge variant="neutral">Nível {{ progress.level }}</evm-badge>
+    </div>
+  </div>
+</header>

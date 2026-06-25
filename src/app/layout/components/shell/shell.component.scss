@@ -1,0 +1,35 @@
+@import '../../../../styles/wise-tokens';
+@import '../../../../styles/typography';
+
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  &__main {
+    flex: 1;
+    padding: $spacing-2xl 0 $spacing-3xl;
+  }
+
+  &__footer {
+    background-color: $color-ink;
+    color: $color-canvas-soft;
+    padding: $spacing-xl 0;
+  }
+
+  &__footer-inner {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+  }
+
+  &__footer-logo {
+    border-radius: $radius-sm;
+  }
+
+  &__footer p {
+    @include text-body-sm;
+    margin: 0;
+    color: $color-canvas-soft;
+  }
+}

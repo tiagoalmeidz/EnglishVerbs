@@ -1,0 +1,14 @@
+<a [routerLink]="['/modulos', moduleId]" class="module-card-link">
+  <evm-card variant="content" [clickable]="true">
+    <div class="module-card">
+      <evm-icon class="module-card__icon" [name]="icon" [size]="20" [boxed]="true"></evm-icon>
+      <h3 class="module-card__title">{{ title }}</h3>
+      <p class="module-card__description">{{ description }}</p>
+      <div class="module-card__meta">
+        <span>{{ lessonCount }} lições</span>
+        <span>{{ exerciseCount }} exercícios</span>
+      </div>
+      <evm-badge [variant]="badgeVariant">{{ statusLabel }}</evm-badge>
+    </div>
+  </evm-card>
+</a>

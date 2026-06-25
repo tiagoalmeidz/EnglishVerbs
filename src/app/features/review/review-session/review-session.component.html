@@ -1,0 +1,100 @@
+<section class="review-session evm-container" *ngIf="!finished && !loading">
+  <nav class="review-session__nav">
+    <a routerLink="/revisao" class="review-session__back evm-icon-link">
+      <evm-icon name="arrow-left" [size]="16"></evm-icon>
+      Voltar à revisão
+    </a>
+    <evm-badge variant="neutral" *ngIf="currentExercise">
+      {{ currentIndex + 1 }} / {{ exercises.length }}
+    </evm-badge>
+  </nav>
+
+  <evm-progress-bar [value]="progressPercent" label="Progresso da revisão"></evm-progress-bar>
+
+  <evm-card variant="content" *ngIf="currentExercise as exercise">
+    <div class="review-session__meta">
+      <evm-badge variant="neutral">{{ formatExerciseType(exercise.type) }}</evm-badge>
+      <evm-badge variant="neutral">{{ exercise.difficulty }}</evm-badge>
+    </div>
+
+    <ng-container *ngFor="let ex of [exercise]; trackBy: trackByExerciseId">
+      <ng-container [ngSwitch]="ex.type">
+        <app-exercise-multiple-choice
+          *ngSwitchCase="'multiple_choice'"
+          [exercise]="ex"
+          [disabled]="showFeedback"
+          (submitted)="onAnswer($event)">
+        </app-exercise-multiple-choice>
+
+        <app-exercise-translation
+          *ngSwitchCase="'translation'"
+          [exercise]="ex"
+          [disabled]="showFeedback"
+          (submitted)="onAnswer($event)">
+        </app-exercise-translation>
+
+        <app-exercise-word-order
+          *ngSwitchCase="'word_order'"
+          [exercise]="ex"
+          [disabled]="showFeedback"
+          (submitted)="onAnswer($event)">
+        </app-exercise-word-order>
+
+        <app-exercise-error-id
+          *ngSwitchCase="'error_identification'"
+          [exercise]="ex"
+          [disabled]="showFeedback"
+          (submitted)="onAnswer($event)">
+        </app-exercise-error-id>
+      </ng-container>
+    </ng-container>
+
+    <app-exercise-feedback
+      *ngIf="showFeedback && currentExercise"
+      [correct]="lastCorrect"
+      [explanation]="currentExercise.explanation"
+      [xpGained]="lastXpGained"
+      [exercise]="currentExercise">
+    </app-exercise-feedback>
+
+    <div class="review-session__next" *ngIf="showFeedback">
+      <evm-button variant="primary" (click)="next()">
+        <span class="evm-icon-text">
+          {{ currentIndex >= exercises.length - 1 ? 'Ver resultado' : 'Próxima questão' }}
+          <evm-icon *ngIf="currentIndex < exercises.length - 1" name="arrow-right" [size]="16"></evm-icon>
+        </span>
+      </evm-button>
+    </div>
+  </evm-card>
+
+  <evm-card variant="sage" *ngIf="exercises.length === 0">
+    <p>Nenhum exercício pendente para hoje.</p>
+    <evm-button variant="primary" (click)="backToReview()">Voltar</evm-button>
+  </evm-card>
+</section>
+
+<section class="review-session evm-container" *ngIf="loading">
+  <evm-card variant="sage"><p>Carregando revisão...</p></evm-card>
+</section>
+
+<section class="review-session evm-container" *ngIf="finished">
+  <evm-card variant="green">
+    <h1 class="review-session__title">Revisão concluída!</h1>
+    <p class="review-session__result">{{ sessionCorrect }}/{{ exercises.length }} acertos · {{ sessionXp }} XP</p>
+  </evm-card>
+
+  <evm-card variant="content" *ngIf="sessionAchievements.length > 0">
+    <h2>Conquistas desbloqueadas</h2>
+    <div class="review-session__achievements">
+      <div class="review-session__achievement evm-icon-text" *ngFor="let id of sessionAchievements">
+        <evm-icon [name]="getAchievementIcon(id)" [size]="20" [boxed]="true" [boxSize]="36"></evm-icon>
+        {{ getAchievementTitle(id) }}
+      </div>
+    </div>
+  </evm-card>
+
+  <div class="review-session__actions">
+    <evm-button variant="primary" (click)="backToReview()">Voltar à revisão</evm-button>
+    <evm-button variant="secondary" routerLink="/">Dashboard</evm-button>
+  </div>
+</section>

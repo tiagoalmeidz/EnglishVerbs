@@ -1,0 +1,22 @@
+<div
+  class="confirm-dialog"
+  *ngIf="visible"
+  role="dialog"
+  aria-modal="true"
+  [attr.aria-labelledby]="'confirm-dialog-title'">
+  <div class="confirm-dialog__backdrop" (click)="onBackdropClick()"></div>
+
+  <div class="confirm-dialog__panel" (click)="onPanelClick($event)">
+    <h2 class="confirm-dialog__title" id="confirm-dialog-title">{{ title }}</h2>
+    <p class="confirm-dialog__message">{{ message }}</p>
+
+    <div class="confirm-dialog__actions">
+      <evm-button variant="secondary" (click)="cancelled.emit()">
+        {{ cancelText }}
+      </evm-button>
+      <evm-button variant="primary" (click)="confirmed.emit()">
+        {{ confirmText }}
+      </evm-button>
+    </div>
+  </div>
+</div>

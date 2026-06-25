@@ -1,0 +1,23 @@
+@import '../../../styles/wise-tokens';
+@import '../../../styles/typography';
+
+.not-found {
+  max-width: 480px;
+  margin: 0 auto;
+  text-align: center;
+
+  &__title {
+    @include text-display-sm;
+    margin-bottom: $spacing-md;
+  }
+
+  &__message {
+    @include text-body-lg;
+    margin: 0 0 $spacing-xl;
+  }
+
+  a {
+    display: inline-block;
+    text-decoration: none;
+  }
+}

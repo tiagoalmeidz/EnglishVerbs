@@ -1,0 +1,9 @@
+<div
+  class="evm-card"
+  [class.evm-card--content]="variant === 'content'"
+  [class.evm-card--sage]="variant === 'sage'"
+  [class.evm-card--green]="variant === 'green'"
+  [class.evm-card--dark]="variant === 'dark'"
+  [class.evm-card--clickable]="clickable">
+  <ng-content></ng-content>
+</div>

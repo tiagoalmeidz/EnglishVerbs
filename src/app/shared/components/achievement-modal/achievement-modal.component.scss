@@ -1,0 +1,54 @@
+@import '../../../../styles/wise-tokens';
+@import '../../../../styles/typography';
+
+.achievement-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $spacing-xl;
+
+  &__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba($color-ink, 0.5);
+  }
+
+  &__panel {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    background: $color-primary-pale;
+    border: 2px solid $color-positive;
+    border-radius: $radius-xl;
+    padding: $spacing-2xl;
+    text-align: center;
+  }
+
+  &__icon {
+    display: flex;
+    justify-content: center;
+    margin-bottom: $spacing-md;
+  }
+
+  &__title {
+    @include text-body-md-strong;
+    font-size: 22px;
+    margin: 0 0 $spacing-sm;
+  }
+
+  &__name {
+    @include text-body-md-strong;
+    margin: 0 0 $spacing-md;
+    color: $color-positive-deep;
+  }
+
+  &__description {
+    @include text-body-sm;
+    margin: 0 0 $spacing-2xl;
+    color: $color-body;
+    line-height: 1.6;
+  }
+}

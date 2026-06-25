@@ -1,0 +1,212 @@
+{
+  "lessons": [
+    {
+      "id": "future-will-01",
+      "moduleId": "future-will",
+      "title": "Introdução ao Future (Will)",
+      "order": 1,
+      "explanation": "Will expressa previsões, promessas, decisões espontâneas e ofertas.",
+      "structure": "Subject + will + base verb",
+      "examples": [
+        {
+          "en": "I will help you.",
+          "pt": "Vou te ajudar."
+        },
+        {
+          "en": "It will rain tomorrow.",
+          "pt": "Vai chover amanhã."
+        }
+      ],
+      "commonMistakes": [
+        "Will é igual para todas as pessoas.",
+        "Contração: I'll, she'll."
+      ]
+    },
+    {
+      "id": "future-will-02",
+      "moduleId": "future-will",
+      "title": "Forma afirmativa",
+      "order": 2,
+      "explanation": "Will + verbo base (sem to).",
+      "structure": "Subject + will + base verb",
+      "examples": [
+        {
+          "en": "She will call you.",
+          "pt": "Ela vai te ligar."
+        },
+        {
+          "en": "We will be there.",
+          "pt": "Estaremos lá."
+        }
+      ],
+      "commonMistakes": [
+        "Will + base (não will to go).",
+        "He will go (não goes)."
+      ]
+    },
+    {
+      "id": "future-will-03",
+      "moduleId": "future-will",
+      "title": "Forma negativa",
+      "order": 3,
+      "explanation": "Will not (won't) + base verb.",
+      "structure": "Subject + will + not + base verb",
+      "examples": [
+        {
+          "en": "I won't forget.",
+          "pt": "Não vou esquecer."
+        },
+        {
+          "en": "They won't come.",
+          "pt": "Eles não virão."
+        }
+      ],
+      "commonMistakes": [
+        "Won't = will not.",
+        "Won't + base verb."
+      ]
+    },
+    {
+      "id": "future-will-04",
+      "moduleId": "future-will",
+      "title": "Forma interrogativa",
+      "order": 4,
+      "explanation": "Will + subject + base verb?",
+      "structure": "Will + subject + base verb?",
+      "examples": [
+        {
+          "en": "Will you join us?",
+          "pt": "Você vai se juntar a nós?"
+        },
+        {
+          "en": "Will it work?",
+          "pt": "Vai funcionar?"
+        }
+      ],
+      "commonMistakes": [
+        "Will she agree?",
+        "Short answers: Yes, I will."
+      ]
+    },
+    {
+      "id": "future-will-05",
+      "moduleId": "future-will",
+      "title": "Previsões",
+      "order": 5,
+      "explanation": "Previsões sem evidência forte: I think, probably, maybe + will.",
+      "structure": "I think + will + base verb",
+      "examples": [
+        {
+          "en": "I think it will snow.",
+          "pt": "Acho que vai nevar."
+        },
+        {
+          "en": "She will probably win.",
+          "pt": "Ela provavelmente vai ganhar."
+        }
+      ],
+      "commonMistakes": [
+        "Predictions with will.",
+        "Maybe she'll come."
+      ]
+    },
+    {
+      "id": "future-will-06",
+      "moduleId": "future-will",
+      "title": "Promessas e ofertas",
+      "order": 6,
+      "explanation": "Will para prometer ou oferecer algo.",
+      "structure": "I will + base verb (promise/offer)",
+      "examples": [
+        {
+          "en": "I will always love you.",
+          "pt": "Sempre vou te amar."
+        },
+        {
+          "en": "I'll open the door for you.",
+          "pt": "Abro a porta para você."
+        }
+      ],
+      "commonMistakes": [
+        "I'll help = offer.",
+        "Promise: I won't tell anyone."
+      ]
+    },
+    {
+      "id": "future-will-07",
+      "moduleId": "future-will",
+      "title": "Decisões espontâneas",
+      "order": 7,
+      "explanation": "Decisão tomada no momento da fala.",
+      "structure": "Oh! I will + base verb (spontaneous)",
+      "examples": [
+        {
+          "en": "I'll have the salad.",
+          "pt": "Vou querer a salada."
+        },
+        {
+          "en": "I'll answer the phone.",
+          "pt": "Vou atender o telefone."
+        }
+      ],
+      "commonMistakes": [
+        "Decided now → will.",
+        "Different from going to (planned)."
+      ]
+    },
+    {
+      "id": "future-will-08",
+      "moduleId": "future-will",
+      "title": "Will vs Going To",
+      "order": 8,
+      "explanation": "Will: espontâneo/previsão. Going to: plano/intenção.",
+      "structure": "Spontaneous: I'll call | Planned: I'm going to call",
+      "examples": [
+        {
+          "en": "The phone is ringing. I'll answer!",
+          "pt": "O telefone está tocando. Vou atender!"
+        }
+      ],
+      "commonMistakes": [
+        "Plan already made → going to.",
+        "Instant decision → will."
+      ]
+    },
+    {
+      "id": "future-will-09",
+      "moduleId": "future-will",
+      "title": "Will + be + -ing (futuro contínuo)",
+      "order": 9,
+      "explanation": "Ação em progresso no futuro.",
+      "structure": "Subject + will + be + verb-ing",
+      "examples": [
+        {
+          "en": "This time tomorrow, I will be flying to New York.",
+          "pt": "A esta hora amanhã, estarei voando para NY."
+        }
+      ],
+      "commonMistakes": [
+        "Will be + -ing.",
+        "Specific future moment."
+      ]
+    },
+    {
+      "id": "future-will-10",
+      "moduleId": "future-will",
+      "title": "Revisão do Future (Will)",
+      "order": 10,
+      "explanation": "Consolide will/won't, previsões, promessas e decisões.",
+      "structure": "Will + (not) + base verb",
+      "examples": [
+        {
+          "en": "Will they finish on time?",
+          "pt": "Eles vão terminar a tempo?"
+        }
+      ],
+      "commonMistakes": [
+        "Revise will vs going to.",
+        "Pratique contrações."
+      ]
+    }
+  ]
+}

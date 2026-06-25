@@ -1,0 +1,43 @@
+@import 'wise-tokens';
+@import 'typography';
+
+.evm-container {
+  width: 100%;
+  max-width: $container-max;
+  margin: 0 auto;
+  padding: 0 $spacing-xl;
+}
+
+.evm-section-title {
+  @include text-display-xs;
+  margin: 0 0 $spacing-lg;
+}
+
+.evm-section-subtitle {
+  @include text-body-md;
+  margin: 0 0 $spacing-xl;
+  color: $color-mute;
+}
+
+.evm-icon-link {
+  @include text-body-sm-strong;
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-sm;
+  text-decoration: none;
+  color: $color-body;
+
+  &:hover {
+    color: $color-ink;
+  }
+}
+
+.evm-icon-text {
+  display: inline-flex;
+  align-items: center;
+  gap: $spacing-sm;
+}
+
+.evm-icon-text--lg {
+  gap: $spacing-md;
+}

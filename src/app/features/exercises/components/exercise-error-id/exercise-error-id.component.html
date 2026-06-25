@@ -1,0 +1,14 @@
+<div class="exercise-err">
+  <p class="exercise-err__prompt">{{ exercise.prompt }}</p>
+  <p class="exercise-err__incorrect">{{ exercise.incorrectSentence }}</p>
+  <input
+    type="text"
+    class="exercise-err__input"
+    [(ngModel)]="answer"
+    [disabled]="disabled"
+    placeholder="Digite a frase corrigida..."
+    (keyup.enter)="submit()" />
+  <evm-button variant="primary" [disabled]="disabled || !answer.trim()" (click)="submit()">
+    Verificar
+  </evm-button>
+</div>

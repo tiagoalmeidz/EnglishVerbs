@@ -1,0 +1,79 @@
+@import '../../../../styles/wise-tokens';
+@import '../../../../styles/typography';
+
+.header {
+  background-color: $color-canvas;
+  border-bottom: 1px solid rgba($color-ink, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    gap: $spacing-xl;
+    min-height: 64px;
+    flex-wrap: wrap;
+    padding-top: $spacing-md;
+    padding-bottom: $spacing-md;
+  }
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: $spacing-md;
+    text-decoration: none;
+    color: $color-ink;
+  }
+
+  &__logo {
+    border-radius: $radius-md;
+  }
+
+  &__title {
+    @include text-body-sm-strong;
+    font-size: 16px;
+  }
+
+  &__nav {
+    display: flex;
+    gap: $spacing-md;
+    flex: 1;
+    flex-wrap: wrap;
+
+    a {
+      @include text-body-sm-strong;
+      text-decoration: none;
+      color: $color-body;
+      padding: $spacing-sm $spacing-md;
+      border-radius: $radius-sm;
+
+      &:hover {
+        color: $color-ink;
+        background-color: $color-canvas-soft;
+      }
+    }
+  }
+
+  &__link--active {
+    color: $color-ink !important;
+    background-color: $color-primary-pale !important;
+  }
+
+  &__stats {
+    display: flex;
+    gap: $spacing-sm;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: $breakpoint-tablet) {
+  .header__inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header__stats {
+    width: 100%;
+  }
+}

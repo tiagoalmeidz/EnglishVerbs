@@ -1,0 +1,57 @@
+@import '../../../../styles/wise-tokens';
+@import '../../../../styles/typography';
+
+.review-session {
+  &__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-lg;
+    gap: $spacing-md;
+    flex-wrap: wrap;
+  }
+
+  &__back {
+    @include text-body-sm-strong;
+    color: $color-body;
+    text-decoration: none;
+  }
+
+  &__meta {
+    display: flex;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-lg;
+    flex-wrap: wrap;
+  }
+
+  &__next {
+    margin-top: $spacing-xl;
+  }
+
+  &__title {
+    @include text-display-sm;
+    margin: 0 0 $spacing-md;
+  }
+
+  &__result {
+    @include text-body-md;
+    margin: 0;
+  }
+
+  &__achievements {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-sm;
+  }
+
+  &__achievement {
+    padding: $spacing-sm 0;
+  }
+
+  &__actions {
+    display: flex;
+    gap: $spacing-md;
+    margin-top: $spacing-xl;
+    flex-wrap: wrap;
+  }
+}

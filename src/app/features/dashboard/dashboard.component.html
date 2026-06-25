@@ -1,0 +1,79 @@
+<section class="dashboard evm-container">
+  <header class="dashboard__hero">
+    <div class="dashboard__hero-text">
+      <h1 class="dashboard__title">Seu progresso</h1>
+      <p class="dashboard__subtitle">
+        Continue praticando para dominar os tempos verbais em inglês.
+      </p>
+    </div>
+  </header>
+
+  <div class="dashboard__stats">
+    <evm-card variant="green">
+      <div class="stat">
+        <span class="stat__value">{{ progress.xp }}</span>
+        <span class="stat__label">XP total</span>
+      </div>
+    </evm-card>
+
+    <evm-card variant="content">
+      <div class="stat">
+        <span class="stat__value">Nível {{ progress.level }}</span>
+        <span class="stat__label">Seu nível atual</span>
+        <div class="stat__footer">
+          <evm-progress-bar
+            [value]="progress.levelProgress"
+            label="Progresso para o próximo nível">
+          </evm-progress-bar>
+        </div>
+      </div>
+    </evm-card>
+
+    <evm-card variant="content">
+      <div class="stat">
+        <span class="stat__value evm-icon-text evm-icon-text--lg">
+          <evm-icon name="flame" [size]="24"></evm-icon>
+          {{ progress.streak }}
+        </span>
+        <span class="stat__label">Sequência diária</span>
+      </div>
+    </evm-card>
+
+    <evm-card variant="sage">
+      <div class="stat">
+        <span class="stat__value">{{ progress.overallCompletion }}%</span>
+        <span class="stat__label">Conclusão geral</span>
+        <div class="stat__footer">
+          <evm-progress-bar [value]="progress.overallCompletion"></evm-progress-bar>
+        </div>
+      </div>
+    </evm-card>
+  </div>
+
+  <section class="dashboard__modules">
+    <div class="dashboard__section-header">
+      <div>
+        <h2 class="evm-section-title">Tempos verbais</h2>
+        <p class="evm-section-subtitle">Escolha um módulo para começar ou continuar seus estudos.</p>
+      </div>
+      <div class="dashboard__quick-links">
+        <a routerLink="/estatisticas"><evm-button variant="secondary">Ver estatísticas</evm-button></a>
+        <a routerLink="/revisao"><evm-button variant="secondary">Revisão</evm-button></a>
+        <a routerLink="/verb-master"><evm-button variant="secondary">Verb Master</evm-button></a>
+      </div>
+    </div>
+
+    <div class="dashboard__grid">
+      <evm-module-card
+        *ngFor="let module of modules$ | async"
+        [moduleId]="module.id"
+        [icon]="module.icon"
+        [title]="module.title"
+        [description]="module.description"
+        [status]="module.status"
+        [lessonCount]="module.lessonCount"
+        [exerciseCount]="module.exerciseCount">
+      </evm-module-card>
+    </div>
+  </section>
+</section>

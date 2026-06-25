@@ -1,0 +1,42 @@
+<section class="review evm-container">
+  <header class="review__header">
+    <h1 class="review__title">Revisão espaçada</h1>
+    <p class="review__subtitle">
+      Reforce exercícios errados com repetição nos intervalos de 1, 3 e 7 dias.
+    </p>
+  </header>
+
+  <evm-card variant="green">
+    <div class="review__summary">
+      <span class="review__count">{{ dueTodayCount }}</span>
+      <span class="review__label">exercício{{ dueTodayCount === 1 ? '' : 's' }} para revisar hoje</span>
+    </div>
+    <evm-button variant="primary" [disabled]="dueTodayCount === 0" (click)="startReview()">
+      {{ dueTodayCount > 0 ? 'Iniciar revisão de hoje' : 'Nada para revisar hoje' }}
+    </evm-button>
+  </evm-card>
+
+  <section class="review__section" *ngIf="items$ | async as items">
+    <h2 class="evm-section-title">Fila de revisão</h2>
+
+    <evm-card variant="sage" *ngIf="items.length === 0">
+      <p>Erre exercícios durante as sessões para montar sua fila de revisão automaticamente.</p>
+    </evm-card>
+
+    <div class="review-list" *ngIf="items.length > 0">
+      <div class="review-list__item" *ngFor="let item of items">
+        <div class="review-list__header">
+          <span class="review-list__module">
+            <evm-icon [name]="item.moduleIcon" [size]="16"></evm-icon>
+            {{ item.moduleTitle }}
+          </span>
+          <evm-badge [variant]="item.isDue ? 'warning' : 'neutral'">
+            {{ item.isDue ? 'Revisar hoje' : formatDate(item.dueDate) }}
+          </evm-badge>
+        </div>
+        <p class="review-list__prompt">{{ item.prompt }}</p>
+        <span class="review-list__meta">Acertos consecutivos: {{ item.consecutiveCorrect }}/2</span>
+      </div>
+    </div>
+  </section>
+</section>

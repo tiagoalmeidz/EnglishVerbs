@@ -1,0 +1,9 @@
+<span
+  class="evm-badge"
+  [class.evm-badge--positive]="variant === 'positive'"
+  [class.evm-badge--negative]="variant === 'negative'"
+  [class.evm-badge--warning]="variant === 'warning'"
+  [class.evm-badge--neutral]="variant === 'neutral'">
+  <ng-content></ng-content>
+  <span *ngIf="label">{{ label }}</span>
+</span>

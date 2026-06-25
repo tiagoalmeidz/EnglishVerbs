@@ -1,0 +1,35 @@
+@import '../../../../styles/wise-tokens';
+@import '../../../../styles/typography';
+
+.evm-progress-bar {
+  width: 100%;
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__label {
+    @include text-body-sm-strong;
+  }
+
+  &__value {
+    @include text-body-sm;
+    color: $color-mute;
+  }
+
+  &__track {
+    height: 12px;
+    background-color: $color-canvas-soft;
+    border-radius: $radius-pill;
+    overflow: hidden;
+  }
+
+  &__fill {
+    height: 100%;
+    background-color: $color-primary;
+    border-radius: $radius-pill;
+    transition: width 0.3s ease;
+  }
+}

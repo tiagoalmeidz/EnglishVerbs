@@ -1,0 +1,220 @@
+{
+  "lessons": [
+    {
+      "id": "modal-verbs-01",
+      "moduleId": "modal-verbs",
+      "title": "Introdução aos Modal Verbs",
+      "order": 1,
+      "explanation": "Verbos modais expressam habilidade, permissão, obrigação, conselho e possibilidade. Não flexionam (sem -s na 3ª pessoa) e são seguidos de verbo base (sem to, exceto ought to).",
+      "structure": "Subject + modal + base verb",
+      "examples": [
+        {
+          "en": "I can code in TypeScript.",
+          "pt": "Sei programar em TypeScript."
+        },
+        {
+          "en": "You must run the tests.",
+          "pt": "Você deve rodar os testes."
+        }
+      ],
+      "commonMistakes": [
+        "Modais não usam do/does nas perguntas.",
+        "Sem to após can, must, should (exceto ought to)."
+      ]
+    },
+    {
+      "id": "modal-verbs-02",
+      "moduleId": "modal-verbs",
+      "title": "Can e Could",
+      "order": 2,
+      "explanation": "Can = habilidade/permissão no presente. Could = habilidade passada ou pedido educado.",
+      "structure": "Subject + can/could + base verb",
+      "examples": [
+        {
+          "en": "I can deploy to staging.",
+          "pt": "Posso fazer deploy em staging."
+        },
+        {
+          "en": "Could you review my PR?",
+          "pt": "Você poderia revisar meu PR?"
+        }
+      ],
+      "commonMistakes": [
+        "Can she code? (não Does she can?)",
+        "Could = past ability ou request polite."
+      ]
+    },
+    {
+      "id": "modal-verbs-03",
+      "moduleId": "modal-verbs",
+      "title": "Must e Have to",
+      "order": 3,
+      "explanation": "Must = obrigação forte (regra interna). Have to = obrigação externa (regra da empresa/sistema).",
+      "structure": "Subject + must/have to + base verb",
+      "examples": [
+        {
+          "en": "You must write unit tests.",
+          "pt": "Você deve escrever testes unitários."
+        },
+        {
+          "en": "We have to follow the coding standards.",
+          "pt": "Temos que seguir os padrões de código."
+        }
+      ],
+      "commonMistakes": [
+        "Mustn't = proibição. Don't have to = não é obrigatório.",
+        "Must sem to. Have to com to."
+      ]
+    },
+    {
+      "id": "modal-verbs-04",
+      "moduleId": "modal-verbs",
+      "title": "Should e Ought to",
+      "order": 4,
+      "explanation": "Should/ought to = conselho ou recomendação (não é regra rígida).",
+      "structure": "Subject + should/ought to + base verb",
+      "examples": [
+        {
+          "en": "You should refactor this module.",
+          "pt": "Você deveria refatorar este módulo."
+        },
+        {
+          "en": "We ought to document the API.",
+          "pt": "Deveríamos documentar a API."
+        }
+      ],
+      "commonMistakes": [
+        "Shouldn't = conselho negativo.",
+        "Ought to é mais formal que should."
+      ]
+    },
+    {
+      "id": "modal-verbs-05",
+      "moduleId": "modal-verbs",
+      "title": "May e Might",
+      "order": 5,
+      "explanation": "May/might = possibilidade ou permissão formal.",
+      "structure": "Subject + may/might + base verb",
+      "examples": [
+        {
+          "en": "The build might fail tonight.",
+          "pt": "O build pode falhar hoje à noite."
+        },
+        {
+          "en": "May I merge this branch?",
+          "pt": "Posso fazer merge desta branch?"
+        }
+      ],
+      "commonMistakes": [
+        "Might = possibilidade mais incerta que may.",
+        "May I...? = permissão formal."
+      ]
+    },
+    {
+      "id": "modal-verbs-06",
+      "moduleId": "modal-verbs",
+      "title": "Will e Would",
+      "order": 6,
+      "explanation": "Will = disposição/promessa. Would = pedido educado ou condicional.",
+      "structure": "Subject + will/would + base verb",
+      "examples": [
+        {
+          "en": "I will help you debug.",
+          "pt": "Vou te ajudar a debugar."
+        },
+        {
+          "en": "Would you open a ticket?",
+          "pt": "Você abriria um ticket?"
+        }
+      ],
+      "commonMistakes": [
+        "Would you...? = request polite.",
+        "Will para promessas espontâneas."
+      ]
+    },
+    {
+      "id": "modal-verbs-07",
+      "moduleId": "modal-verbs",
+      "title": "Formas negativas",
+      "order": 7,
+      "explanation": "Can't, mustn't, shouldn't, won't — negação direta no modal (sem don't antes).",
+      "structure": "Subject + modal + not + base verb",
+      "examples": [
+        {
+          "en": "You mustn't push to main.",
+          "pt": "Você não deve fazer push para main."
+        },
+        {
+          "en": "She can't access production.",
+          "pt": "Ela não pode acessar produção."
+        }
+      ],
+      "commonMistakes": [
+        "Mustn't ≠ don't have to.",
+        "Can't = impossibilidade ou proibição informal."
+      ]
+    },
+    {
+      "id": "modal-verbs-08",
+      "moduleId": "modal-verbs",
+      "title": "Perguntas com modais",
+      "order": 8,
+      "explanation": "Inversão: modal + subject + base verb?",
+      "structure": "Modal + subject + base verb?",
+      "examples": [
+        {
+          "en": "Can you run the tests locally?",
+          "pt": "Você consegue rodar os testes localmente?"
+        },
+        {
+          "en": "Should we rollback?",
+          "pt": "Deveríamos fazer rollback?"
+        }
+      ],
+      "commonMistakes": [
+        "Sem do/does com modais.",
+        "Could/May/Would no início = mais educado."
+      ]
+    },
+    {
+      "id": "modal-verbs-09",
+      "moduleId": "modal-verbs",
+      "title": "Modal + perfect infinitive",
+      "order": 9,
+      "explanation": "Modal + have + past participle — dedução ou arrependimento sobre o passado.",
+      "structure": "Subject + modal + have + past participle",
+      "examples": [
+        {
+          "en": "The deploy must have failed.",
+          "pt": "O deploy deve ter falhado."
+        },
+        {
+          "en": "We should have tested earlier.",
+          "pt": "Deveríamos ter testado antes."
+        }
+      ],
+      "commonMistakes": [
+        "Must have = dedução forte.",
+        "Should have = regret/recommendation about past."
+      ]
+    },
+    {
+      "id": "modal-verbs-10",
+      "moduleId": "modal-verbs",
+      "title": "Revisão dos Modal Verbs",
+      "order": 10,
+      "explanation": "Consolide can, must, should, may, will e suas formas negativas e perguntas.",
+      "structure": "Modal + (not) + base verb | Modal + have + past participle",
+      "examples": [
+        {
+          "en": "Could you explain why the pipeline broke?",
+          "pt": "Você poderia explicar por que o pipeline quebrou?"
+        }
+      ],
+      "commonMistakes": [
+        "Revise must vs have to.",
+        "Pratique requests com could/would."
+      ]
+    }
+  ]
+}

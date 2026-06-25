@@ -1,0 +1,47 @@
+@import '../../../../../styles/wise-tokens';
+@import '../../../../../styles/typography';
+
+.exercise-mc {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-xl;
+
+  &__prompt {
+    @include text-body-lg;
+    margin: 0;
+    color: $color-ink;
+  }
+
+  &__options {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-md;
+  }
+
+  &__option {
+    @include text-body-md;
+    min-height: 48px;
+    padding: $spacing-md $spacing-lg;
+    background: $color-canvas;
+    border: 2px solid $color-canvas-soft;
+    border-radius: $radius-xl;
+    cursor: pointer;
+    text-align: left;
+    transition: border-color 0.15s, background-color 0.15s;
+
+    &:hover:not(&--disabled) {
+      border-color: $color-primary-neutral;
+      background: $color-primary-pale;
+    }
+
+    &--selected {
+      border-color: $color-positive;
+      background: $color-primary-pale;
+    }
+
+    &--disabled {
+      cursor: default;
+      opacity: 0.7;
+    }
+  }
+}

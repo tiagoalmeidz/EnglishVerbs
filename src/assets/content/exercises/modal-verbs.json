@@ -1,0 +1,2212 @@
+{
+  "exercises": [
+    {
+      "id": "modal-verbs-mu-001",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I ___ deploy to production without approval.",
+      "options": [
+        "cannot",
+        "must",
+        "should",
+        "will"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cannot = não pode (proibição/permissão).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-002",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "You ___ run unit tests before merging.",
+      "options": [
+        "must",
+        "can",
+        "may",
+        "will"
+      ],
+      "correctIndex": 0,
+      "explanation": "Must = obrigação (regra do time).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-003",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you review my pull request?",
+      "options": [
+        "Could",
+        "Do",
+        "Are",
+        "Did"
+      ],
+      "correctIndex": 0,
+      "explanation": "Could you...? = pedido educado.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-004",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "We ___ refactor this legacy module soon.",
+      "options": [
+        "should",
+        "must to",
+        "can to",
+        "have"
+      ],
+      "correctIndex": 0,
+      "explanation": "Should = recomendação.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-005",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The build ___ fail if we skip integration tests.",
+      "options": [
+        "might",
+        "musts",
+        "cans",
+        "shoulds"
+      ],
+      "correctIndex": 0,
+      "explanation": "Might = possibilidade.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-006",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Before merging to main, every developer _______ (write) unit tests for new features.",
+      "options": [
+        "must write",
+        "must to write",
+        "must writes",
+        "must writing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Must + base verb (write).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-007",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Developers ___ push directly to the main branch.",
+      "options": [
+        "must not",
+        "must not to",
+        "musts not",
+        "do must not"
+      ],
+      "correctIndex": 0,
+      "explanation": "Must not = proibição.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-008",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "___ I merge this hotfix without a code review?",
+      "options": [
+        "May",
+        "Do",
+        "Am",
+        "Have"
+      ],
+      "correctIndex": 0,
+      "explanation": "May I...? = permissão formal.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-009",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-09",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "We ___ have missed an edge case in the auth flow.",
+      "options": [
+        "might",
+        "must to",
+        "can",
+        "shoulds"
+      ],
+      "correctIndex": 0,
+      "explanation": "Might have = possibilidade no passado.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-010",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "All pull requests _______ (pass) the CI pipeline before merge.",
+      "options": [
+        "must pass",
+        "must to pass",
+        "must passes",
+        "must passing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Must + base verb (pass).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-011",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Modal Verbs / Interrogative) _______ you _______ (deploy) to production without QA approval?",
+      "options": [
+        "Can / deploy",
+        "Do / deploy",
+        "Are / deploy",
+        "Does / deploy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Can you deploy...? (permissão/habilidade).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-012",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Modal Verbs / Interrogative) _______ all developers _______ (write) unit tests before merging?",
+      "options": [
+        "Must / write",
+        "Do / write",
+        "Are / write",
+        "Must / writes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Must = obrigação (regra do time).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-013",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Modal Verbs / Interrogative) _______ you _______ (review) my pull request when you have time?",
+      "options": [
+        "Could / review",
+        "Do / review",
+        "Are / review",
+        "Could / reviews"
+      ],
+      "correctIndex": 0,
+      "explanation": "Could you...? = pedido educado.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-014",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Modal Verbs / Interrogative) _______ we _______ (rollback) the release after these test failures?",
+      "options": [
+        "Should / rollback",
+        "Do / rollback",
+        "Are / rollback",
+        "Should / rollbacks"
+      ],
+      "correctIndex": 0,
+      "explanation": "Should we...? = pedir conselho.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-015",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Modal Verbs / Interrogative) _______ the build _______ (fail) if we skip integration tests?",
+      "options": [
+        "Might / fail",
+        "Must / fail",
+        "Do / fail",
+        "Might / fails"
+      ],
+      "correctIndex": 0,
+      "explanation": "Might = possibilidade.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-016",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Modal Verbs / Interrogative) _______ I _______ (merge) this hotfix without a code review?",
+      "options": [
+        "May / merge",
+        "Do / merge",
+        "Am / merge",
+        "May / merges"
+      ],
+      "correctIndex": 0,
+      "explanation": "May I...? = permissão formal.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-017",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Modal Verbs / Affirmative) Every developer _______ _______ (run) tests before opening a pull request.",
+      "options": [
+        "must / run",
+        "must / runs",
+        "must to / run",
+        "must / running"
+      ],
+      "correctIndex": 0,
+      "explanation": "Must + base verb (run).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-018",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Modal Verbs / Affirmative) We _______ _______ (add) more logging to the API this sprint.",
+      "options": [
+        "should / add",
+        "should / adds",
+        "should to / add",
+        "should / adding"
+      ],
+      "correctIndex": 0,
+      "explanation": "Should + base verb (add).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-019",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Modal Verbs / Affirmative) Senior developers _______ _______ (approve) critical changes to production.",
+      "options": [
+        "can / approve",
+        "can / approves",
+        "can to / approve",
+        "can / approving"
+      ],
+      "correctIndex": 0,
+      "explanation": "Can = permissão/habilidade.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-020",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Modal Verbs / Negative) Developers _______ _______ (push) secrets to the repository.",
+      "options": [
+        "must / not push",
+        "must / not pushes",
+        "must not / push",
+        "do / not push"
+      ],
+      "correctIndex": 0,
+      "explanation": "Must not = proibição.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-021",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Modal Verbs / Negative) _______ you _______ (commit) API keys to the public repository?",
+      "options": [
+        "Can / not commit",
+        "Do / not commit",
+        "Are / not commit",
+        "Can / not commits"
+      ],
+      "correctIndex": 0,
+      "explanation": "Can you not...? / Can't you...? — proibição informal.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-022",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Modal Verbs / Negative) New hires _______ _______ (access) production on their first day.",
+      "options": [
+        "should / not access",
+        "should / not accesses",
+        "should not / access",
+        "do / not access"
+      ],
+      "correctIndex": 0,
+      "explanation": "Should not = conselho negativo.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-023",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I ___ deploy to production without approval.",
+      "options": [
+        "should",
+        "will",
+        "cannot",
+        "must"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cannot = não pode (proibição/permissão).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-024",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "You ___ run unit tests before merging.",
+      "options": [
+        "will",
+        "must",
+        "can",
+        "may"
+      ],
+      "correctIndex": 1,
+      "explanation": "Must = obrigação (regra do time).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-025",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you review my pull request?",
+      "options": [
+        "Do",
+        "Are",
+        "Did",
+        "Could"
+      ],
+      "correctIndex": 3,
+      "explanation": "Could you...? = pedido educado.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-026",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "We ___ refactor this legacy module soon.",
+      "options": [
+        "can to",
+        "have",
+        "should",
+        "must to"
+      ],
+      "correctIndex": 2,
+      "explanation": "Should = recomendação.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-027",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-05",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "The build ___ fail if we skip integration tests.",
+      "options": [
+        "shoulds",
+        "might",
+        "musts",
+        "cans"
+      ],
+      "correctIndex": 1,
+      "explanation": "Might = possibilidade.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-028",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Before merging to main, every developer _______ (write) unit tests for new features.",
+      "options": [
+        "must to write",
+        "must writes",
+        "must writing",
+        "must write"
+      ],
+      "correctIndex": 3,
+      "explanation": "Must + base verb (write).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-029",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Developers ___ push directly to the main branch.",
+      "options": [
+        "musts not",
+        "do must not",
+        "must not",
+        "must not to"
+      ],
+      "correctIndex": 2,
+      "explanation": "Must not = proibição.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-030",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-05",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "___ I merge this hotfix without a code review?",
+      "options": [
+        "Have",
+        "May",
+        "Do",
+        "Am"
+      ],
+      "correctIndex": 1,
+      "explanation": "May I...? = permissão formal.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-031",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-09",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "We ___ have missed an edge case in the auth flow.",
+      "options": [
+        "must to",
+        "can",
+        "shoulds",
+        "might"
+      ],
+      "correctIndex": 3,
+      "explanation": "Might have = possibilidade no passado.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-mu-032",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "All pull requests _______ (pass) the CI pipeline before merge.",
+      "options": [
+        "must passes",
+        "must passing",
+        "must pass",
+        "must to pass"
+      ],
+      "correctIndex": 2,
+      "explanation": "Must + base verb (pass).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-001",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você não deve commitar segredos no repositório.",
+      "acceptedAnswers": [
+        "You must not commit secrets to the repository.",
+        "You mustn't commit secrets to the repository."
+      ],
+      "explanation": "Must not / mustn't = proibição.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-002",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Can you fix this bug by end of day?",
+      "acceptedAnswers": [
+        "Você consegue corrigir este bug até o fim do dia?",
+        "Você pode corrigir este bug até o fim do dia?"
+      ],
+      "explanation": "Can = ability/request.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-003",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-09",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Deveríamos ter testado antes do deploy.",
+      "acceptedAnswers": [
+        "We should have tested before the deploy.",
+        "We should have tested before deployment."
+      ],
+      "explanation": "Should have + past participle.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-004",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "You don't have to work overtime this sprint.",
+      "acceptedAnswers": [
+        "Você não precisa fazer hora extra nesta sprint.",
+        "Você não é obrigado a fazer hora extra nesta sprint."
+      ],
+      "explanation": "Don't have to = não obrigatório.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-005",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você poderia abrir um ticket no Jira?",
+      "acceptedAnswers": [
+        "Could you open a ticket in Jira?",
+        "Would you open a ticket in Jira?"
+      ],
+      "explanation": "Could/Would you...? = request.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-006",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você consegue rodar os testes localmente?",
+      "acceptedAnswers": [
+        "Can you run the tests locally?",
+        "Could you run the tests locally?"
+      ],
+      "explanation": "Can/Could you...?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-007",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "You should add logging before deploying.",
+      "acceptedAnswers": [
+        "Você deveria adicionar logging antes do deploy.",
+        "Você deveria adicionar logs antes de fazer deploy."
+      ],
+      "explanation": "Should = conselho.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-008",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você não deve commitar segredos no repositório.",
+      "acceptedAnswers": [
+        "You must not commit secrets to the repository.",
+        "You mustn't commit secrets to the repository."
+      ],
+      "explanation": "Must not / mustn't = proibição.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-009",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Can you fix this bug by end of day?",
+      "acceptedAnswers": [
+        "Você consegue corrigir este bug até o fim do dia?",
+        "Você pode corrigir este bug até o fim do dia?"
+      ],
+      "explanation": "Can = ability/request.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-010",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-09",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Deveríamos ter testado antes do deploy.",
+      "acceptedAnswers": [
+        "We should have tested before the deploy.",
+        "We should have tested before deployment."
+      ],
+      "explanation": "Should have + past participle.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-011",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "You don't have to work overtime this sprint.",
+      "acceptedAnswers": [
+        "Você não precisa fazer hora extra nesta sprint.",
+        "Você não é obrigado a fazer hora extra nesta sprint."
+      ],
+      "explanation": "Don't have to = não obrigatório.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-012",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você poderia abrir um ticket no Jira?",
+      "acceptedAnswers": [
+        "Could you open a ticket in Jira?",
+        "Would you open a ticket in Jira?"
+      ],
+      "explanation": "Could/Would you...? = request.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-013",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você consegue rodar os testes localmente?",
+      "acceptedAnswers": [
+        "Can you run the tests locally?",
+        "Could you run the tests locally?"
+      ],
+      "explanation": "Can/Could you...?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-014",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "You should add logging before deploying.",
+      "acceptedAnswers": [
+        "Você deveria adicionar logging antes do deploy.",
+        "Você deveria adicionar logs antes de fazer deploy."
+      ],
+      "explanation": "Should = conselho.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-015",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você não deve commitar segredos no repositório.",
+      "acceptedAnswers": [
+        "You must not commit secrets to the repository.",
+        "You mustn't commit secrets to the repository."
+      ],
+      "explanation": "Must not / mustn't = proibição.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-016",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Can you fix this bug by end of day?",
+      "acceptedAnswers": [
+        "Você consegue corrigir este bug até o fim do dia?",
+        "Você pode corrigir este bug até o fim do dia?"
+      ],
+      "explanation": "Can = ability/request.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-017",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-09",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Deveríamos ter testado antes do deploy.",
+      "acceptedAnswers": [
+        "We should have tested before the deploy.",
+        "We should have tested before deployment."
+      ],
+      "explanation": "Should have + past participle.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-018",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "You don't have to work overtime this sprint.",
+      "acceptedAnswers": [
+        "Você não precisa fazer hora extra nesta sprint.",
+        "Você não é obrigado a fazer hora extra nesta sprint."
+      ],
+      "explanation": "Don't have to = não obrigatório.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-019",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você poderia abrir um ticket no Jira?",
+      "acceptedAnswers": [
+        "Could you open a ticket in Jira?",
+        "Would you open a ticket in Jira?"
+      ],
+      "explanation": "Could/Would you...? = request.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-020",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você consegue rodar os testes localmente?",
+      "acceptedAnswers": [
+        "Can you run the tests locally?",
+        "Could you run the tests locally?"
+      ],
+      "explanation": "Can/Could you...?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-021",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "You should add logging before deploying.",
+      "acceptedAnswers": [
+        "Você deveria adicionar logging antes do deploy.",
+        "Você deveria adicionar logs antes de fazer deploy."
+      ],
+      "explanation": "Should = conselho.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-022",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você não deve commitar segredos no repositório.",
+      "acceptedAnswers": [
+        "You must not commit secrets to the repository.",
+        "You mustn't commit secrets to the repository."
+      ],
+      "explanation": "Must not / mustn't = proibição.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-023",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Can you fix this bug by end of day?",
+      "acceptedAnswers": [
+        "Você consegue corrigir este bug até o fim do dia?",
+        "Você pode corrigir este bug até o fim do dia?"
+      ],
+      "explanation": "Can = ability/request.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-024",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-09",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Deveríamos ter testado antes do deploy.",
+      "acceptedAnswers": [
+        "We should have tested before the deploy.",
+        "We should have tested before deployment."
+      ],
+      "explanation": "Should have + past participle.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-025",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "You don't have to work overtime this sprint.",
+      "acceptedAnswers": [
+        "Você não precisa fazer hora extra nesta sprint.",
+        "Você não é obrigado a fazer hora extra nesta sprint."
+      ],
+      "explanation": "Don't have to = não obrigatório.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-026",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você poderia abrir um ticket no Jira?",
+      "acceptedAnswers": [
+        "Could you open a ticket in Jira?",
+        "Would you open a ticket in Jira?"
+      ],
+      "explanation": "Could/Would you...? = request.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-027",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você consegue rodar os testes localmente?",
+      "acceptedAnswers": [
+        "Can you run the tests locally?",
+        "Could you run the tests locally?"
+      ],
+      "explanation": "Can/Could you...?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-028",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "You should add logging before deploying.",
+      "acceptedAnswers": [
+        "Você deveria adicionar logging antes do deploy.",
+        "Você deveria adicionar logs antes de fazer deploy."
+      ],
+      "explanation": "Should = conselho.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-029",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Você não deve commitar segredos no repositório.",
+      "acceptedAnswers": [
+        "You must not commit secrets to the repository.",
+        "You mustn't commit secrets to the repository."
+      ],
+      "explanation": "Must not / mustn't = proibição.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-030",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Can you fix this bug by end of day?",
+      "acceptedAnswers": [
+        "Você consegue corrigir este bug até o fim do dia?",
+        "Você pode corrigir este bug até o fim do dia?"
+      ],
+      "explanation": "Can = ability/request.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-tr-031",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-09",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Deveríamos ter testado antes do deploy.",
+      "acceptedAnswers": [
+        "We should have tested before the deploy.",
+        "We should have tested before deployment."
+      ],
+      "explanation": "Should have + past participle.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-001",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "must",
+        "You",
+        "write",
+        "tests",
+        "."
+      ],
+      "correctOrder": [
+        "You",
+        "must",
+        "write",
+        "tests",
+        "."
+      ],
+      "explanation": "You must write tests.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-002",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Could",
+        "you",
+        "help",
+        "me",
+        "debug",
+        "?"
+      ],
+      "correctOrder": [
+        "Could",
+        "you",
+        "help",
+        "me",
+        "debug",
+        "?"
+      ],
+      "explanation": "Could you help me debug?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-003",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "should",
+        "We",
+        "document",
+        "the",
+        "API",
+        "."
+      ],
+      "correctOrder": [
+        "We",
+        "should",
+        "document",
+        "the",
+        "API",
+        "."
+      ],
+      "explanation": "We should document the API.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-004",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "cannot",
+        "She",
+        "access",
+        "production",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "cannot",
+        "access",
+        "production",
+        "."
+      ],
+      "explanation": "She cannot access production.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-005",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-09",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "must",
+        "have",
+        "They",
+        "fixed",
+        "the",
+        "bug",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "must",
+        "have",
+        "fixed",
+        "the",
+        "bug",
+        "."
+      ],
+      "explanation": "They must have fixed the bug.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-006",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "must",
+        "Developers",
+        "not",
+        "commit",
+        "secrets",
+        "."
+      ],
+      "correctOrder": [
+        "Developers",
+        "must",
+        "not",
+        "commit",
+        "secrets",
+        "."
+      ],
+      "explanation": "Developers must not commit secrets.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-007",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Should",
+        "we",
+        "rollback",
+        "the",
+        "release",
+        "?"
+      ],
+      "correctOrder": [
+        "Should",
+        "we",
+        "rollback",
+        "the",
+        "release",
+        "?"
+      ],
+      "explanation": "Should we rollback...?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-008",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "tests",
+        "write",
+        "You",
+        "must"
+      ],
+      "correctOrder": [
+        "You",
+        "must",
+        "write",
+        "tests",
+        "."
+      ],
+      "explanation": "You must write tests.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-009",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Could",
+        "you",
+        "help",
+        "me",
+        "debug",
+        "?"
+      ],
+      "correctOrder": [
+        "Could",
+        "you",
+        "help",
+        "me",
+        "debug",
+        "?"
+      ],
+      "explanation": "Could you help me debug?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-010",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "API",
+        "the",
+        "document",
+        "We",
+        "should"
+      ],
+      "correctOrder": [
+        "We",
+        "should",
+        "document",
+        "the",
+        "API",
+        "."
+      ],
+      "explanation": "We should document the API.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-011",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "cannot",
+        "She",
+        "access",
+        "production",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "cannot",
+        "access",
+        "production",
+        "."
+      ],
+      "explanation": "She cannot access production.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-012",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-09",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "bug",
+        "the",
+        "fixed",
+        "They",
+        "have",
+        "must"
+      ],
+      "correctOrder": [
+        "They",
+        "must",
+        "have",
+        "fixed",
+        "the",
+        "bug",
+        "."
+      ],
+      "explanation": "They must have fixed the bug.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-013",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "must",
+        "Developers",
+        "not",
+        "commit",
+        "secrets",
+        "."
+      ],
+      "correctOrder": [
+        "Developers",
+        "must",
+        "not",
+        "commit",
+        "secrets",
+        "."
+      ],
+      "explanation": "Developers must not commit secrets.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-014",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "release",
+        "the",
+        "rollback",
+        "we",
+        "Should"
+      ],
+      "correctOrder": [
+        "Should",
+        "we",
+        "rollback",
+        "the",
+        "release",
+        "?"
+      ],
+      "explanation": "Should we rollback...?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-015",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "must",
+        "You",
+        "write",
+        "tests",
+        "."
+      ],
+      "correctOrder": [
+        "You",
+        "must",
+        "write",
+        "tests",
+        "."
+      ],
+      "explanation": "You must write tests.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-016",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "debug",
+        "me",
+        "help",
+        "you",
+        "Could"
+      ],
+      "correctOrder": [
+        "Could",
+        "you",
+        "help",
+        "me",
+        "debug",
+        "?"
+      ],
+      "explanation": "Could you help me debug?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-017",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "should",
+        "We",
+        "document",
+        "the",
+        "API",
+        "."
+      ],
+      "correctOrder": [
+        "We",
+        "should",
+        "document",
+        "the",
+        "API",
+        "."
+      ],
+      "explanation": "We should document the API.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-018",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "production",
+        "access",
+        "She",
+        "cannot"
+      ],
+      "correctOrder": [
+        "She",
+        "cannot",
+        "access",
+        "production",
+        "."
+      ],
+      "explanation": "She cannot access production.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-019",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-09",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "must",
+        "have",
+        "They",
+        "fixed",
+        "the",
+        "bug",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "must",
+        "have",
+        "fixed",
+        "the",
+        "bug",
+        "."
+      ],
+      "explanation": "They must have fixed the bug.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-020",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "secrets",
+        "commit",
+        "not",
+        "Developers",
+        "must"
+      ],
+      "correctOrder": [
+        "Developers",
+        "must",
+        "not",
+        "commit",
+        "secrets",
+        "."
+      ],
+      "explanation": "Developers must not commit secrets.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-021",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Should",
+        "we",
+        "rollback",
+        "the",
+        "release",
+        "?"
+      ],
+      "correctOrder": [
+        "Should",
+        "we",
+        "rollback",
+        "the",
+        "release",
+        "?"
+      ],
+      "explanation": "Should we rollback...?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-022",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "tests",
+        "write",
+        "You",
+        "must"
+      ],
+      "correctOrder": [
+        "You",
+        "must",
+        "write",
+        "tests",
+        "."
+      ],
+      "explanation": "You must write tests.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-023",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Could",
+        "you",
+        "help",
+        "me",
+        "debug",
+        "?"
+      ],
+      "correctOrder": [
+        "Could",
+        "you",
+        "help",
+        "me",
+        "debug",
+        "?"
+      ],
+      "explanation": "Could you help me debug?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-024",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "API",
+        "the",
+        "document",
+        "We",
+        "should"
+      ],
+      "correctOrder": [
+        "We",
+        "should",
+        "document",
+        "the",
+        "API",
+        "."
+      ],
+      "explanation": "We should document the API.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-025",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "cannot",
+        "She",
+        "access",
+        "production",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "cannot",
+        "access",
+        "production",
+        "."
+      ],
+      "explanation": "She cannot access production.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-026",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-09",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "bug",
+        "the",
+        "fixed",
+        "They",
+        "have",
+        "must"
+      ],
+      "correctOrder": [
+        "They",
+        "must",
+        "have",
+        "fixed",
+        "the",
+        "bug",
+        "."
+      ],
+      "explanation": "They must have fixed the bug.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-027",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "must",
+        "Developers",
+        "not",
+        "commit",
+        "secrets",
+        "."
+      ],
+      "correctOrder": [
+        "Developers",
+        "must",
+        "not",
+        "commit",
+        "secrets",
+        "."
+      ],
+      "explanation": "Developers must not commit secrets.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-028",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "release",
+        "the",
+        "rollback",
+        "we",
+        "Should"
+      ],
+      "correctOrder": [
+        "Should",
+        "we",
+        "rollback",
+        "the",
+        "release",
+        "?"
+      ],
+      "explanation": "Should we rollback...?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-029",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "must",
+        "You",
+        "write",
+        "tests",
+        "."
+      ],
+      "correctOrder": [
+        "You",
+        "must",
+        "write",
+        "tests",
+        "."
+      ],
+      "explanation": "You must write tests.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-030",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "debug",
+        "me",
+        "help",
+        "you",
+        "Could"
+      ],
+      "correctOrder": [
+        "Could",
+        "you",
+        "help",
+        "me",
+        "debug",
+        "?"
+      ],
+      "explanation": "Could you help me debug?",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-wo-031",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "should",
+        "We",
+        "document",
+        "the",
+        "API",
+        "."
+      ],
+      "correctOrder": [
+        "We",
+        "should",
+        "document",
+        "the",
+        "API",
+        "."
+      ],
+      "explanation": "We should document the API.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-001",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She cans deploy to staging.",
+      "correctSentence": "She can deploy to staging.",
+      "explanation": "Can não flexiona (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-002",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Do you can help me?",
+      "correctSentence": "Can you help me?",
+      "explanation": "Pergunta com modal: Can + subject.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-003",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "You must to run the tests.",
+      "correctSentence": "You must run the tests.",
+      "explanation": "Must + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-004",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He shoulds refactor the code.",
+      "correctSentence": "He should refactor the code.",
+      "explanation": "Should não flexiona.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-005",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "We must not to push secrets.",
+      "correctSentence": "We must not push secrets.",
+      "explanation": "Must not + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-006",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she must approve the PR?",
+      "correctSentence": "Must she approve the PR?",
+      "explanation": "Pergunta: Must + subject.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-007",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He can to access the staging server.",
+      "correctSentence": "He can access the staging server.",
+      "explanation": "Can + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-008",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She cans deploy to staging.",
+      "correctSentence": "She can deploy to staging.",
+      "explanation": "Can não flexiona (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-009",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Do you can help me?",
+      "correctSentence": "Can you help me?",
+      "explanation": "Pergunta com modal: Can + subject.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-010",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "You must to run the tests.",
+      "correctSentence": "You must run the tests.",
+      "explanation": "Must + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-011",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He shoulds refactor the code.",
+      "correctSentence": "He should refactor the code.",
+      "explanation": "Should não flexiona.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-012",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "We must not to push secrets.",
+      "correctSentence": "We must not push secrets.",
+      "explanation": "Must not + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-013",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she must approve the PR?",
+      "correctSentence": "Must she approve the PR?",
+      "explanation": "Pergunta: Must + subject.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-014",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He can to access the staging server.",
+      "correctSentence": "He can access the staging server.",
+      "explanation": "Can + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-015",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She cans deploy to staging.",
+      "correctSentence": "She can deploy to staging.",
+      "explanation": "Can não flexiona (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-016",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Do you can help me?",
+      "correctSentence": "Can you help me?",
+      "explanation": "Pergunta com modal: Can + subject.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-017",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "You must to run the tests.",
+      "correctSentence": "You must run the tests.",
+      "explanation": "Must + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-018",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He shoulds refactor the code.",
+      "correctSentence": "He should refactor the code.",
+      "explanation": "Should não flexiona.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-019",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "We must not to push secrets.",
+      "correctSentence": "We must not push secrets.",
+      "explanation": "Must not + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-020",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she must approve the PR?",
+      "correctSentence": "Must she approve the PR?",
+      "explanation": "Pergunta: Must + subject.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-021",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He can to access the staging server.",
+      "correctSentence": "He can access the staging server.",
+      "explanation": "Can + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-022",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She cans deploy to staging.",
+      "correctSentence": "She can deploy to staging.",
+      "explanation": "Can não flexiona (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-023",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Do you can help me?",
+      "correctSentence": "Can you help me?",
+      "explanation": "Pergunta com modal: Can + subject.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-024",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "You must to run the tests.",
+      "correctSentence": "You must run the tests.",
+      "explanation": "Must + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-025",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He shoulds refactor the code.",
+      "correctSentence": "He should refactor the code.",
+      "explanation": "Should não flexiona.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-026",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-07",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "We must not to push secrets.",
+      "correctSentence": "We must not push secrets.",
+      "explanation": "Must not + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-027",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she must approve the PR?",
+      "correctSentence": "Must she approve the PR?",
+      "explanation": "Pergunta: Must + subject.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-028",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He can to access the staging server.",
+      "correctSentence": "He can access the staging server.",
+      "explanation": "Can + base verb (sem to).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-029",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She cans deploy to staging.",
+      "correctSentence": "She can deploy to staging.",
+      "explanation": "Can não flexiona (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-030",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-08",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Do you can help me?",
+      "correctSentence": "Can you help me?",
+      "explanation": "Pergunta com modal: Can + subject.",
+      "xpReward": 10
+    },
+    {
+      "id": "modal-verbs-er-031",
+      "moduleId": "modal-verbs",
+      "lessonId": "modal-verbs-03",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "You must to run the tests.",
+      "correctSentence": "You must run the tests.",
+      "explanation": "Must + base verb (sem to).",
+      "xpReward": 10
+    }
+  ]
+}

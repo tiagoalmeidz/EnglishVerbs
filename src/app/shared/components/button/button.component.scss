@@ -1,0 +1,57 @@
+@import '../../../../styles/wise-tokens';
+@import '../../../../styles/typography';
+
+.evm-button {
+  @include text-button;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $spacing-sm;
+  min-height: 48px;
+  padding: $spacing-md $spacing-xl;
+  border: none;
+  border-radius: $radius-xl;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  &:not(:disabled):active {
+    transform: scale(0.98);
+  }
+
+  &--full {
+    width: 100%;
+  }
+
+  &--primary {
+    background-color: $color-primary;
+    color: $color-on-primary;
+
+    &:not(:disabled):hover {
+      background-color: $color-primary-active;
+    }
+  }
+
+  &--secondary {
+    background-color: $color-canvas-soft;
+    color: $color-ink;
+
+    &:not(:disabled):hover {
+      background-color: $color-primary-neutral;
+    }
+  }
+
+  &--tertiary {
+    background-color: $color-canvas;
+    color: $color-ink;
+    border: 1px solid $color-ink;
+
+    &:not(:disabled):hover {
+      background-color: $color-canvas-soft;
+    }
+  }
+}

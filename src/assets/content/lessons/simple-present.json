@@ -1,0 +1,224 @@
+{
+  "lessons": [
+    {
+      "id": "simple-present-01",
+      "moduleId": "simple-present",
+      "title": "Introdução ao Simple Present",
+      "order": 1,
+      "explanation": "O Simple Present descreve hábitos, rotinas, fatos e verdades universais.",
+      "structure": "Subject + base verb (+s/es na 3ª pessoa)",
+      "examples": [
+        {
+          "en": "I work every day.",
+          "pt": "Eu trabalho todos os dias."
+        },
+        {
+          "en": "She likes coffee.",
+          "pt": "Ela gosta de café."
+        }
+      ],
+      "commonMistakes": [
+        "Não confunda com presente contínuo para ações agora.",
+        "Verdades universais usam Simple Present."
+      ]
+    },
+    {
+      "id": "simple-present-02",
+      "moduleId": "simple-present",
+      "title": "Afirmativa: I/You/We/They",
+      "order": 2,
+      "explanation": "Com I, you, we e they, o verbo fica na forma base sem -s.",
+      "structure": "I/You/We/They + verb (base form)",
+      "examples": [
+        {
+          "en": "We study English.",
+          "pt": "Nós estudamos inglês."
+        },
+        {
+          "en": "They live in São Paulo.",
+          "pt": "Eles moram em São Paulo."
+        }
+      ],
+      "commonMistakes": [
+        "Não adicione -s com they.",
+        "Forma base = infinitivo sem to."
+      ]
+    },
+    {
+      "id": "simple-present-03",
+      "moduleId": "simple-present",
+      "title": "Afirmativa: He/She/It (+s)",
+      "order": 3,
+      "explanation": "Na terceira pessoa singular, adicionamos -s ou -es ao verbo.",
+      "structure": "He/She/It + verb + s/es",
+      "examples": [
+        {
+          "en": "He plays soccer.",
+          "pt": "Ele joga futebol."
+        },
+        {
+          "en": "She watches TV.",
+          "pt": "Ela assiste TV."
+        }
+      ],
+      "commonMistakes": [
+        "He/She/It sempre leva -s na afirmativa.",
+        "Verbos terminados em -y mudam para -ies."
+      ]
+    },
+    {
+      "id": "simple-present-04",
+      "moduleId": "simple-present",
+      "title": "Negativa com don't/doesn't",
+      "order": 4,
+      "explanation": "Usamos don't (I/you/we/they) e doesn't (he/she/it) + verbo base.",
+      "structure": "Subject + don't/doesn't + base verb",
+      "examples": [
+        {
+          "en": "I don't eat meat.",
+          "pt": "Eu não como carne."
+        },
+        {
+          "en": "She doesn't drive.",
+          "pt": "Ela não dirige."
+        }
+      ],
+      "commonMistakes": [
+        "Doesn't + verbo SEM -s.",
+        "Don't use do not na fala informal."
+      ]
+    },
+    {
+      "id": "simple-present-05",
+      "moduleId": "simple-present",
+      "title": "Interrogativa com Do/Does",
+      "order": 5,
+      "explanation": "Do/Does vem no início. Does para he/she/it; verbo na forma base.",
+      "structure": "Do/Does + subject + base verb?",
+      "examples": [
+        {
+          "en": "Do you speak English?",
+          "pt": "Você fala inglês?"
+        },
+        {
+          "en": "Does he work here?",
+          "pt": "Ele trabalha aqui?"
+        }
+      ],
+      "commonMistakes": [
+        "Does he work? (não works).",
+        "Respostas curtas: Yes, I do. / No, she doesn't."
+      ]
+    },
+    {
+      "id": "simple-present-06",
+      "moduleId": "simple-present",
+      "title": "Rotinas e hábitos",
+      "order": 6,
+      "explanation": "Expressões de tempo: every day, always, usually, often, sometimes, never.",
+      "structure": "Subject + verb + time expression",
+      "examples": [
+        {
+          "en": "I always brush my teeth.",
+          "pt": "Eu sempre escovo os dentes."
+        },
+        {
+          "en": "She usually wakes up early.",
+          "pt": "Ela geralmente acorda cedo."
+        }
+      ],
+      "commonMistakes": [
+        "Always vem antes do verbo principal.",
+        "Never já é negativo — não use don't com never."
+      ]
+    },
+    {
+      "id": "simple-present-07",
+      "moduleId": "simple-present",
+      "title": "Verdades universais",
+      "order": 7,
+      "explanation": "Fatos científicos e verdades gerais usam Simple Present.",
+      "structure": "Subject + verb (+s na 3ª pessoa)",
+      "examples": [
+        {
+          "en": "The sun rises in the east.",
+          "pt": "O sol nasce no leste."
+        },
+        {
+          "en": "Water boils at 100°C.",
+          "pt": "A água ferve a 100°C."
+        }
+      ],
+      "commonMistakes": [
+        "Verdades universais não usam will ou going to.",
+        "The sun rises (não is rising) para fatos."
+      ]
+    },
+    {
+      "id": "simple-present-08",
+      "moduleId": "simple-present",
+      "title": "Regras de ortografia (+s, +es, +ies)",
+      "order": 8,
+      "explanation": "Verbos terminados em -s, -sh, -ch, -x, -o: +es. Consoante+y: muda y→ies.",
+      "structure": "watch → watches | study → studies | go → goes",
+      "examples": [
+        {
+          "en": "She goes to school.",
+          "pt": "Ela vai à escola."
+        },
+        {
+          "en": "He studies hard.",
+          "pt": "Ele estuda muito."
+        }
+      ],
+      "commonMistakes": [
+        "Play → plays (vogal+y).",
+        "Do → does (irregular)."
+      ]
+    },
+    {
+      "id": "simple-present-09",
+      "moduleId": "simple-present",
+      "title": "Verbos de estado (stative verbs)",
+      "order": 9,
+      "explanation": "Verbos como know, like, want, need não usam -ing no presente contínuo.",
+      "structure": "I know / I like (não I am knowing)",
+      "examples": [
+        {
+          "en": "I know the answer.",
+          "pt": "Eu sei a resposta."
+        },
+        {
+          "en": "She wants a coffee.",
+          "pt": "Ela quer um café."
+        }
+      ],
+      "commonMistakes": [
+        "Stative verbs raramente usam -ing.",
+        "I am liking é incorreto."
+      ]
+    },
+    {
+      "id": "simple-present-10",
+      "moduleId": "simple-present",
+      "title": "Revisão do Simple Present",
+      "order": 10,
+      "explanation": "Consolide afirmativa, negativa, interrogativa e regras de -s.",
+      "structure": "Do/Does + not + base verb | He/She/It + verb+s",
+      "examples": [
+        {
+          "en": "Does she work on weekends?",
+          "pt": "Ela trabalha nos fins de semana?"
+        },
+        {
+          "en": "They don't watch TV.",
+          "pt": "Eles não assistem TV."
+        }
+      ],
+      "commonMistakes": [
+        "Revise spelling rules.",
+        "Pratique do/does/don't/doesn't."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "modules": [
+    {
+      "id": "to-be",
+      "title": "To Be",
+      "titleEn": "Verb To Be",
+      "description": "Aprenda am, is, are e suas formas negativas e interrogativas.",
+      "icon": "link-2",
+      "order": 1,
+      "lessonCount": 10,
+      "exerciseCount": 125
+    },
+    {
+      "id": "simple-present",
+      "title": "Simple Present",
+      "titleEn": "Simple Present",
+      "description": "Hábitos, rotinas e verdades universais no presente.",
+      "icon": "repeat",
+      "order": 2,
+      "lessonCount": 10,
+      "exerciseCount": 125
+    },
+    {
+      "id": "present-progressive",
+      "title": "Present Progressive",
+      "titleEn": "Present Progressive",
+      "description": "Ações acontecendo agora com am/is/are + verb-ing.",
+      "icon": "loader",
+      "order": 3,
+      "lessonCount": 10,
+      "exerciseCount": 125
+    },
+    {
+      "id": "simple-past",
+      "title": "Simple Past",
+      "titleEn": "Simple Past",
+      "description": "Ações completas no passado com verbos regulares e irregulares.",
+      "icon": "calendar",
+      "order": 4,
+      "lessonCount": 10,
+      "exerciseCount": 125
+    },
+    {
+      "id": "past-progressive",
+      "title": "Past Progressive",
+      "titleEn": "Past Progressive",
+      "description": "Ações em progresso em um momento específico no passado.",
+      "icon": "clapperboard",
+      "order": 5,
+      "lessonCount": 10,
+      "exerciseCount": 125
+    },
+    {
+      "id": "present-perfect",
+      "title": "Present Perfect",
+      "titleEn": "Present Perfect",
+      "description": "Experiências e resultados com have/has + past participle.",
+      "icon": "circle-check",
+      "order": 6,
+      "lessonCount": 10,
+      "exerciseCount": 125
+    },
+    {
+      "id": "future-will",
+      "title": "Future (Will)",
+      "titleEn": "Future with Will",
+      "description": "Previsões, promessas e decisões espontâneas.",
+      "icon": "sparkles",
+      "order": 7,
+      "lessonCount": 10,
+      "exerciseCount": 125
+    },
+    {
+      "id": "future-going-to",
+      "title": "Future (Going To)",
+      "titleEn": "Future with Going To",
+      "description": "Planos e intenções já definidos.",
+      "icon": "target",
+      "order": 8,
+      "lessonCount": 10,
+      "exerciseCount": 125
+    },
+    {
+      "id": "modal-verbs",
+      "title": "Modal Verbs",
+      "titleEn": "Modal Verbs",
+      "description": "Can, must, should e outros verbos modais para habilidade, obrigação e conselho.",
+      "icon": "zap",
+      "order": 9,
+      "lessonCount": 10,
+      "exerciseCount": 125
+    },
+    {
+      "id": "in-on-at",
+      "title": "In, On or At",
+      "titleEn": "Prepositions In, On, At",
+      "description": "Preposições de tempo e lugar: in, on e at.",
+      "icon": "map-pin",
+      "order": 10,
+      "lessonCount": 10,
+      "exerciseCount": 125
+    }
+  ]
+}

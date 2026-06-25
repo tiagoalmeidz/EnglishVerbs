@@ -1,0 +1,20 @@
+<div class="exercise-mc">
+  <p class="exercise-mc__prompt">{{ exercise.prompt }}</p>
+  <div class="exercise-mc__options">
+    <button
+      type="button"
+      class="exercise-mc__option"
+      *ngFor="let option of exercise.options; let i = index"
+      [class.exercise-mc__option--selected]="selectedIndex === i"
+      [class.exercise-mc__option--disabled]="disabled"
+      (click)="select(i)">
+      {{ option }}
+    </button>
+  </div>
+  <evm-button
+    variant="primary"
+    [disabled]="disabled || selectedIndex === null"
+    (click)="submit()">
+    Verificar
+  </evm-button>
+</div>

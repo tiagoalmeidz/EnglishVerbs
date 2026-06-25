@@ -1,0 +1,80 @@
+@import '../../../styles/wise-tokens';
+@import '../../../styles/typography';
+
+.review {
+  &__header {
+    margin-bottom: $spacing-2xl;
+  }
+
+  &__title {
+    @include text-display-sm;
+    margin: 0 0 $spacing-sm;
+  }
+
+  &__subtitle {
+    @include text-body-md;
+    margin: 0;
+    color: $color-body;
+  }
+
+  &__summary {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-sm;
+    margin-bottom: $spacing-xl;
+  }
+
+  &__count {
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 1;
+    color: $color-positive-deep;
+  }
+
+  &__label {
+    @include text-body-md;
+    color: $color-body;
+  }
+
+  &__section {
+    margin-top: $spacing-2xl;
+  }
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+
+  &__item {
+    background: $color-canvas;
+    border-radius: $radius-xl;
+    padding: $spacing-lg;
+    border: 2px solid $color-canvas-soft;
+  }
+
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    gap: $spacing-md;
+    align-items: center;
+    margin-bottom: $spacing-sm;
+    flex-wrap: wrap;
+  }
+
+  &__module {
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-sm;
+  }
+
+  &__prompt {
+    @include text-body-md-strong;
+    margin: 0 0 $spacing-sm;
+  }
+
+  &__meta {
+    @include text-caption;
+    color: $color-mute;
+  }
+}

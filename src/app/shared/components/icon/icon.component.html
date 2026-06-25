@@ -1,0 +1,15 @@
+<span
+  class="evm-icon"
+  [class.evm-icon--boxed]="boxed"
+  [style.width.px]="boxed ? boxSize : size"
+  [style.height.px]="boxed ? boxSize : size"
+>
+  <img
+    [src]="src"
+    [alt]="alt || iconName"
+    [style.width.px]="size"
+    [style.height.px]="size"
+    draggable="false"
+    decoding="async"
+  />
+</span>

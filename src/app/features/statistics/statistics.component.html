@@ -1,0 +1,92 @@
+<section class="statistics evm-container" *ngIf="stats$ | async as stats">
+  <header class="statistics__header">
+    <h1 class="statistics__title">Estatísticas</h1>
+    <p class="statistics__subtitle">Acompanhe seu desempenho e evolução nos estudos.</p>
+  </header>
+
+  <div class="statistics__overview">
+    <evm-card variant="green">
+      <div class="stat-block">
+        <span class="stat-block__value">{{ stats.overallAccuracy }}%</span>
+        <span class="stat-block__label">Taxa de acerto geral</span>
+      </div>
+    </evm-card>
+    <evm-card variant="content">
+      <div class="stat-block">
+        <span class="stat-block__value">{{ stats.totalAttempts }}</span>
+        <span class="stat-block__label">Exercícios respondidos</span>
+      </div>
+    </evm-card>
+    <evm-card variant="sage">
+      <div class="stat-block">
+        <span class="stat-block__value">Nível {{ progress.level }}</span>
+        <span class="stat-block__label evm-icon-text">
+          {{ progress.xp }} XP ·
+          <evm-icon name="flame" [size]="14"></evm-icon>
+          {{ progress.streak }} dias
+        </span>
+      </div>
+    </evm-card>
+  </div>
+
+  <section class="statistics__section">
+    <h2 class="evm-section-title">Acertos por tempo verbal</h2>
+    <div class="module-stats">
+      <div class="module-stat" *ngFor="let mod of stats.moduleStats">
+        <div class="module-stat__header">
+          <span class="module-stat__title">
+            <evm-icon [name]="mod.icon" [size]="16"></evm-icon>
+            {{ mod.title }}
+          </span>
+          <span>{{ mod.accuracy }}%</span>
+        </div>
+        <evm-progress-bar [value]="mod.accuracy"></evm-progress-bar>
+        <span class="module-stat__meta">{{ mod.correct }}/{{ mod.total }} acertos</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="statistics__section">
+    <h2 class="evm-section-title">Evolução semanal</h2>
+    <div class="chart">
+      <div class="chart__bar-group" *ngFor="let week of stats.weekly">
+        <div class="chart__bar-wrap">
+          <div class="chart__bar" [style.height.%]="week.accuracy || 4"></div>
+        </div>
+        <span class="chart__label">{{ week.label }}</span>
+        <span class="chart__value">{{ week.accuracy }}%</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="statistics__section">
+    <h2 class="evm-section-title">Evolução mensal</h2>
+    <div class="chart">
+      <div class="chart__bar-group" *ngFor="let month of stats.monthly">
+        <div class="chart__bar-wrap">
+          <div class="chart__bar" [style.height.%]="month.accuracy || 4"></div>
+        </div>
+        <span class="chart__label">{{ month.label }}</span>
+        <span class="chart__value">{{ month.accuracy }}%</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="statistics__section">
+    <h2 class="evm-section-title">Conquistas</h2>
+    <div class="achievements-grid">
+      <div
+        class="achievement-card"
+        *ngFor="let id of allAchievementIds()"
+        [class.achievement-card--locked]="!isUnlocked(id, stats.achievements)">
+        <span class="achievement-card__icon">
+          <evm-icon [name]="getAchievementIcon(id)" [size]="32" [boxed]="true" [boxSize]="56"></evm-icon>
+        </span>
+        <span class="achievement-card__title">{{ getAchievementTitle(id) }}</span>
+        <evm-badge [variant]="isUnlocked(id, stats.achievements) ? 'positive' : 'neutral'">
+          {{ isUnlocked(id, stats.achievements) ? 'Desbloqueada' : 'Bloqueada' }}
+        </evm-badge>
+      </div>
+    </div>
+  </section>
+</section>

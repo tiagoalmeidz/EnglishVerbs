@@ -1,0 +1,9 @@
+<div class="evm-progress-bar">
+  <div class="evm-progress-bar__header" *ngIf="label">
+    <span class="evm-progress-bar__label">{{ label }}</span>
+    <span class="evm-progress-bar__value">{{ clampedValue }}%</span>
+  </div>
+  <div class="evm-progress-bar__track">
+    <div class="evm-progress-bar__fill" [style.width.%]="clampedValue"></div>
+  </div>
+</div>

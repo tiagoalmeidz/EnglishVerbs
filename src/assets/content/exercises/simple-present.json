@@ -1,0 +1,2175 @@
+{
+  "exercises": [
+    {
+      "id": "simple-present-mu-001",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "The CI pipeline ___ every pull request automatically.",
+      "options": [
+        "runs",
+        "run",
+        "running",
+        "ran"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pipeline (3ª pessoa) → runs.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-002",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "They ___ not use legacy code in new features.",
+      "options": [
+        "don't",
+        "doesn't",
+        "isn't",
+        "aren't"
+      ],
+      "correctIndex": 0,
+      "explanation": "They usa don't.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-003",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ she review pull requests daily?",
+      "options": [
+        "Does",
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "correctIndex": 0,
+      "explanation": "She → Does.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-004",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I ___ TypeScript on this project.",
+      "options": [
+        "use",
+        "uses",
+        "using",
+        "used"
+      ],
+      "correctIndex": 0,
+      "explanation": "I usa forma base.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-005",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "He ___ not commit directly to main.",
+      "options": [
+        "does",
+        "do",
+        "is",
+        "are"
+      ],
+      "correctIndex": 0,
+      "explanation": "Negativa: doesn't (does not).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-006",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Every week, Waldimir _______ (manage) his personal bookkeeping spreadsheet to keep his financial records organized.",
+      "options": [
+        "manages",
+        "manage",
+        "is managing",
+        "managed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rotina/hábito → Simple Present: manages.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-007",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The team ___ a daily standup at 9 AM.",
+      "options": [
+        "holds",
+        "hold",
+        "holding",
+        "held"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → holds a standup.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-008",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "She ___ pull requests before merging to main.",
+      "options": [
+        "reviews",
+        "review",
+        "reviewing",
+        "reviewed"
+      ],
+      "correctIndex": 0,
+      "explanation": "She reviews PRs (rotina).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-009",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "___ the API return JSON by default?",
+      "options": [
+        "Does",
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "correctIndex": 0,
+      "explanation": "The API (3ª pessoa) → Does.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-010",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Every sprint, Tiago _______ (refactor) legacy modules to improve maintainability.",
+      "options": [
+        "refactors",
+        "refactor",
+        "is refactoring",
+        "refactored"
+      ],
+      "correctIndex": 0,
+      "explanation": "Rotina de sprint → refactors.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-011",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Simple Present / Interrogative) _______ the backend team _______ (use) PostgreSQL in production?",
+      "options": [
+        "Does / use",
+        "Do / use",
+        "Do / uses",
+        "Is / use"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → Does + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-012",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Simple Present / Interrogative) _______ the DevOps team _______ (maintain) the Kubernetes cluster?",
+      "options": [
+        "Does / maintain",
+        "Do / maintain",
+        "Is / maintaining",
+        "Does / maintains"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → Does + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-013",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Simple Present / Interrogative) _______ automated tests _______ (run) on every commit?",
+      "options": [
+        "Do / run",
+        "Does / run",
+        "Are / run",
+        "Do / runs"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tests (plural) → Do + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-014",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Simple Present / Interrogative) _______ the API gateway _______ (route) traffic to microservices?",
+      "options": [
+        "Does / route",
+        "Do / route",
+        "Is / routing",
+        "Does / routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gateway (singular) → Does + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-015",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Simple Present / Interrogative) _______ your CI scripts _______ (execute) unit tests before merge?",
+      "options": [
+        "Do / execute",
+        "Does / execute",
+        "Are / execute",
+        "Do / executes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Scripts (plural) → Do + execute.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-016",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Simple Present / Interrogative) _______ you _______ (write) unit tests before opening a pull request?",
+      "options": [
+        "Do / write",
+        "Does / write",
+        "Are / write",
+        "Do / writes"
+      ],
+      "correctIndex": 0,
+      "explanation": "You → Do + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-017",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Simple Present / Affirmative) The API gateway _______ _______ (route) traffic to microservices.",
+      "options": [
+        "always / routes",
+        "always / route",
+        "usually / route",
+        "does / routes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gateway (3ª pessoa) → always routes.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-018",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Simple Present / Affirmative) Automated tests _______ _______ (run) on every commit.",
+      "options": [
+        "automatically / run",
+        "automatic / run",
+        "automatically / runs",
+        "are / run"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tests (plural) → automatically run.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-019",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Simple Present / Affirmative) The DevOps team _______ _______ (maintain) the Kubernetes cluster.",
+      "options": [
+        "regularly / maintains",
+        "regular / maintain",
+        "regularly / maintain",
+        "does / maintains"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → regularly maintains.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-020",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Simple Present / Negative) The API gateway _______ _______ (accept) unauthenticated requests.",
+      "options": [
+        "does / not accept",
+        "do / not accept",
+        "is / not accepting",
+        "does / not"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gateway (3ª pessoa) → does not accept.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-021",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Simple Present / Negative) _______ the backend team _______ (deploy) without running tests?",
+      "options": [
+        "Does / not deploy",
+        "Do / not deploy",
+        "Is / not deploying",
+        "Does / not"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → Does not deploy.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-022",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Simple Present / Negative) Automated tests _______ _______ (run) if the pipeline is broken.",
+      "options": [
+        "do / not run",
+        "does / not run",
+        "are / not running",
+        "do / not"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tests (plural) → do not run.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-023",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The CI pipeline ___ every pull request automatically.",
+      "options": [
+        "running",
+        "ran",
+        "runs",
+        "run"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pipeline (3ª pessoa) → runs.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-024",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "They ___ not use legacy code in new features.",
+      "options": [
+        "aren't",
+        "don't",
+        "doesn't",
+        "isn't"
+      ],
+      "correctIndex": 1,
+      "explanation": "They usa don't.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-025",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ she review pull requests daily?",
+      "options": [
+        "Do",
+        "Is",
+        "Are",
+        "Does"
+      ],
+      "correctIndex": 3,
+      "explanation": "She → Does.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-026",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I ___ TypeScript on this project.",
+      "options": [
+        "using",
+        "used",
+        "use",
+        "uses"
+      ],
+      "correctIndex": 2,
+      "explanation": "I usa forma base.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-027",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "He ___ not commit directly to main.",
+      "options": [
+        "are",
+        "does",
+        "do",
+        "is"
+      ],
+      "correctIndex": 1,
+      "explanation": "Negativa: doesn't (does not).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-028",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Every week, Waldimir _______ (manage) his personal bookkeeping spreadsheet to keep his financial records organized.",
+      "options": [
+        "manage",
+        "is managing",
+        "managed",
+        "manages"
+      ],
+      "correctIndex": 3,
+      "explanation": "Rotina/hábito → Simple Present: manages.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-029",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The team ___ a daily standup at 9 AM.",
+      "options": [
+        "holding",
+        "held",
+        "holds",
+        "hold"
+      ],
+      "correctIndex": 2,
+      "explanation": "Team (singular) → holds a standup.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-030",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "She ___ pull requests before merging to main.",
+      "options": [
+        "reviewed",
+        "reviews",
+        "review",
+        "reviewing"
+      ],
+      "correctIndex": 1,
+      "explanation": "She reviews PRs (rotina).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-031",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "___ the API return JSON by default?",
+      "options": [
+        "Do",
+        "Is",
+        "Are",
+        "Does"
+      ],
+      "correctIndex": 3,
+      "explanation": "The API (3ª pessoa) → Does.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-mu-032",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Every sprint, Tiago _______ (refactor) legacy modules to improve maintainability.",
+      "options": [
+        "is refactoring",
+        "refactored",
+        "refactors",
+        "refactor"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rotina de sprint → refactors.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-001",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu faço deploy toda sexta-feira.",
+      "acceptedAnswers": [
+        "I deploy every Friday.",
+        "I do deploy every Friday."
+      ],
+      "explanation": "I deploy every Friday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-002",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She writes unit tests at night.",
+      "acceptedAnswers": [
+        "Ela escreve testes unitários à noite."
+      ],
+      "explanation": "Simple Present para hábitos.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-003",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele não usa var em JavaScript.",
+      "acceptedAnswers": [
+        "He doesn't use var in JavaScript.",
+        "He does not use var in JavaScript."
+      ],
+      "explanation": "Doesn't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-004",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Do you know Git?",
+      "acceptedAnswers": [
+        "Você sabe Git?",
+        "Você conhece Git?"
+      ],
+      "explanation": "Do you know...",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-005",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "A API retorna JSON por padrão.",
+      "acceptedAnswers": [
+        "The API returns JSON by default."
+      ],
+      "explanation": "Verdade técnica → Simple Present.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-006",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu escrevo código em TypeScript todos os dias.",
+      "acceptedAnswers": [
+        "I write code in TypeScript every day.",
+        "I code in TypeScript every day."
+      ],
+      "explanation": "Rotina de dev → Simple Present.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-007",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "He deploys to production on Fridays.",
+      "acceptedAnswers": [
+        "Ele faz deploy em produção às sextas.",
+        "Ele implanta em produção às sextas."
+      ],
+      "explanation": "Hábito/recorrente.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-008",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu faço deploy toda sexta-feira.",
+      "acceptedAnswers": [
+        "I deploy every Friday.",
+        "I do deploy every Friday."
+      ],
+      "explanation": "I deploy every Friday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-009",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She writes unit tests at night.",
+      "acceptedAnswers": [
+        "Ela escreve testes unitários à noite."
+      ],
+      "explanation": "Simple Present para hábitos.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-010",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele não usa var em JavaScript.",
+      "acceptedAnswers": [
+        "He doesn't use var in JavaScript.",
+        "He does not use var in JavaScript."
+      ],
+      "explanation": "Doesn't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-011",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Do you know Git?",
+      "acceptedAnswers": [
+        "Você sabe Git?",
+        "Você conhece Git?"
+      ],
+      "explanation": "Do you know...",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-012",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-07",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "A API retorna JSON por padrão.",
+      "acceptedAnswers": [
+        "The API returns JSON by default."
+      ],
+      "explanation": "Verdade técnica → Simple Present.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-013",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu escrevo código em TypeScript todos os dias.",
+      "acceptedAnswers": [
+        "I write code in TypeScript every day.",
+        "I code in TypeScript every day."
+      ],
+      "explanation": "Rotina de dev → Simple Present.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-014",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "He deploys to production on Fridays.",
+      "acceptedAnswers": [
+        "Ele faz deploy em produção às sextas.",
+        "Ele implanta em produção às sextas."
+      ],
+      "explanation": "Hábito/recorrente.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-015",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu faço deploy toda sexta-feira.",
+      "acceptedAnswers": [
+        "I deploy every Friday.",
+        "I do deploy every Friday."
+      ],
+      "explanation": "I deploy every Friday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-016",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She writes unit tests at night.",
+      "acceptedAnswers": [
+        "Ela escreve testes unitários à noite."
+      ],
+      "explanation": "Simple Present para hábitos.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-017",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele não usa var em JavaScript.",
+      "acceptedAnswers": [
+        "He doesn't use var in JavaScript.",
+        "He does not use var in JavaScript."
+      ],
+      "explanation": "Doesn't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-018",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Do you know Git?",
+      "acceptedAnswers": [
+        "Você sabe Git?",
+        "Você conhece Git?"
+      ],
+      "explanation": "Do you know...",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-019",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "A API retorna JSON por padrão.",
+      "acceptedAnswers": [
+        "The API returns JSON by default."
+      ],
+      "explanation": "Verdade técnica → Simple Present.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-020",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu escrevo código em TypeScript todos os dias.",
+      "acceptedAnswers": [
+        "I write code in TypeScript every day.",
+        "I code in TypeScript every day."
+      ],
+      "explanation": "Rotina de dev → Simple Present.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-021",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "He deploys to production on Fridays.",
+      "acceptedAnswers": [
+        "Ele faz deploy em produção às sextas.",
+        "Ele implanta em produção às sextas."
+      ],
+      "explanation": "Hábito/recorrente.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-022",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu faço deploy toda sexta-feira.",
+      "acceptedAnswers": [
+        "I deploy every Friday.",
+        "I do deploy every Friday."
+      ],
+      "explanation": "I deploy every Friday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-023",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She writes unit tests at night.",
+      "acceptedAnswers": [
+        "Ela escreve testes unitários à noite."
+      ],
+      "explanation": "Simple Present para hábitos.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-024",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele não usa var em JavaScript.",
+      "acceptedAnswers": [
+        "He doesn't use var in JavaScript.",
+        "He does not use var in JavaScript."
+      ],
+      "explanation": "Doesn't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-025",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Do you know Git?",
+      "acceptedAnswers": [
+        "Você sabe Git?",
+        "Você conhece Git?"
+      ],
+      "explanation": "Do you know...",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-026",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "A API retorna JSON por padrão.",
+      "acceptedAnswers": [
+        "The API returns JSON by default."
+      ],
+      "explanation": "Verdade técnica → Simple Present.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-027",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu escrevo código em TypeScript todos os dias.",
+      "acceptedAnswers": [
+        "I write code in TypeScript every day.",
+        "I code in TypeScript every day."
+      ],
+      "explanation": "Rotina de dev → Simple Present.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-028",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "He deploys to production on Fridays.",
+      "acceptedAnswers": [
+        "Ele faz deploy em produção às sextas.",
+        "Ele implanta em produção às sextas."
+      ],
+      "explanation": "Hábito/recorrente.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-029",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu faço deploy toda sexta-feira.",
+      "acceptedAnswers": [
+        "I deploy every Friday.",
+        "I do deploy every Friday."
+      ],
+      "explanation": "I deploy every Friday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-030",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She writes unit tests at night.",
+      "acceptedAnswers": [
+        "Ela escreve testes unitários à noite."
+      ],
+      "explanation": "Simple Present para hábitos.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-tr-031",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ele não usa var em JavaScript.",
+      "acceptedAnswers": [
+        "He doesn't use var in JavaScript.",
+        "He does not use var in JavaScript."
+      ],
+      "explanation": "Doesn't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-001",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "always",
+        "I",
+        "early",
+        "wake",
+        "up",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "always",
+        "wake",
+        "up",
+        "early",
+        "."
+      ],
+      "explanation": "Always antes do verbo.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-002",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "studies",
+        "hard",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "studies",
+        "hard",
+        "."
+      ],
+      "explanation": "She studies (3ª pessoa).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-003",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Do",
+        "you",
+        "like",
+        "pizza",
+        "?"
+      ],
+      "correctOrder": [
+        "Do",
+        "you",
+        "like",
+        "pizza",
+        "?"
+      ],
+      "explanation": "Do you like...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-004",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "don't",
+        "live",
+        "here",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "don't",
+        "live",
+        "here",
+        "."
+      ],
+      "explanation": "Don't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-005",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "He",
+        "goes",
+        "to",
+        "school",
+        "."
+      ],
+      "correctOrder": [
+        "He",
+        "goes",
+        "to",
+        "school",
+        "."
+      ],
+      "explanation": "Goes na 3ª pessoa.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-006",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "backend",
+        "team",
+        "uses",
+        "PostgreSQL",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "backend",
+        "team",
+        "uses",
+        "PostgreSQL",
+        "."
+      ],
+      "explanation": "Uses na 3ª pessoa (team).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-007",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Do",
+        "you",
+        "run",
+        "the",
+        "tests",
+        "locally",
+        "?"
+      ],
+      "correctOrder": [
+        "Do",
+        "you",
+        "run",
+        "the",
+        "tests",
+        "locally",
+        "?"
+      ],
+      "explanation": "Do you run the tests...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-008",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "up",
+        "wake",
+        "early",
+        "I",
+        "always"
+      ],
+      "correctOrder": [
+        "I",
+        "always",
+        "wake",
+        "up",
+        "early",
+        "."
+      ],
+      "explanation": "Always antes do verbo.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-009",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "studies",
+        "hard",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "studies",
+        "hard",
+        "."
+      ],
+      "explanation": "She studies (3ª pessoa).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-010",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "pizza",
+        "like",
+        "you",
+        "Do"
+      ],
+      "correctOrder": [
+        "Do",
+        "you",
+        "like",
+        "pizza",
+        "?"
+      ],
+      "explanation": "Do you like...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-011",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "don't",
+        "live",
+        "here",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "don't",
+        "live",
+        "here",
+        "."
+      ],
+      "explanation": "Don't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-012",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "school",
+        "to",
+        "goes",
+        "He"
+      ],
+      "correctOrder": [
+        "He",
+        "goes",
+        "to",
+        "school",
+        "."
+      ],
+      "explanation": "Goes na 3ª pessoa.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-013",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "backend",
+        "team",
+        "uses",
+        "PostgreSQL",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "backend",
+        "team",
+        "uses",
+        "PostgreSQL",
+        "."
+      ],
+      "explanation": "Uses na 3ª pessoa (team).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-014",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "locally",
+        "tests",
+        "the",
+        "run",
+        "you",
+        "Do"
+      ],
+      "correctOrder": [
+        "Do",
+        "you",
+        "run",
+        "the",
+        "tests",
+        "locally",
+        "?"
+      ],
+      "explanation": "Do you run the tests...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-015",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "always",
+        "I",
+        "early",
+        "wake",
+        "up",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "always",
+        "wake",
+        "up",
+        "early",
+        "."
+      ],
+      "explanation": "Always antes do verbo.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-016",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "hard",
+        "studies",
+        "She"
+      ],
+      "correctOrder": [
+        "She",
+        "studies",
+        "hard",
+        "."
+      ],
+      "explanation": "She studies (3ª pessoa).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-017",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Do",
+        "you",
+        "like",
+        "pizza",
+        "?"
+      ],
+      "correctOrder": [
+        "Do",
+        "you",
+        "like",
+        "pizza",
+        "?"
+      ],
+      "explanation": "Do you like...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-018",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "here",
+        "live",
+        "don't",
+        "They"
+      ],
+      "correctOrder": [
+        "They",
+        "don't",
+        "live",
+        "here",
+        "."
+      ],
+      "explanation": "Don't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-019",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "He",
+        "goes",
+        "to",
+        "school",
+        "."
+      ],
+      "correctOrder": [
+        "He",
+        "goes",
+        "to",
+        "school",
+        "."
+      ],
+      "explanation": "Goes na 3ª pessoa.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-020",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "PostgreSQL",
+        "uses",
+        "team",
+        "backend",
+        "The"
+      ],
+      "correctOrder": [
+        "The",
+        "backend",
+        "team",
+        "uses",
+        "PostgreSQL",
+        "."
+      ],
+      "explanation": "Uses na 3ª pessoa (team).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-021",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Do",
+        "you",
+        "run",
+        "the",
+        "tests",
+        "locally",
+        "?"
+      ],
+      "correctOrder": [
+        "Do",
+        "you",
+        "run",
+        "the",
+        "tests",
+        "locally",
+        "?"
+      ],
+      "explanation": "Do you run the tests...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-022",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "up",
+        "wake",
+        "early",
+        "I",
+        "always"
+      ],
+      "correctOrder": [
+        "I",
+        "always",
+        "wake",
+        "up",
+        "early",
+        "."
+      ],
+      "explanation": "Always antes do verbo.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-023",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "studies",
+        "hard",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "studies",
+        "hard",
+        "."
+      ],
+      "explanation": "She studies (3ª pessoa).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-024",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "pizza",
+        "like",
+        "you",
+        "Do"
+      ],
+      "correctOrder": [
+        "Do",
+        "you",
+        "like",
+        "pizza",
+        "?"
+      ],
+      "explanation": "Do you like...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-025",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "don't",
+        "live",
+        "here",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "don't",
+        "live",
+        "here",
+        "."
+      ],
+      "explanation": "Don't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-026",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "school",
+        "to",
+        "goes",
+        "He"
+      ],
+      "correctOrder": [
+        "He",
+        "goes",
+        "to",
+        "school",
+        "."
+      ],
+      "explanation": "Goes na 3ª pessoa.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-027",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "backend",
+        "team",
+        "uses",
+        "PostgreSQL",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "backend",
+        "team",
+        "uses",
+        "PostgreSQL",
+        "."
+      ],
+      "explanation": "Uses na 3ª pessoa (team).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-028",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "locally",
+        "tests",
+        "the",
+        "run",
+        "you",
+        "Do"
+      ],
+      "correctOrder": [
+        "Do",
+        "you",
+        "run",
+        "the",
+        "tests",
+        "locally",
+        "?"
+      ],
+      "explanation": "Do you run the tests...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-029",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "always",
+        "I",
+        "early",
+        "wake",
+        "up",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "always",
+        "wake",
+        "up",
+        "early",
+        "."
+      ],
+      "explanation": "Always antes do verbo.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-030",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "hard",
+        "studies",
+        "She"
+      ],
+      "correctOrder": [
+        "She",
+        "studies",
+        "hard",
+        "."
+      ],
+      "explanation": "She studies (3ª pessoa).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-wo-031",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Do",
+        "you",
+        "like",
+        "pizza",
+        "?"
+      ],
+      "correctOrder": [
+        "Do",
+        "you",
+        "like",
+        "pizza",
+        "?"
+      ],
+      "explanation": "Do you like...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-001",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She go to work.",
+      "correctSentence": "She goes to work.",
+      "explanation": "3ª pessoa: goes.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-002",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she works here?",
+      "correctSentence": "Does she work here?",
+      "explanation": "Does + base verb (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-003",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He don't like it.",
+      "correctSentence": "He doesn't like it.",
+      "explanation": "He usa doesn't.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-004",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They watches TV.",
+      "correctSentence": "They watch TV.",
+      "explanation": "They: watch sem -es.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-005",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-09",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am knowing the answer.",
+      "correctSentence": "I know the answer.",
+      "explanation": "Know é stative verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-006",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The developer push code without tests.",
+      "correctSentence": "The developer pushes code without tests.",
+      "explanation": "Developer → pushes.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-007",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she writes unit tests?",
+      "correctSentence": "Does she write unit tests?",
+      "explanation": "Does + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-008",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She go to work.",
+      "correctSentence": "She goes to work.",
+      "explanation": "3ª pessoa: goes.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-009",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she works here?",
+      "correctSentence": "Does she work here?",
+      "explanation": "Does + base verb (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-010",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He don't like it.",
+      "correctSentence": "He doesn't like it.",
+      "explanation": "He usa doesn't.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-011",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They watches TV.",
+      "correctSentence": "They watch TV.",
+      "explanation": "They: watch sem -es.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-012",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-09",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am knowing the answer.",
+      "correctSentence": "I know the answer.",
+      "explanation": "Know é stative verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-013",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The developer push code without tests.",
+      "correctSentence": "The developer pushes code without tests.",
+      "explanation": "Developer → pushes.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-014",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she writes unit tests?",
+      "correctSentence": "Does she write unit tests?",
+      "explanation": "Does + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-015",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She go to work.",
+      "correctSentence": "She goes to work.",
+      "explanation": "3ª pessoa: goes.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-016",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she works here?",
+      "correctSentence": "Does she work here?",
+      "explanation": "Does + base verb (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-017",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He don't like it.",
+      "correctSentence": "He doesn't like it.",
+      "explanation": "He usa doesn't.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-018",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They watches TV.",
+      "correctSentence": "They watch TV.",
+      "explanation": "They: watch sem -es.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-019",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-09",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am knowing the answer.",
+      "correctSentence": "I know the answer.",
+      "explanation": "Know é stative verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-020",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The developer push code without tests.",
+      "correctSentence": "The developer pushes code without tests.",
+      "explanation": "Developer → pushes.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-021",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she writes unit tests?",
+      "correctSentence": "Does she write unit tests?",
+      "explanation": "Does + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-022",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She go to work.",
+      "correctSentence": "She goes to work.",
+      "explanation": "3ª pessoa: goes.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-023",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she works here?",
+      "correctSentence": "Does she work here?",
+      "explanation": "Does + base verb (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-024",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He don't like it.",
+      "correctSentence": "He doesn't like it.",
+      "explanation": "He usa doesn't.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-025",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They watches TV.",
+      "correctSentence": "They watch TV.",
+      "explanation": "They: watch sem -es.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-026",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-09",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am knowing the answer.",
+      "correctSentence": "I know the answer.",
+      "explanation": "Know é stative verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-027",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The developer push code without tests.",
+      "correctSentence": "The developer pushes code without tests.",
+      "explanation": "Developer → pushes.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-028",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she writes unit tests?",
+      "correctSentence": "Does she write unit tests?",
+      "explanation": "Does + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-029",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She go to work.",
+      "correctSentence": "She goes to work.",
+      "explanation": "3ª pessoa: goes.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-030",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-05",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Does she works here?",
+      "correctSentence": "Does she work here?",
+      "explanation": "Does + base verb (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-present-er-031",
+      "moduleId": "simple-present",
+      "lessonId": "simple-present-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He don't like it.",
+      "correctSentence": "He doesn't like it.",
+      "explanation": "He usa doesn't.",
+      "xpReward": 10
+    }
+  ]
+}

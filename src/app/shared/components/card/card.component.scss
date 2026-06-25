@@ -1,0 +1,47 @@
+@import '../../../../styles/wise-tokens';
+
+:host {
+  display: block;
+  height: 100%;
+}
+
+.evm-card {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  box-sizing: border-box;
+  border-radius: $radius-xl;
+  padding: $spacing-xl;
+
+  &--content {
+    background-color: $color-canvas;
+    color: $color-ink;
+  }
+
+  &--sage {
+    background-color: $color-surface-sage;
+    color: $color-ink;
+    box-shadow: $shadow-soft;
+  }
+
+  &--green {
+    background-color: $color-primary-pale;
+    color: $color-ink;
+    box-shadow: $shadow-soft;
+  }
+
+  &--dark {
+    background-color: $color-ink;
+    color: $color-primary;
+  }
+
+  &--clickable {
+    cursor: pointer;
+    transition: transform 0.15s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+  }
+}

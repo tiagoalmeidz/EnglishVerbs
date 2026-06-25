@@ -1,0 +1,107 @@
+<ng-container *ngIf="context$ | async as ctx; else notFound">
+  <article class="lesson-detail evm-container">
+    <nav class="lesson-detail__nav-top">
+      <a [routerLink]="['/modulos', moduleId]" class="lesson-detail__back evm-icon-link">
+        <evm-icon name="arrow-left" [size]="16"></evm-icon>
+        {{ ctx.module.title }}
+      </a>
+      <evm-badge variant="neutral">
+        Lição {{ ctx.lesson.order }} de {{ ctx.totalLessons }}
+      </evm-badge>
+    </nav>
+
+    <evm-progress-bar
+      [value]="ctx.progressPercent"
+      [label]="'Progresso do módulo'">
+    </evm-progress-bar>
+
+    <header class="lesson-detail__header">
+      <h1 class="lesson-detail__title">{{ ctx.lesson.title }}</h1>
+    </header>
+
+    <div class="lesson-detail__content">
+      <evm-card variant="content">
+        <h2 class="lesson-block__title">Explicação</h2>
+        <p class="lesson-block__text">{{ ctx.lesson.explanation }}</p>
+      </evm-card>
+
+      <evm-card variant="green">
+        <h2 class="lesson-block__title">Estrutura gramatical</h2>
+        <code class="lesson-block__structure">{{ ctx.lesson.structure }}</code>
+      </evm-card>
+
+      <evm-card variant="content">
+        <h2 class="lesson-block__title">Exemplos</h2>
+        <ul class="lesson-examples">
+          <li class="lesson-examples__item" *ngFor="let example of ctx.lesson.examples">
+            <span class="lesson-examples__en">{{ example.en }}</span>
+            <span class="lesson-examples__pt">{{ example.pt }}</span>
+          </li>
+        </ul>
+      </evm-card>
+
+      <evm-card variant="sage">
+        <h2 class="lesson-block__title">Erros comuns</h2>
+        <ul class="lesson-mistakes">
+          <li *ngFor="let mistake of ctx.lesson.commonMistakes">{{ mistake }}</li>
+        </ul>
+      </evm-card>
+    </div>
+
+    <footer class="lesson-detail__footer">
+      <div class="lesson-detail__actions">
+        <evm-button
+          variant="secondary"
+          [disabled]="!hasPrevious(ctx)"
+          (click)="goToPrevious(ctx)">
+          <span class="evm-icon-text">
+            <evm-icon name="arrow-left" [size]="16"></evm-icon>
+            Anterior
+          </span>
+        </evm-button>
+
+        <evm-button
+          *ngIf="!ctx.completed"
+          variant="primary"
+          (click)="completeLesson(ctx)">
+          Concluir lição
+        </evm-button>
+
+        <evm-badge *ngIf="ctx.completed || justCompleted" variant="positive">
+          <span class="evm-icon-text">
+            <evm-icon name="check" [size]="14"></evm-icon>
+            Lição concluída
+          </span>
+        </evm-badge>
+
+        <div class="lesson-detail__achievements" *ngIf="unlockedAchievements.length > 0">
+          <evm-badge variant="positive" *ngFor="let id of unlockedAchievements">
+            <span class="evm-icon-text">
+              <evm-icon name="award" [size]="14"></evm-icon>
+              Conquista desbloqueada!
+            </span>
+          </evm-badge>
+        </div>
+
+        <evm-button
+          variant="primary"
+          [disabled]="!hasNext(ctx)"
+          (click)="goToNext(ctx)">
+          <span class="evm-icon-text">
+            Próxima
+            <evm-icon name="arrow-right" [size]="16"></evm-icon>
+          </span>
+        </evm-button>
+      </div>
+    </footer>
+  </article>
+</ng-container>
+
+<ng-template #notFound>
+  <section class="lesson-detail evm-container">
+    <evm-card variant="sage">
+      <p>Lição não encontrada.</p>
+      <a routerLink="/"><evm-button variant="primary">Voltar ao Dashboard</evm-button></a>
+    </evm-card>
+  </section>
+</ng-template>

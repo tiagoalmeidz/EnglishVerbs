@@ -1,0 +1,38 @@
+<div class="exercise-wo">
+  <p class="exercise-wo__prompt">{{ exercise.prompt }}</p>
+
+  <div class="exercise-wo__selected">
+    <span class="exercise-wo__label">Sua frase:</span>
+    <div class="exercise-wo__area">
+      <button
+        type="button"
+        class="exercise-wo__chip exercise-wo__chip--selected"
+        *ngFor="let word of selected; let i = index"
+        [disabled]="disabled"
+        (click)="removeWord(word, i)">
+        {{ word }}
+      </button>
+      <span class="exercise-wo__placeholder" *ngIf="selected.length === 0">
+        Toque nas palavras abaixo
+      </span>
+    </div>
+  </div>
+
+  <div class="exercise-wo__pool">
+    <button
+      type="button"
+      class="exercise-wo__chip"
+      *ngFor="let word of pool; let i = index"
+      [disabled]="disabled"
+      (click)="pickWord(word, i)">
+      {{ word }}
+    </button>
+  </div>
+
+  <div class="exercise-wo__actions">
+    <evm-button variant="secondary" [disabled]="disabled" (click)="reset()">Reiniciar</evm-button>
+    <evm-button variant="primary" [disabled]="disabled || selected.length === 0" (click)="submit()">
+      Verificar
+    </evm-button>
+  </div>
+</div>

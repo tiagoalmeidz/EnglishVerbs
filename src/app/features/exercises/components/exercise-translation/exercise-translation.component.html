@@ -1,0 +1,14 @@
+<div class="exercise-tr">
+  <p class="exercise-tr__prompt">{{ exercise.prompt }}</p>
+  <p class="exercise-tr__source">{{ exercise.sourceText }}</p>
+  <input
+    type="text"
+    class="exercise-tr__input"
+    [(ngModel)]="answer"
+    [disabled]="disabled"
+    placeholder="Digite sua tradução..."
+    (keyup.enter)="submit()" />
+  <evm-button variant="primary" [disabled]="disabled || !answer.trim()" (click)="submit()">
+    Verificar
+  </evm-button>
+</div>

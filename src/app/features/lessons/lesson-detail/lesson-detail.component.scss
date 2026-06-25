@@ -1,0 +1,138 @@
+@import '../../../../styles/wise-tokens';
+@import '../../../../styles/typography';
+
+.lesson-detail {
+  max-width: 680px;
+
+  &__nav-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: $spacing-md;
+    margin-bottom: $spacing-lg;
+    flex-wrap: wrap;
+  }
+
+  &__back {
+    @include text-body-sm-strong;
+    text-decoration: none;
+    color: $color-body;
+
+    &:hover {
+      color: $color-ink;
+    }
+  }
+
+  &__header {
+    margin: $spacing-2xl 0;
+  }
+
+  &__title {
+    @include text-display-xs;
+    margin: 0;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-lg;
+    margin-bottom: $spacing-3xl;
+  }
+
+  &__footer {
+    position: sticky;
+    bottom: $spacing-lg;
+    padding: $spacing-lg 0;
+    background: linear-gradient(transparent, $color-canvas-soft 24%);
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-md;
+  }
+}
+
+.lesson-block {
+  &__title {
+    @include text-body-sm-strong;
+    font-size: 18px;
+    margin: 0 0 $spacing-md;
+    color: $color-ink;
+  }
+
+  &__text {
+    @include text-body-md;
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  &__structure {
+    @include text-body-md-strong;
+    display: block;
+    padding: $spacing-md $spacing-lg;
+    background: rgba($color-primary, 0.15);
+    border-radius: $radius-md;
+    font-family: $font-body;
+    color: $color-ink-deep;
+  }
+}
+
+.lesson-examples {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-xs;
+    padding-bottom: $spacing-md;
+    border-bottom: 1px solid $color-canvas-soft;
+
+    &:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+  }
+
+  &__en {
+    @include text-body-md-strong;
+    color: $color-ink;
+  }
+
+  &__pt {
+    @include text-body-sm;
+    color: $color-mute;
+  }
+}
+
+.lesson-mistakes {
+  @include text-body-md;
+  margin: 0;
+  padding-left: $spacing-xl;
+  line-height: 1.6;
+
+  li {
+    margin-bottom: $spacing-sm;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+@media (max-width: $breakpoint-tablet) {
+  .lesson-detail__actions {
+    flex-direction: column;
+
+    evm-button {
+      width: 100%;
+    }
+  }
+}

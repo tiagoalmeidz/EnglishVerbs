@@ -1,0 +1,173 @@
+@import '../../../styles/wise-tokens';
+@import '../../../styles/typography';
+
+.statistics {
+  &__header {
+    margin-bottom: $spacing-2xl;
+  }
+
+  &__title {
+    @include text-display-sm;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__subtitle {
+    @include text-body-lg;
+    margin: 0;
+  }
+
+  &__overview {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: $spacing-lg;
+    margin-bottom: $spacing-3xl;
+
+    @media (max-width: $breakpoint-tablet) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__section {
+    margin-bottom: $spacing-3xl;
+  }
+}
+
+.stat-block {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-sm;
+
+  &__value {
+    @include text-display-xs;
+    font-size: 28px;
+  }
+
+  &__label {
+    @include text-body-sm;
+    color: $color-mute;
+  }
+}
+
+.module-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $spacing-lg;
+
+  @media (max-width: $breakpoint-tablet) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.module-stat {
+  padding: $spacing-lg;
+  background: $color-canvas;
+  border-radius: $radius-xl;
+
+  &__header {
+    @include text-body-sm-strong;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-sm;
+  }
+
+  &__title {
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-sm;
+  }
+
+  &__meta {
+    @include text-caption;
+    display: block;
+    margin-top: $spacing-sm;
+  }
+}
+
+.chart {
+  display: flex;
+  gap: $spacing-md;
+  align-items: flex-end;
+  padding: $spacing-lg;
+  background: $color-canvas;
+  border-radius: $radius-xl;
+  overflow-x: auto;
+
+  &__bar-group {
+    flex: 1;
+    min-width: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-xs;
+  }
+
+  &__bar-wrap {
+    height: 120px;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  &__bar {
+    width: 70%;
+    min-height: 4px;
+    background: $color-primary;
+    border-radius: $radius-sm $radius-sm 0 0;
+    transition: height 0.3s ease;
+  }
+
+  &__label {
+    @include text-caption;
+    text-align: center;
+  }
+
+  &__value {
+    @include text-body-sm-strong;
+    font-size: 12px;
+  }
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $spacing-lg;
+
+  @media (max-width: $breakpoint-desktop) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: $breakpoint-tablet) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.achievement-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: $spacing-md;
+  padding: $spacing-xl;
+  background: $color-primary-pale;
+  border-radius: $radius-xl;
+  text-align: center;
+
+  &--locked {
+    background: $color-canvas-soft;
+    opacity: 0.7;
+
+    .achievement-card__icon {
+      filter: grayscale(1);
+    }
+  }
+
+  &__icon {
+    display: flex;
+    justify-content: center;
+  }
+
+  &__title {
+    @include text-body-sm-strong;
+  }
+}

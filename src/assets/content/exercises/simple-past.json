@@ -1,0 +1,2149 @@
+{
+  "exercises": [
+    {
+      "id": "simple-past-mu-001",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "We ___ the release yesterday.",
+      "options": [
+        "shipped",
+        "ship",
+        "ships",
+        "shipping"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ship → shipped (regular).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-002",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "They ___ not merge the branch.",
+      "options": [
+        "did",
+        "do",
+        "does",
+        "was"
+      ],
+      "correctIndex": 0,
+      "explanation": "Didn't = did not.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-003",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you run the tests locally?",
+      "options": [
+        "Did",
+        "Do",
+        "Does",
+        "Were"
+      ],
+      "correctIndex": 0,
+      "explanation": "Did you run...",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-004",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "He ___ the bug last night.",
+      "options": [
+        "fixed",
+        "fix",
+        "fixes",
+        "fixing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Regular: fix+ed.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-005",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I ___ offline during the outage.",
+      "options": [
+        "was",
+        "were",
+        "am",
+        "is"
+      ],
+      "correctIndex": 0,
+      "explanation": "I was offline.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-006",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Two years ago, he _______ (work) as a backend developer at a fintech startup.",
+      "options": [
+        "worked",
+        "works",
+        "has worked",
+        "was working"
+      ],
+      "correctIndex": 0,
+      "explanation": "Evento passado concluído → worked.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-007",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "We ___ the hotfix to production yesterday.",
+      "options": [
+        "deployed",
+        "deploy",
+        "deploys",
+        "deploying"
+      ],
+      "correctIndex": 0,
+      "explanation": "Yesterday → Past Simple.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-008",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "She ___ a merge conflict last night.",
+      "options": [
+        "resolved",
+        "resolve",
+        "resolves",
+        "resolving"
+      ],
+      "correctIndex": 0,
+      "explanation": "Resolved (regular -ed).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-009",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you commit the changes before the demo?",
+      "options": [
+        "Did",
+        "Do",
+        "Does",
+        "Were"
+      ],
+      "correctIndex": 0,
+      "explanation": "Did you commit...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-010",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Last year, she _______ (work) as a frontend developer at a fintech startup.",
+      "options": [
+        "worked",
+        "works",
+        "has worked",
+        "was working"
+      ],
+      "correctIndex": 0,
+      "explanation": "Período concluído no passado → worked.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-011",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Simple / Interrogative) _______ the team _______ (deploy) the hotfix to production last night?",
+      "options": [
+        "Did / deploy",
+        "Do / deploy",
+        "Did / deployed",
+        "Was / deploy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pergunta no passado → Did + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-012",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Simple / Interrogative) _______ the team _______ (rollback) the deployment after the incident?",
+      "options": [
+        "Did / rollback",
+        "Do / rollback",
+        "Was / rollback",
+        "Did / rolled"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pergunta no passado → Did + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-013",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Past Simple / Interrogative) _______ she _______ (approve) your pull request yesterday?",
+      "options": [
+        "Did / approve",
+        "Does / approve",
+        "Was / approve",
+        "Did / approved"
+      ],
+      "correctIndex": 0,
+      "explanation": "Did + approve (base form).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-014",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Simple / Interrogative) _______ they _______ (fix) the memory leak before the demo?",
+      "options": [
+        "Did / fix",
+        "Do / fix",
+        "Were / fix",
+        "Did / fixed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Did + fix (não fixed).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-015",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Simple / Interrogative) _______ the build _______ (pass) on the first try last night?",
+      "options": [
+        "Did / pass",
+        "Does / pass",
+        "Was / pass",
+        "Did / passed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Build (singular) → Did pass.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-016",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Past Simple / Interrogative) _______ you _______ (run) the integration tests locally yesterday?",
+      "options": [
+        "Did / run",
+        "Do / run",
+        "Were / run",
+        "Did / ran"
+      ],
+      "correctIndex": 0,
+      "explanation": "Did + base verb (run, não ran).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-017",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Simple / Affirmative) The team _______ _______ (deploy) the hotfix to production last night.",
+      "options": [
+        "successfully / deployed",
+        "successful / deploy",
+        "successfully / deploy",
+        "did / deployed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Advérbio + deployed (Past Simple).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-018",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Simple / Affirmative) After the outage, the team _______ _______ (add) structured logging to the API.",
+      "options": [
+        "immediately / added",
+        "immediate / add",
+        "immediately / add",
+        "did / added"
+      ],
+      "correctIndex": 0,
+      "explanation": "Advérbio + added.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-019",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Past Simple / Affirmative) She _______ _______ (approve) your pull request yesterday.",
+      "options": [
+        "finally / approved",
+        "final / approve",
+        "finally / approve",
+        "did / approved"
+      ],
+      "correctIndex": 0,
+      "explanation": "Advérbio + approved.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-020",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Simple / Negative) The team _______ _______ (deploy) the broken build last night.",
+      "options": [
+        "did / not deploy",
+        "does / not deploy",
+        "was / not deploy",
+        "did / not deployed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Negativa no passado → did not deploy.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-021",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Simple / Negative) _______ she _______ (merge) the branch without approval yesterday?",
+      "options": [
+        "Did / not merge",
+        "Does / not merge",
+        "Was / not merge",
+        "Did / not merged"
+      ],
+      "correctIndex": 0,
+      "explanation": "Did not merge (base form após not).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-022",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Simple / Negative) They _______ _______ (run) integration tests before the release.",
+      "options": [
+        "did / not run",
+        "do / not run",
+        "were / not run",
+        "did / not ran"
+      ],
+      "correctIndex": 0,
+      "explanation": "Did not run (run, não ran).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-023",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "We ___ the release yesterday.",
+      "options": [
+        "ships",
+        "shipping",
+        "shipped",
+        "ship"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ship → shipped (regular).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-024",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "They ___ not merge the branch.",
+      "options": [
+        "was",
+        "did",
+        "do",
+        "does"
+      ],
+      "correctIndex": 1,
+      "explanation": "Didn't = did not.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-025",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you run the tests locally?",
+      "options": [
+        "Do",
+        "Does",
+        "Were",
+        "Did"
+      ],
+      "correctIndex": 3,
+      "explanation": "Did you run...",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-026",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "He ___ the bug last night.",
+      "options": [
+        "fixes",
+        "fixing",
+        "fixed",
+        "fix"
+      ],
+      "correctIndex": 2,
+      "explanation": "Regular: fix+ed.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-027",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "I ___ offline during the outage.",
+      "options": [
+        "is",
+        "was",
+        "were",
+        "am"
+      ],
+      "correctIndex": 1,
+      "explanation": "I was offline.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-028",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Two years ago, he _______ (work) as a backend developer at a fintech startup.",
+      "options": [
+        "works",
+        "has worked",
+        "was working",
+        "worked"
+      ],
+      "correctIndex": 3,
+      "explanation": "Evento passado concluído → worked.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-029",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "We ___ the hotfix to production yesterday.",
+      "options": [
+        "deploys",
+        "deploying",
+        "deployed",
+        "deploy"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yesterday → Past Simple.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-030",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "She ___ a merge conflict last night.",
+      "options": [
+        "resolving",
+        "resolved",
+        "resolve",
+        "resolves"
+      ],
+      "correctIndex": 1,
+      "explanation": "Resolved (regular -ed).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-031",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you commit the changes before the demo?",
+      "options": [
+        "Do",
+        "Does",
+        "Were",
+        "Did"
+      ],
+      "correctIndex": 3,
+      "explanation": "Did you commit...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-mu-032",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Last year, she _______ (work) as a frontend developer at a fintech startup.",
+      "options": [
+        "has worked",
+        "was working",
+        "worked",
+        "works"
+      ],
+      "correctIndex": 2,
+      "explanation": "Período concluído no passado → worked.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-001",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu fiz push do commit.",
+      "acceptedAnswers": [
+        "I pushed the commit.",
+        "I pushed the commit to the repo."
+      ],
+      "explanation": "I pushed the commit.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-002",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She refactored the module.",
+      "acceptedAnswers": [
+        "Ela refatorou o módulo."
+      ],
+      "explanation": "Simple Past.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-003",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles não fizeram deploy.",
+      "acceptedAnswers": [
+        "They didn't deploy.",
+        "They did not deploy."
+      ],
+      "explanation": "Didn't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-004",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Were you in the retro meeting?",
+      "acceptedAnswers": [
+        "Você estava na retrospectiva?",
+        "Você esteve na retrospectiva?"
+      ],
+      "explanation": "Were you...",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-005",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Encontrei o bug há duas horas.",
+      "acceptedAnswers": [
+        "I found the bug two hours ago.",
+        "I found the bug 2 hours ago."
+      ],
+      "explanation": "Found = find (irregular).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-006",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu corrigi o bug ontem à noite.",
+      "acceptedAnswers": [
+        "I fixed the bug last night.",
+        "I fixed the bug yesterday evening."
+      ],
+      "explanation": "Fixed → Past Simple.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-007",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They merged the feature branch.",
+      "acceptedAnswers": [
+        "Eles fizeram merge da branch de feature.",
+        "Eles integraram a branch de feature."
+      ],
+      "explanation": "Merged no passado.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-008",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu fiz push do commit.",
+      "acceptedAnswers": [
+        "I pushed the commit.",
+        "I pushed the commit to the repo."
+      ],
+      "explanation": "I pushed the commit.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-009",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She refactored the module.",
+      "acceptedAnswers": [
+        "Ela refatorou o módulo."
+      ],
+      "explanation": "Simple Past.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-010",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles não fizeram deploy.",
+      "acceptedAnswers": [
+        "They didn't deploy.",
+        "They did not deploy."
+      ],
+      "explanation": "Didn't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-011",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Were you in the retro meeting?",
+      "acceptedAnswers": [
+        "Você estava na retrospectiva?",
+        "Você esteve na retrospectiva?"
+      ],
+      "explanation": "Were you...",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-012",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Encontrei o bug há duas horas.",
+      "acceptedAnswers": [
+        "I found the bug two hours ago.",
+        "I found the bug 2 hours ago."
+      ],
+      "explanation": "Found = find (irregular).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-013",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu corrigi o bug ontem à noite.",
+      "acceptedAnswers": [
+        "I fixed the bug last night.",
+        "I fixed the bug yesterday evening."
+      ],
+      "explanation": "Fixed → Past Simple.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-014",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They merged the feature branch.",
+      "acceptedAnswers": [
+        "Eles fizeram merge da branch de feature.",
+        "Eles integraram a branch de feature."
+      ],
+      "explanation": "Merged no passado.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-015",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu fiz push do commit.",
+      "acceptedAnswers": [
+        "I pushed the commit.",
+        "I pushed the commit to the repo."
+      ],
+      "explanation": "I pushed the commit.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-016",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She refactored the module.",
+      "acceptedAnswers": [
+        "Ela refatorou o módulo."
+      ],
+      "explanation": "Simple Past.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-017",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles não fizeram deploy.",
+      "acceptedAnswers": [
+        "They didn't deploy.",
+        "They did not deploy."
+      ],
+      "explanation": "Didn't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-018",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Were you in the retro meeting?",
+      "acceptedAnswers": [
+        "Você estava na retrospectiva?",
+        "Você esteve na retrospectiva?"
+      ],
+      "explanation": "Were you...",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-019",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Encontrei o bug há duas horas.",
+      "acceptedAnswers": [
+        "I found the bug two hours ago.",
+        "I found the bug 2 hours ago."
+      ],
+      "explanation": "Found = find (irregular).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-020",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu corrigi o bug ontem à noite.",
+      "acceptedAnswers": [
+        "I fixed the bug last night.",
+        "I fixed the bug yesterday evening."
+      ],
+      "explanation": "Fixed → Past Simple.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-021",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They merged the feature branch.",
+      "acceptedAnswers": [
+        "Eles fizeram merge da branch de feature.",
+        "Eles integraram a branch de feature."
+      ],
+      "explanation": "Merged no passado.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-022",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu fiz push do commit.",
+      "acceptedAnswers": [
+        "I pushed the commit.",
+        "I pushed the commit to the repo."
+      ],
+      "explanation": "I pushed the commit.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-023",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She refactored the module.",
+      "acceptedAnswers": [
+        "Ela refatorou o módulo."
+      ],
+      "explanation": "Simple Past.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-024",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles não fizeram deploy.",
+      "acceptedAnswers": [
+        "They didn't deploy.",
+        "They did not deploy."
+      ],
+      "explanation": "Didn't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-025",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Were you in the retro meeting?",
+      "acceptedAnswers": [
+        "Você estava na retrospectiva?",
+        "Você esteve na retrospectiva?"
+      ],
+      "explanation": "Were you...",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-026",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Encontrei o bug há duas horas.",
+      "acceptedAnswers": [
+        "I found the bug two hours ago.",
+        "I found the bug 2 hours ago."
+      ],
+      "explanation": "Found = find (irregular).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-027",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu corrigi o bug ontem à noite.",
+      "acceptedAnswers": [
+        "I fixed the bug last night.",
+        "I fixed the bug yesterday evening."
+      ],
+      "explanation": "Fixed → Past Simple.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-028",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They merged the feature branch.",
+      "acceptedAnswers": [
+        "Eles fizeram merge da branch de feature.",
+        "Eles integraram a branch de feature."
+      ],
+      "explanation": "Merged no passado.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-029",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu fiz push do commit.",
+      "acceptedAnswers": [
+        "I pushed the commit.",
+        "I pushed the commit to the repo."
+      ],
+      "explanation": "I pushed the commit.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-030",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She refactored the module.",
+      "acceptedAnswers": [
+        "Ela refatorou o módulo."
+      ],
+      "explanation": "Simple Past.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-tr-031",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles não fizeram deploy.",
+      "acceptedAnswers": [
+        "They didn't deploy.",
+        "They did not deploy."
+      ],
+      "explanation": "Didn't + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-001",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "yesterday",
+        "I",
+        "worked",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "worked",
+        "yesterday",
+        "."
+      ],
+      "explanation": "I worked yesterday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-002",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Did",
+        "you",
+        "go",
+        "?"
+      ],
+      "correctOrder": [
+        "Did",
+        "you",
+        "go",
+        "?"
+      ],
+      "explanation": "Did you go?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-003",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "was",
+        "happy",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "happy",
+        "."
+      ],
+      "explanation": "She was happy.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-004",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "didn't",
+        "come",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "didn't",
+        "come",
+        "."
+      ],
+      "explanation": "Didn't + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-005",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "He",
+        "stopped",
+        "the",
+        "car",
+        "."
+      ],
+      "correctOrder": [
+        "He",
+        "stopped",
+        "the",
+        "car",
+        "."
+      ],
+      "explanation": "Stopped (double p).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-006",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "team",
+        "shipped",
+        "the",
+        "release",
+        "last",
+        "Friday",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "shipped",
+        "the",
+        "release",
+        "last",
+        "Friday",
+        "."
+      ],
+      "explanation": "Shipped last Friday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-007",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Did",
+        "you",
+        "push",
+        "to",
+        "main",
+        "?"
+      ],
+      "correctOrder": [
+        "Did",
+        "you",
+        "push",
+        "to",
+        "main",
+        "?"
+      ],
+      "explanation": "Did you push...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-008",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "worked",
+        "I",
+        "yesterday"
+      ],
+      "correctOrder": [
+        "I",
+        "worked",
+        "yesterday",
+        "."
+      ],
+      "explanation": "I worked yesterday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-009",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Did",
+        "you",
+        "go",
+        "?"
+      ],
+      "correctOrder": [
+        "Did",
+        "you",
+        "go",
+        "?"
+      ],
+      "explanation": "Did you go?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-010",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "happy",
+        "was",
+        "She"
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "happy",
+        "."
+      ],
+      "explanation": "She was happy.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-011",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "didn't",
+        "come",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "didn't",
+        "come",
+        "."
+      ],
+      "explanation": "Didn't + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-012",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-06",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "car",
+        "the",
+        "stopped",
+        "He"
+      ],
+      "correctOrder": [
+        "He",
+        "stopped",
+        "the",
+        "car",
+        "."
+      ],
+      "explanation": "Stopped (double p).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-013",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "team",
+        "shipped",
+        "the",
+        "release",
+        "last",
+        "Friday",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "shipped",
+        "the",
+        "release",
+        "last",
+        "Friday",
+        "."
+      ],
+      "explanation": "Shipped last Friday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-014",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "main",
+        "to",
+        "push",
+        "you",
+        "Did"
+      ],
+      "correctOrder": [
+        "Did",
+        "you",
+        "push",
+        "to",
+        "main",
+        "?"
+      ],
+      "explanation": "Did you push...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-015",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "yesterday",
+        "I",
+        "worked",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "worked",
+        "yesterday",
+        "."
+      ],
+      "explanation": "I worked yesterday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-016",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "go",
+        "you",
+        "Did"
+      ],
+      "correctOrder": [
+        "Did",
+        "you",
+        "go",
+        "?"
+      ],
+      "explanation": "Did you go?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-017",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "was",
+        "happy",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "happy",
+        "."
+      ],
+      "explanation": "She was happy.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-018",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "come",
+        "didn't",
+        "They"
+      ],
+      "correctOrder": [
+        "They",
+        "didn't",
+        "come",
+        "."
+      ],
+      "explanation": "Didn't + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-019",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "He",
+        "stopped",
+        "the",
+        "car",
+        "."
+      ],
+      "correctOrder": [
+        "He",
+        "stopped",
+        "the",
+        "car",
+        "."
+      ],
+      "explanation": "Stopped (double p).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-020",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "Friday",
+        "last",
+        "release",
+        "the",
+        "shipped",
+        "team",
+        "The"
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "shipped",
+        "the",
+        "release",
+        "last",
+        "Friday",
+        "."
+      ],
+      "explanation": "Shipped last Friday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-021",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Did",
+        "you",
+        "push",
+        "to",
+        "main",
+        "?"
+      ],
+      "correctOrder": [
+        "Did",
+        "you",
+        "push",
+        "to",
+        "main",
+        "?"
+      ],
+      "explanation": "Did you push...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-022",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "worked",
+        "I",
+        "yesterday"
+      ],
+      "correctOrder": [
+        "I",
+        "worked",
+        "yesterday",
+        "."
+      ],
+      "explanation": "I worked yesterday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-023",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Did",
+        "you",
+        "go",
+        "?"
+      ],
+      "correctOrder": [
+        "Did",
+        "you",
+        "go",
+        "?"
+      ],
+      "explanation": "Did you go?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-024",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "happy",
+        "was",
+        "She"
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "happy",
+        "."
+      ],
+      "explanation": "She was happy.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-025",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "didn't",
+        "come",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "didn't",
+        "come",
+        "."
+      ],
+      "explanation": "Didn't + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-026",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "car",
+        "the",
+        "stopped",
+        "He"
+      ],
+      "correctOrder": [
+        "He",
+        "stopped",
+        "the",
+        "car",
+        "."
+      ],
+      "explanation": "Stopped (double p).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-027",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "The",
+        "team",
+        "shipped",
+        "the",
+        "release",
+        "last",
+        "Friday",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "shipped",
+        "the",
+        "release",
+        "last",
+        "Friday",
+        "."
+      ],
+      "explanation": "Shipped last Friday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-028",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "main",
+        "to",
+        "push",
+        "you",
+        "Did"
+      ],
+      "correctOrder": [
+        "Did",
+        "you",
+        "push",
+        "to",
+        "main",
+        "?"
+      ],
+      "explanation": "Did you push...?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-029",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "yesterday",
+        "I",
+        "worked",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "worked",
+        "yesterday",
+        "."
+      ],
+      "explanation": "I worked yesterday.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-030",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "go",
+        "you",
+        "Did"
+      ],
+      "correctOrder": [
+        "Did",
+        "you",
+        "go",
+        "?"
+      ],
+      "explanation": "Did you go?",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-wo-031",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "was",
+        "happy",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "happy",
+        "."
+      ],
+      "explanation": "She was happy.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-001",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She goed home.",
+      "correctSentence": "She went home.",
+      "explanation": "Go → went.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-002",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Did she went?",
+      "correctSentence": "Did she go?",
+      "explanation": "Did + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-003",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They was happy.",
+      "correctSentence": "They were happy.",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-004",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He didn't went.",
+      "correctSentence": "He didn't go.",
+      "explanation": "Didn't + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-005",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I meet her yesterday.",
+      "correctSentence": "I met her yesterday.",
+      "explanation": "Meet → met.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-006",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-06",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She deployd the API.",
+      "correctSentence": "She deployed the API.",
+      "explanation": "Deploy → deployed (double y).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-007",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Did he merged the PR?",
+      "correctSentence": "Did he merge the PR?",
+      "explanation": "Did + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-008",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She goed home.",
+      "correctSentence": "She went home.",
+      "explanation": "Go → went.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-009",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Did she went?",
+      "correctSentence": "Did she go?",
+      "explanation": "Did + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-010",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They was happy.",
+      "correctSentence": "They were happy.",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-011",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He didn't went.",
+      "correctSentence": "He didn't go.",
+      "explanation": "Didn't + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-012",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I meet her yesterday.",
+      "correctSentence": "I met her yesterday.",
+      "explanation": "Meet → met.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-013",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-06",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She deployd the API.",
+      "correctSentence": "She deployed the API.",
+      "explanation": "Deploy → deployed (double y).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-014",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Did he merged the PR?",
+      "correctSentence": "Did he merge the PR?",
+      "explanation": "Did + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-015",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She goed home.",
+      "correctSentence": "She went home.",
+      "explanation": "Go → went.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-016",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Did she went?",
+      "correctSentence": "Did she go?",
+      "explanation": "Did + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-017",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They was happy.",
+      "correctSentence": "They were happy.",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-018",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He didn't went.",
+      "correctSentence": "He didn't go.",
+      "explanation": "Didn't + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-019",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I meet her yesterday.",
+      "correctSentence": "I met her yesterday.",
+      "explanation": "Meet → met.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-020",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-06",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She deployd the API.",
+      "correctSentence": "She deployed the API.",
+      "explanation": "Deploy → deployed (double y).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-021",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Did he merged the PR?",
+      "correctSentence": "Did he merge the PR?",
+      "explanation": "Did + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-022",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She goed home.",
+      "correctSentence": "She went home.",
+      "explanation": "Go → went.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-023",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Did she went?",
+      "correctSentence": "Did she go?",
+      "explanation": "Did + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-024",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They was happy.",
+      "correctSentence": "They were happy.",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-025",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He didn't went.",
+      "correctSentence": "He didn't go.",
+      "explanation": "Didn't + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-026",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I meet her yesterday.",
+      "correctSentence": "I met her yesterday.",
+      "explanation": "Meet → met.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-027",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-06",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She deployd the API.",
+      "correctSentence": "She deployed the API.",
+      "explanation": "Deploy → deployed (double y).",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-028",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Did he merged the PR?",
+      "correctSentence": "Did he merge the PR?",
+      "explanation": "Did + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-029",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She goed home.",
+      "correctSentence": "She went home.",
+      "explanation": "Go → went.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-030",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-05",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Did she went?",
+      "correctSentence": "Did she go?",
+      "explanation": "Did + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "simple-past-er-031",
+      "moduleId": "simple-past",
+      "lessonId": "simple-past-08",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They was happy.",
+      "correctSentence": "They were happy.",
+      "explanation": "They → were.",
+      "xpReward": 10
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+@import '../../../../styles/wise-tokens';
+@import '../../../../styles/typography';
+
+:host {
+  display: block;
+  height: 100%;
+}
+
+.module-card-link {
+  display: block;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.module-card {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+  flex: 1;
+  height: 100%;
+
+  &__icon {
+    align-self: flex-start;
+  }
+
+  &__title {
+    @include text-body-sm-strong;
+    font-size: 18px;
+  }
+
+  &__description {
+    @include text-body-sm;
+    flex: 1;
+    margin: 0;
+  }
+
+  &__meta {
+    @include text-caption;
+    display: flex;
+    gap: $spacing-md;
+  }
+
+  evm-badge {
+    margin-top: auto;
+  }
+}

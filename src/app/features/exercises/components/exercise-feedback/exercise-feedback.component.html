@@ -1,0 +1,15 @@
+<div
+  class="exercise-feedback"
+  [class.exercise-feedback--correct]="correct"
+  [class.exercise-feedback--incorrect]="!correct">
+  <div class="exercise-feedback__header">
+    <span class="exercise-feedback__icon">
+      <evm-icon [name]="correct ? 'check' : 'x'" [size]="20"></evm-icon>
+    </span>
+    <span class="exercise-feedback__title">
+      {{ correct ? 'Correto!' : 'Incorreto' }}
+    </span>
+    <evm-badge *ngIf="correct && xpGained > 0" variant="positive">+{{ xpGained }} XP</evm-badge>
+  </div>
+  <p class="exercise-feedback__explanation">{{ explanation }}</p>
+</div>
