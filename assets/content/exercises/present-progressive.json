@@ -1,0 +1,2151 @@
+{
+  "exercises": [
+    {
+      "id": "present-progressive-mu-001",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "She ___ debugging the API now.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "She is + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-002",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "They ___ not running the test suite.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "They are not.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-003",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you deploying right now?",
+      "options": [
+        "Are",
+        "Do",
+        "Is",
+        "Does"
+      ],
+      "correctIndex": 0,
+      "explanation": "You → Are.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-004",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I ___ pair programming at the moment.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "I am pair programming.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-005",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "He ___ writing a REST endpoint.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "does"
+      ],
+      "correctIndex": 0,
+      "explanation": "He is writing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-006",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "At this exact moment, you _______ (study) English verb tenses to improve your code review comments.",
+      "options": [
+        "are studying",
+        "study",
+        "studied",
+        "have studied"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ação acontecendo agora → Present Continuous.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-007",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "The team ___ fixing a critical bug right now.",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team → is fixing (agora).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-008",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "We ___ deploying the new release at the moment.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "be"
+      ],
+      "correctIndex": 0,
+      "explanation": "We are deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-009",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ she reviewing your pull request now?",
+      "options": [
+        "Is",
+        "Are",
+        "Do",
+        "Does"
+      ],
+      "correctIndex": 0,
+      "explanation": "She → Is reviewing?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-010",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Right now, the QA team _______ (test) the login flow on staging.",
+      "options": [
+        "is testing",
+        "tests",
+        "tested",
+        "has tested"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ação agora → is testing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-011",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Continuous / Interrogative) _______ the QA team _______ (test) the checkout flow right now?",
+      "options": [
+        "Are / testing",
+        "Is / testing",
+        "Are / test",
+        "Do / testing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (plural/collective) → Are + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-012",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Present Continuous / Interrogative) _______ they _______ (wait) for the CI pipeline to finish?",
+      "options": [
+        "Are / waiting",
+        "Is / waiting",
+        "Do / wait",
+        "Are / wait"
+      ],
+      "correctIndex": 0,
+      "explanation": "They → Are + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-013",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Present Continuous / Interrogative) _______ she _______ (review) your pull request this afternoon?",
+      "options": [
+        "Is / reviewing",
+        "Are / reviewing",
+        "Does / review",
+        "Is / review"
+      ],
+      "correctIndex": 0,
+      "explanation": "She → Is + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-014",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Continuous / Interrogative) _______ the backend engineers _______ (pair) on the authentication refactor?",
+      "options": [
+        "Are / pairing",
+        "Is / pairing",
+        "Do / pair",
+        "Are / pair"
+      ],
+      "correctIndex": 0,
+      "explanation": "Engineers (plural) → Are + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-015",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Present Continuous / Interrogative) _______ he _______ (configure) the new staging environment right now?",
+      "options": [
+        "Is / configuring",
+        "Are / configuring",
+        "Does / configure",
+        "Is / configure"
+      ],
+      "correctIndex": 0,
+      "explanation": "He → Is + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-016",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Continuous / Interrogative) _______ we _______ (monitor) error rates during the release?",
+      "options": [
+        "Are / monitoring",
+        "Is / monitoring",
+        "Do / monitor",
+        "Are / monitor"
+      ],
+      "correctIndex": 0,
+      "explanation": "We → Are + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-017",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Continuous / Affirmative) The QA team _______ _______ (test) the checkout flow right now.",
+      "options": [
+        "is / testing",
+        "are / testing",
+        "is / test",
+        "does / testing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team → is testing (ação agora).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-018",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Continuous / Affirmative) The backend engineers _______ _______ (pair) on the authentication refactor.",
+      "options": [
+        "are / pairing",
+        "is / pairing",
+        "are / pair",
+        "do / pairing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Engineers (plural) → are pairing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-019",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Present Continuous / Affirmative) She _______ _______ (review) your pull request this afternoon.",
+      "options": [
+        "is / reviewing",
+        "are / reviewing",
+        "is / review",
+        "does / reviewing"
+      ],
+      "correctIndex": 0,
+      "explanation": "She → is reviewing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-020",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Continuous / Negative) The QA team _______ _______ (test) on production right now.",
+      "options": [
+        "is / not testing",
+        "are / not testing",
+        "is / not test",
+        "does / not testing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team → is not testing on production.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-021",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Continuous / Negative) _______ they _______ (deploy) during peak hours?",
+      "options": [
+        "Are / not deploying",
+        "Is / not deploying",
+        "Do / not deploy",
+        "Are / not deploy"
+      ],
+      "correctIndex": 0,
+      "explanation": "They → Are not deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-022",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Continuous / Negative) We _______ _______ (push) directly to main at the moment.",
+      "options": [
+        "are / not pushing",
+        "is / not pushing",
+        "are / not push",
+        "do / not pushing"
+      ],
+      "correctIndex": 0,
+      "explanation": "We → are not pushing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-023",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "She ___ debugging the API now.",
+      "options": [
+        "are",
+        "be",
+        "is",
+        "am"
+      ],
+      "correctIndex": 2,
+      "explanation": "She is + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-024",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "They ___ not running the test suite.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "correctIndex": 1,
+      "explanation": "They are not.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-025",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you deploying right now?",
+      "options": [
+        "Do",
+        "Is",
+        "Does",
+        "Are"
+      ],
+      "correctIndex": 3,
+      "explanation": "You → Are.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-026",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I ___ pair programming at the moment.",
+      "options": [
+        "are",
+        "be",
+        "am",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanation": "I am pair programming.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-027",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "He ___ writing a REST endpoint.",
+      "options": [
+        "does",
+        "is",
+        "am",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanation": "He is writing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-028",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "At this exact moment, you _______ (study) English verb tenses to improve your code review comments.",
+      "options": [
+        "study",
+        "studied",
+        "have studied",
+        "are studying"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ação acontecendo agora → Present Continuous.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-029",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The team ___ fixing a critical bug right now.",
+      "options": [
+        "am",
+        "be",
+        "is",
+        "are"
+      ],
+      "correctIndex": 2,
+      "explanation": "Team → is fixing (agora).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-030",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "We ___ deploying the new release at the moment.",
+      "options": [
+        "be",
+        "are",
+        "is",
+        "am"
+      ],
+      "correctIndex": 1,
+      "explanation": "We are deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-031",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ she reviewing your pull request now?",
+      "options": [
+        "Are",
+        "Do",
+        "Does",
+        "Is"
+      ],
+      "correctIndex": 3,
+      "explanation": "She → Is reviewing?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-mu-032",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Right now, the QA team _______ (test) the login flow on staging.",
+      "options": [
+        "tested",
+        "has tested",
+        "is testing",
+        "tests"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ação agora → is testing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-001",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estou revisando um pull request agora.",
+      "acceptedAnswers": [
+        "I am reviewing a pull request now.",
+        "I'm reviewing a pull request now."
+      ],
+      "explanation": "I am reviewing now.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-002",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She is fixing a production bug.",
+      "acceptedAnswers": [
+        "Ela está corrigindo um bug de produção."
+      ],
+      "explanation": "Ação em progresso.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-003",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles não estão fazendo deploy agora.",
+      "acceptedAnswers": [
+        "They are not deploying now.",
+        "They aren't deploying now."
+      ],
+      "explanation": "They aren't deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-004",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Is he pushing to main?",
+      "acceptedAnswers": [
+        "Ele está fazendo push para main?",
+        "Ele está enviando para main?"
+      ],
+      "explanation": "Is he pushing...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-005",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-08",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou apresentar a demo amanhã.",
+      "acceptedAnswers": [
+        "I am presenting the demo tomorrow.",
+        "I'm presenting the demo tomorrow."
+      ],
+      "explanation": "Plano futuro com -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-006",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estou debugando um erro de produção agora.",
+      "acceptedAnswers": [
+        "I am debugging a production error now.",
+        "I'm debugging a production error now."
+      ],
+      "explanation": "Ação em progresso agora.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-007",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are pair programming.",
+      "acceptedAnswers": [
+        "Eles estão fazendo pair programming.",
+        "Eles estão programando em par."
+      ],
+      "explanation": "Present Continuous.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-008",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estou revisando um pull request agora.",
+      "acceptedAnswers": [
+        "I am reviewing a pull request now.",
+        "I'm reviewing a pull request now."
+      ],
+      "explanation": "I am reviewing now.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-009",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She is fixing a production bug.",
+      "acceptedAnswers": [
+        "Ela está corrigindo um bug de produção."
+      ],
+      "explanation": "Ação em progresso.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-010",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles não estão fazendo deploy agora.",
+      "acceptedAnswers": [
+        "They are not deploying now.",
+        "They aren't deploying now."
+      ],
+      "explanation": "They aren't deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-011",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Is he pushing to main?",
+      "acceptedAnswers": [
+        "Ele está fazendo push para main?",
+        "Ele está enviando para main?"
+      ],
+      "explanation": "Is he pushing...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-012",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-08",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou apresentar a demo amanhã.",
+      "acceptedAnswers": [
+        "I am presenting the demo tomorrow.",
+        "I'm presenting the demo tomorrow."
+      ],
+      "explanation": "Plano futuro com -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-013",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estou debugando um erro de produção agora.",
+      "acceptedAnswers": [
+        "I am debugging a production error now.",
+        "I'm debugging a production error now."
+      ],
+      "explanation": "Ação em progresso agora.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-014",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are pair programming.",
+      "acceptedAnswers": [
+        "Eles estão fazendo pair programming.",
+        "Eles estão programando em par."
+      ],
+      "explanation": "Present Continuous.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-015",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estou revisando um pull request agora.",
+      "acceptedAnswers": [
+        "I am reviewing a pull request now.",
+        "I'm reviewing a pull request now."
+      ],
+      "explanation": "I am reviewing now.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-016",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She is fixing a production bug.",
+      "acceptedAnswers": [
+        "Ela está corrigindo um bug de produção."
+      ],
+      "explanation": "Ação em progresso.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-017",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles não estão fazendo deploy agora.",
+      "acceptedAnswers": [
+        "They are not deploying now.",
+        "They aren't deploying now."
+      ],
+      "explanation": "They aren't deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-018",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Is he pushing to main?",
+      "acceptedAnswers": [
+        "Ele está fazendo push para main?",
+        "Ele está enviando para main?"
+      ],
+      "explanation": "Is he pushing...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-019",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-08",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou apresentar a demo amanhã.",
+      "acceptedAnswers": [
+        "I am presenting the demo tomorrow.",
+        "I'm presenting the demo tomorrow."
+      ],
+      "explanation": "Plano futuro com -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-020",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estou debugando um erro de produção agora.",
+      "acceptedAnswers": [
+        "I am debugging a production error now.",
+        "I'm debugging a production error now."
+      ],
+      "explanation": "Ação em progresso agora.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-021",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are pair programming.",
+      "acceptedAnswers": [
+        "Eles estão fazendo pair programming.",
+        "Eles estão programando em par."
+      ],
+      "explanation": "Present Continuous.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-022",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estou revisando um pull request agora.",
+      "acceptedAnswers": [
+        "I am reviewing a pull request now.",
+        "I'm reviewing a pull request now."
+      ],
+      "explanation": "I am reviewing now.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-023",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She is fixing a production bug.",
+      "acceptedAnswers": [
+        "Ela está corrigindo um bug de produção."
+      ],
+      "explanation": "Ação em progresso.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-024",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles não estão fazendo deploy agora.",
+      "acceptedAnswers": [
+        "They are not deploying now.",
+        "They aren't deploying now."
+      ],
+      "explanation": "They aren't deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-025",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Is he pushing to main?",
+      "acceptedAnswers": [
+        "Ele está fazendo push para main?",
+        "Ele está enviando para main?"
+      ],
+      "explanation": "Is he pushing...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-026",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-08",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou apresentar a demo amanhã.",
+      "acceptedAnswers": [
+        "I am presenting the demo tomorrow.",
+        "I'm presenting the demo tomorrow."
+      ],
+      "explanation": "Plano futuro com -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-027",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estou debugando um erro de produção agora.",
+      "acceptedAnswers": [
+        "I am debugging a production error now.",
+        "I'm debugging a production error now."
+      ],
+      "explanation": "Ação em progresso agora.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-028",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are pair programming.",
+      "acceptedAnswers": [
+        "Eles estão fazendo pair programming.",
+        "Eles estão programando em par."
+      ],
+      "explanation": "Present Continuous.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-029",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estou revisando um pull request agora.",
+      "acceptedAnswers": [
+        "I am reviewing a pull request now.",
+        "I'm reviewing a pull request now."
+      ],
+      "explanation": "I am reviewing now.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-030",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She is fixing a production bug.",
+      "acceptedAnswers": [
+        "Ela está corrigindo um bug de produção."
+      ],
+      "explanation": "Ação em progresso.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-tr-031",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles não estão fazendo deploy agora.",
+      "acceptedAnswers": [
+        "They are not deploying now.",
+        "They aren't deploying now."
+      ],
+      "explanation": "They aren't deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-001",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "She",
+        "reading",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "reading",
+        "."
+      ],
+      "explanation": "She is reading.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-002",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "you",
+        "listening",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "listening",
+        "?"
+      ],
+      "explanation": "Are you listening?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-003",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "am",
+        "I",
+        "not",
+        "sleeping",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "not",
+        "sleeping",
+        "."
+      ],
+      "explanation": "I am not sleeping.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-004",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "are",
+        "running",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "running",
+        "."
+      ],
+      "explanation": "They are running.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-005",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "It",
+        "raining",
+        "."
+      ],
+      "correctOrder": [
+        "It",
+        "is",
+        "raining",
+        "."
+      ],
+      "explanation": "It is raining.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-006",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "The",
+        "CI",
+        "server",
+        "running",
+        "the",
+        "pipeline",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "CI",
+        "server",
+        "is",
+        "running",
+        "the",
+        "pipeline",
+        "."
+      ],
+      "explanation": "Is running the pipeline.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-007",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "you",
+        "writing",
+        "unit",
+        "tests",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "writing",
+        "unit",
+        "tests",
+        "?"
+      ],
+      "explanation": "Are you writing...?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-008",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "reading",
+        "She",
+        "is"
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "reading",
+        "."
+      ],
+      "explanation": "She is reading.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-009",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "you",
+        "listening",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "listening",
+        "?"
+      ],
+      "explanation": "Are you listening?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-010",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "sleeping",
+        "not",
+        "I",
+        "am"
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "not",
+        "sleeping",
+        "."
+      ],
+      "explanation": "I am not sleeping.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-011",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "are",
+        "running",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "running",
+        "."
+      ],
+      "explanation": "They are running.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-012",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "raining",
+        "It",
+        "is"
+      ],
+      "correctOrder": [
+        "It",
+        "is",
+        "raining",
+        "."
+      ],
+      "explanation": "It is raining.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-013",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "The",
+        "CI",
+        "server",
+        "running",
+        "the",
+        "pipeline",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "CI",
+        "server",
+        "is",
+        "running",
+        "the",
+        "pipeline",
+        "."
+      ],
+      "explanation": "Is running the pipeline.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-014",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "tests",
+        "unit",
+        "writing",
+        "you",
+        "Are"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "writing",
+        "unit",
+        "tests",
+        "?"
+      ],
+      "explanation": "Are you writing...?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-015",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "She",
+        "reading",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "reading",
+        "."
+      ],
+      "explanation": "She is reading.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-016",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "listening",
+        "you",
+        "Are"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "listening",
+        "?"
+      ],
+      "explanation": "Are you listening?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-017",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "am",
+        "I",
+        "not",
+        "sleeping",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "not",
+        "sleeping",
+        "."
+      ],
+      "explanation": "I am not sleeping.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-018",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "running",
+        "are",
+        "They"
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "running",
+        "."
+      ],
+      "explanation": "They are running.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-019",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "It",
+        "raining",
+        "."
+      ],
+      "correctOrder": [
+        "It",
+        "is",
+        "raining",
+        "."
+      ],
+      "explanation": "It is raining.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-020",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "pipeline",
+        "the",
+        "running",
+        "server",
+        "CI",
+        "The",
+        "is"
+      ],
+      "correctOrder": [
+        "The",
+        "CI",
+        "server",
+        "is",
+        "running",
+        "the",
+        "pipeline",
+        "."
+      ],
+      "explanation": "Is running the pipeline.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-021",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "you",
+        "writing",
+        "unit",
+        "tests",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "writing",
+        "unit",
+        "tests",
+        "?"
+      ],
+      "explanation": "Are you writing...?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-022",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "reading",
+        "She",
+        "is"
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "reading",
+        "."
+      ],
+      "explanation": "She is reading.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-023",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "you",
+        "listening",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "listening",
+        "?"
+      ],
+      "explanation": "Are you listening?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-024",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "sleeping",
+        "not",
+        "I",
+        "am"
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "not",
+        "sleeping",
+        "."
+      ],
+      "explanation": "I am not sleeping.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-025",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "are",
+        "running",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "running",
+        "."
+      ],
+      "explanation": "They are running.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-026",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "raining",
+        "It",
+        "is"
+      ],
+      "correctOrder": [
+        "It",
+        "is",
+        "raining",
+        "."
+      ],
+      "explanation": "It is raining.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-027",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "The",
+        "CI",
+        "server",
+        "running",
+        "the",
+        "pipeline",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "CI",
+        "server",
+        "is",
+        "running",
+        "the",
+        "pipeline",
+        "."
+      ],
+      "explanation": "Is running the pipeline.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-028",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "tests",
+        "unit",
+        "writing",
+        "you",
+        "Are"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "writing",
+        "unit",
+        "tests",
+        "?"
+      ],
+      "explanation": "Are you writing...?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-029",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "She",
+        "reading",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "reading",
+        "."
+      ],
+      "explanation": "She is reading.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-030",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "listening",
+        "you",
+        "Are"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "listening",
+        "?"
+      ],
+      "explanation": "Are you listening?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-wo-031",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "am",
+        "I",
+        "not",
+        "sleeping",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "not",
+        "sleeping",
+        "."
+      ],
+      "explanation": "I am not sleeping.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-001",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She working now.",
+      "correctSentence": "She is working now.",
+      "explanation": "Falta is antes de -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-002",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she studying?",
+      "correctSentence": "Is she studying?",
+      "explanation": "She → Is.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-003",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He is write an email.",
+      "correctSentence": "He is writing an email.",
+      "explanation": "Write → writing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-004",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-09",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am know the answer.",
+      "correctSentence": "I know the answer.",
+      "explanation": "Know é stative — sem -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-005",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is playing.",
+      "correctSentence": "They are playing.",
+      "explanation": "They → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-006",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He is deploy the app.",
+      "correctSentence": "He is deploying the app.",
+      "explanation": "Deploy → deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-007",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The developers is coding.",
+      "correctSentence": "The developers are coding.",
+      "explanation": "Developers → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-008",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She working now.",
+      "correctSentence": "She is working now.",
+      "explanation": "Falta is antes de -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-009",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she studying?",
+      "correctSentence": "Is she studying?",
+      "explanation": "She → Is.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-010",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He is write an email.",
+      "correctSentence": "He is writing an email.",
+      "explanation": "Write → writing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-011",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-09",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am know the answer.",
+      "correctSentence": "I know the answer.",
+      "explanation": "Know é stative — sem -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-012",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is playing.",
+      "correctSentence": "They are playing.",
+      "explanation": "They → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-013",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He is deploy the app.",
+      "correctSentence": "He is deploying the app.",
+      "explanation": "Deploy → deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-014",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The developers is coding.",
+      "correctSentence": "The developers are coding.",
+      "explanation": "Developers → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-015",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She working now.",
+      "correctSentence": "She is working now.",
+      "explanation": "Falta is antes de -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-016",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she studying?",
+      "correctSentence": "Is she studying?",
+      "explanation": "She → Is.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-017",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He is write an email.",
+      "correctSentence": "He is writing an email.",
+      "explanation": "Write → writing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-018",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-09",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am know the answer.",
+      "correctSentence": "I know the answer.",
+      "explanation": "Know é stative — sem -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-019",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is playing.",
+      "correctSentence": "They are playing.",
+      "explanation": "They → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-020",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He is deploy the app.",
+      "correctSentence": "He is deploying the app.",
+      "explanation": "Deploy → deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-021",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The developers is coding.",
+      "correctSentence": "The developers are coding.",
+      "explanation": "Developers → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-022",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She working now.",
+      "correctSentence": "She is working now.",
+      "explanation": "Falta is antes de -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-023",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she studying?",
+      "correctSentence": "Is she studying?",
+      "explanation": "She → Is.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-024",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He is write an email.",
+      "correctSentence": "He is writing an email.",
+      "explanation": "Write → writing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-025",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-09",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am know the answer.",
+      "correctSentence": "I know the answer.",
+      "explanation": "Know é stative — sem -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-026",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is playing.",
+      "correctSentence": "They are playing.",
+      "explanation": "They → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-027",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He is deploy the app.",
+      "correctSentence": "He is deploying the app.",
+      "explanation": "Deploy → deploying.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-028",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The developers is coding.",
+      "correctSentence": "The developers are coding.",
+      "explanation": "Developers → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-029",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She working now.",
+      "correctSentence": "She is working now.",
+      "explanation": "Falta is antes de -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-030",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she studying?",
+      "correctSentence": "Is she studying?",
+      "explanation": "She → Is.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-progressive-er-031",
+      "moduleId": "present-progressive",
+      "lessonId": "present-progressive-07",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He is write an email.",
+      "correctSentence": "He is writing an email.",
+      "explanation": "Write → writing.",
+      "xpReward": 10
+    }
+  ]
+}

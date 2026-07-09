@@ -1,0 +1,2176 @@
+{
+  "exercises": [
+    {
+      "id": "past-progressive-mu-001",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "She ___ reviewing code when I joined the call.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "She was reviewing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-002",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "They ___ not running load tests.",
+      "options": [
+        "were",
+        "was",
+        "are",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "They were not.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-003",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you deploying at 8 pm?",
+      "options": [
+        "Were",
+        "Was",
+        "Did",
+        "Are"
+      ],
+      "correctIndex": 0,
+      "explanation": "You → Were.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-004",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I ___ monitoring logs at that moment.",
+      "options": [
+        "was",
+        "were",
+        "am",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "I was monitoring.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-005",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "He ___ coding when the build failed.",
+      "options": [
+        "was",
+        "were",
+        "is",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "He was coding.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-006",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "At 8 PM yesterday, we _______ (review) pull requests during the team sync.",
+      "options": [
+        "were reviewing",
+        "reviewed",
+        "are reviewing",
+        "review"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ação em progresso no passado → were reviewing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-007",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I ___ refactoring the auth module when the client called.",
+      "options": [
+        "was",
+        "were",
+        "am",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "I was refactoring when...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-008",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "They ___ not running integration tests at 6 PM.",
+      "options": [
+        "were",
+        "was",
+        "are",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "They were not running.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-009",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "___ the build failing while you were away?",
+      "options": [
+        "Was",
+        "Were",
+        "Did",
+        "Are"
+      ],
+      "correctIndex": 0,
+      "explanation": "Build (singular) → Was.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-010",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "During the outage, we _______ (monitor) server logs to find the root cause.",
+      "options": [
+        "were monitoring",
+        "monitored",
+        "are monitoring",
+        "monitor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ação em progresso no passado → were monitoring.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-011",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Interrogative) _______ the developers _______ (discuss) the new UI design when the manager walked in?",
+      "options": [
+        "Were / discussing",
+        "Was / discussing",
+        "Were / discuss",
+        "Did / discuss"
+      ],
+      "correctIndex": 0,
+      "explanation": "Developers (plural) → Were + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-012",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Interrogative) _______ the SRE team _______ (investigate) the latency spike when the alert fired?",
+      "options": [
+        "Was / investigating",
+        "Were / investigating",
+        "Was / investigate",
+        "Did / investigate"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → Was + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-013",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Interrogative) _______ the frontend developers _______ (refactor) the dashboard when the meeting ended?",
+      "options": [
+        "Were / refactoring",
+        "Was / refactoring",
+        "Were / refactor",
+        "Did / refactor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Developers (plural) → Were + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-014",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Interrogative) _______ he _______ (deploy) to staging when the pipeline failed?",
+      "options": [
+        "Was / deploying",
+        "Were / deploying",
+        "Was / deploy",
+        "Did / deploy"
+      ],
+      "correctIndex": 0,
+      "explanation": "He → Was + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-015",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Interrogative) _______ you _______ (review) the architecture proposal during the call?",
+      "options": [
+        "Were / reviewing",
+        "Was / reviewing",
+        "Did / review",
+        "Are / reviewing"
+      ],
+      "correctIndex": 0,
+      "explanation": "You → Were + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-016",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Interrogative) _______ you _______ (debug) the memory leak when the standup started?",
+      "options": [
+        "Were / debugging",
+        "Was / debugging",
+        "Did / debug",
+        "Are / debugging"
+      ],
+      "correctIndex": 0,
+      "explanation": "You → Were + -ing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-017",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Affirmative) The developers _______ _______ (discuss) the new UI design when the manager walked in.",
+      "options": [
+        "were / discussing",
+        "was / discussing",
+        "were / discuss",
+        "did / discussing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Developers (plural) → were discussing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-018",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Affirmative) The SRE team _______ _______ (investigate) the latency spike when the alert fired.",
+      "options": [
+        "was / investigating",
+        "were / investigating",
+        "was / investigate",
+        "did / investigating"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → was investigating.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-019",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Affirmative) The frontend developers _______ _______ (refactor) the dashboard when the meeting ended.",
+      "options": [
+        "were / refactoring",
+        "was / refactoring",
+        "were / refactor",
+        "did / refactoring"
+      ],
+      "correctIndex": 0,
+      "explanation": "Developers (plural) → were refactoring.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-020",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Negative) The developers _______ _______ (discuss) the security issue when the call ended.",
+      "options": [
+        "were / not discussing",
+        "was / not discussing",
+        "were / not discuss",
+        "did / not discussing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Developers → were not discussing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-021",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Negative) _______ the SRE team _______ (monitor) the logs when the outage started?",
+      "options": [
+        "Was / not monitoring",
+        "Were / not monitoring",
+        "Was / not monitor",
+        "Did / not monitoring"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → Was not monitoring.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-022",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Past Continuous / Negative) He _______ _______ (debug) the memory leak when the standup started.",
+      "options": [
+        "was / not debugging",
+        "were / not debugging",
+        "was / not debug",
+        "did / not debugging"
+      ],
+      "correctIndex": 0,
+      "explanation": "He → was not debugging.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-023",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "She ___ reviewing code when I joined the call.",
+      "options": [
+        "is",
+        "did",
+        "was",
+        "were"
+      ],
+      "correctIndex": 2,
+      "explanation": "She was reviewing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-024",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "They ___ not running load tests.",
+      "options": [
+        "did",
+        "were",
+        "was",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanation": "They were not.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-025",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you deploying at 8 pm?",
+      "options": [
+        "Was",
+        "Did",
+        "Are",
+        "Were"
+      ],
+      "correctIndex": 3,
+      "explanation": "You → Were.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-026",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I ___ monitoring logs at that moment.",
+      "options": [
+        "am",
+        "did",
+        "was",
+        "were"
+      ],
+      "correctIndex": 2,
+      "explanation": "I was monitoring.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-027",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "He ___ coding when the build failed.",
+      "options": [
+        "did",
+        "was",
+        "were",
+        "is"
+      ],
+      "correctIndex": 1,
+      "explanation": "He was coding.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-028",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "At 8 PM yesterday, we _______ (review) pull requests during the team sync.",
+      "options": [
+        "reviewed",
+        "are reviewing",
+        "review",
+        "were reviewing"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ação em progresso no passado → were reviewing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-029",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I ___ refactoring the auth module when the client called.",
+      "options": [
+        "am",
+        "did",
+        "was",
+        "were"
+      ],
+      "correctIndex": 2,
+      "explanation": "I was refactoring when...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-030",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "They ___ not running integration tests at 6 PM.",
+      "options": [
+        "did",
+        "were",
+        "was",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanation": "They were not running.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-031",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "___ the build failing while you were away?",
+      "options": [
+        "Were",
+        "Did",
+        "Are",
+        "Was"
+      ],
+      "correctIndex": 3,
+      "explanation": "Build (singular) → Was.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-mu-032",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "During the outage, we _______ (monitor) server logs to find the root cause.",
+      "options": [
+        "are monitoring",
+        "monitor",
+        "were monitoring",
+        "monitored"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ação em progresso no passado → were monitoring.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-001",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-01",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu estava debugando às 22h.",
+      "acceptedAnswers": [
+        "I was debugging at 10 pm.",
+        "I was debugging at 10 p.m."
+      ],
+      "explanation": "I was debugging.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-002",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They were waiting for CI.",
+      "acceptedAnswers": [
+        "Eles estavam esperando o CI.",
+        "Eles estavam aguardando o CI."
+      ],
+      "explanation": "Past Progressive.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-003",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ela não estava testando a API.",
+      "acceptedAnswers": [
+        "She wasn't testing the API.",
+        "She was not testing the API."
+      ],
+      "explanation": "Wasn't testing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-004",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Was he merging the branch?",
+      "acceptedAnswers": [
+        "Ele estava fazendo merge da branch?",
+        "Ele estava integrando a branch?"
+      ],
+      "explanation": "Was he merging...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-005",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estava escrevendo testes quando o cliente ligou.",
+      "acceptedAnswers": [
+        "I was writing tests when the client called."
+      ],
+      "explanation": "When + Simple Past.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-006",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu estava revisando código quando o pipeline quebrou.",
+      "acceptedAnswers": [
+        "I was reviewing code when the pipeline broke."
+      ],
+      "explanation": "Was reviewing when...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-007",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She was debugging the API.",
+      "acceptedAnswers": [
+        "Ela estava debugando a API.",
+        "Ela estava depurando a API."
+      ],
+      "explanation": "Past Continuous.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-008",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-01",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu estava debugando às 22h.",
+      "acceptedAnswers": [
+        "I was debugging at 10 pm.",
+        "I was debugging at 10 p.m."
+      ],
+      "explanation": "I was debugging.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-009",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They were waiting for CI.",
+      "acceptedAnswers": [
+        "Eles estavam esperando o CI.",
+        "Eles estavam aguardando o CI."
+      ],
+      "explanation": "Past Progressive.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-010",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ela não estava testando a API.",
+      "acceptedAnswers": [
+        "She wasn't testing the API.",
+        "She was not testing the API."
+      ],
+      "explanation": "Wasn't testing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-011",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Was he merging the branch?",
+      "acceptedAnswers": [
+        "Ele estava fazendo merge da branch?",
+        "Ele estava integrando a branch?"
+      ],
+      "explanation": "Was he merging...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-012",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estava escrevendo testes quando o cliente ligou.",
+      "acceptedAnswers": [
+        "I was writing tests when the client called."
+      ],
+      "explanation": "When + Simple Past.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-013",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu estava revisando código quando o pipeline quebrou.",
+      "acceptedAnswers": [
+        "I was reviewing code when the pipeline broke."
+      ],
+      "explanation": "Was reviewing when...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-014",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She was debugging the API.",
+      "acceptedAnswers": [
+        "Ela estava debugando a API.",
+        "Ela estava depurando a API."
+      ],
+      "explanation": "Past Continuous.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-015",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-01",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu estava debugando às 22h.",
+      "acceptedAnswers": [
+        "I was debugging at 10 pm.",
+        "I was debugging at 10 p.m."
+      ],
+      "explanation": "I was debugging.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-016",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They were waiting for CI.",
+      "acceptedAnswers": [
+        "Eles estavam esperando o CI.",
+        "Eles estavam aguardando o CI."
+      ],
+      "explanation": "Past Progressive.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-017",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ela não estava testando a API.",
+      "acceptedAnswers": [
+        "She wasn't testing the API.",
+        "She was not testing the API."
+      ],
+      "explanation": "Wasn't testing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-018",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Was he merging the branch?",
+      "acceptedAnswers": [
+        "Ele estava fazendo merge da branch?",
+        "Ele estava integrando a branch?"
+      ],
+      "explanation": "Was he merging...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-019",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estava escrevendo testes quando o cliente ligou.",
+      "acceptedAnswers": [
+        "I was writing tests when the client called."
+      ],
+      "explanation": "When + Simple Past.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-020",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu estava revisando código quando o pipeline quebrou.",
+      "acceptedAnswers": [
+        "I was reviewing code when the pipeline broke."
+      ],
+      "explanation": "Was reviewing when...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-021",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She was debugging the API.",
+      "acceptedAnswers": [
+        "Ela estava debugando a API.",
+        "Ela estava depurando a API."
+      ],
+      "explanation": "Past Continuous.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-022",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-01",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu estava debugando às 22h.",
+      "acceptedAnswers": [
+        "I was debugging at 10 pm.",
+        "I was debugging at 10 p.m."
+      ],
+      "explanation": "I was debugging.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-023",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They were waiting for CI.",
+      "acceptedAnswers": [
+        "Eles estavam esperando o CI.",
+        "Eles estavam aguardando o CI."
+      ],
+      "explanation": "Past Progressive.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-024",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ela não estava testando a API.",
+      "acceptedAnswers": [
+        "She wasn't testing the API.",
+        "She was not testing the API."
+      ],
+      "explanation": "Wasn't testing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-025",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Was he merging the branch?",
+      "acceptedAnswers": [
+        "Ele estava fazendo merge da branch?",
+        "Ele estava integrando a branch?"
+      ],
+      "explanation": "Was he merging...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-026",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Estava escrevendo testes quando o cliente ligou.",
+      "acceptedAnswers": [
+        "I was writing tests when the client called."
+      ],
+      "explanation": "When + Simple Past.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-027",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu estava revisando código quando o pipeline quebrou.",
+      "acceptedAnswers": [
+        "I was reviewing code when the pipeline broke."
+      ],
+      "explanation": "Was reviewing when...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-028",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She was debugging the API.",
+      "acceptedAnswers": [
+        "Ela estava debugando a API.",
+        "Ela estava depurando a API."
+      ],
+      "explanation": "Past Continuous.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-029",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-01",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu estava debugando às 22h.",
+      "acceptedAnswers": [
+        "I was debugging at 10 pm.",
+        "I was debugging at 10 p.m."
+      ],
+      "explanation": "I was debugging.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-030",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They were waiting for CI.",
+      "acceptedAnswers": [
+        "Eles estavam esperando o CI.",
+        "Eles estavam aguardando o CI."
+      ],
+      "explanation": "Past Progressive.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-tr-031",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Ela não estava testando a API.",
+      "acceptedAnswers": [
+        "She wasn't testing the API.",
+        "She was not testing the API."
+      ],
+      "explanation": "Wasn't testing.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-001",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "was",
+        "She",
+        "cooking",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "cooking",
+        "."
+      ],
+      "explanation": "She was cooking.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-002",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Were",
+        "you",
+        "studying",
+        "?"
+      ],
+      "correctOrder": [
+        "Were",
+        "you",
+        "studying",
+        "?"
+      ],
+      "explanation": "Were you studying?",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-003",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "I",
+        "was",
+        "reading",
+        "when",
+        "she",
+        "called",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "was",
+        "reading",
+        "when",
+        "she",
+        "called",
+        "."
+      ],
+      "explanation": "When she called.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-004",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "were",
+        "waiting",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "were",
+        "waiting",
+        "."
+      ],
+      "explanation": "They were waiting.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-005",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "was",
+        "He",
+        "not",
+        "working",
+        "."
+      ],
+      "correctOrder": [
+        "He",
+        "was",
+        "not",
+        "working",
+        "."
+      ],
+      "explanation": "He was not working.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-006",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "was",
+        "He",
+        "writing",
+        "unit",
+        "tests",
+        "at",
+        "midnight",
+        "."
+      ],
+      "correctOrder": [
+        "He",
+        "was",
+        "writing",
+        "unit",
+        "tests",
+        "at",
+        "midnight",
+        "."
+      ],
+      "explanation": "He was writing...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-007",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Were",
+        "they",
+        "deploying",
+        "to",
+        "staging",
+        "?"
+      ],
+      "correctOrder": [
+        "Were",
+        "they",
+        "deploying",
+        "to",
+        "staging",
+        "?"
+      ],
+      "explanation": "Were they deploying...?",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-008",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "cooking",
+        "She",
+        "was"
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "cooking",
+        "."
+      ],
+      "explanation": "She was cooking.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-009",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Were",
+        "you",
+        "studying",
+        "?"
+      ],
+      "correctOrder": [
+        "Were",
+        "you",
+        "studying",
+        "?"
+      ],
+      "explanation": "Were you studying?",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-010",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "called",
+        "she",
+        "when",
+        "reading",
+        "was",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "was",
+        "reading",
+        "when",
+        "she",
+        "called",
+        "."
+      ],
+      "explanation": "When she called.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-011",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "were",
+        "waiting",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "were",
+        "waiting",
+        "."
+      ],
+      "explanation": "They were waiting.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-012",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "working",
+        "not",
+        "He",
+        "was"
+      ],
+      "correctOrder": [
+        "He",
+        "was",
+        "not",
+        "working",
+        "."
+      ],
+      "explanation": "He was not working.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-013",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "was",
+        "He",
+        "writing",
+        "unit",
+        "tests",
+        "at",
+        "midnight",
+        "."
+      ],
+      "correctOrder": [
+        "He",
+        "was",
+        "writing",
+        "unit",
+        "tests",
+        "at",
+        "midnight",
+        "."
+      ],
+      "explanation": "He was writing...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-014",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "staging",
+        "to",
+        "deploying",
+        "they",
+        "Were"
+      ],
+      "correctOrder": [
+        "Were",
+        "they",
+        "deploying",
+        "to",
+        "staging",
+        "?"
+      ],
+      "explanation": "Were they deploying...?",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-015",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "was",
+        "She",
+        "cooking",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "cooking",
+        "."
+      ],
+      "explanation": "She was cooking.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-016",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "studying",
+        "you",
+        "Were"
+      ],
+      "correctOrder": [
+        "Were",
+        "you",
+        "studying",
+        "?"
+      ],
+      "explanation": "Were you studying?",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-017",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "I",
+        "was",
+        "reading",
+        "when",
+        "she",
+        "called",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "was",
+        "reading",
+        "when",
+        "she",
+        "called",
+        "."
+      ],
+      "explanation": "When she called.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-018",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "waiting",
+        "were",
+        "They"
+      ],
+      "correctOrder": [
+        "They",
+        "were",
+        "waiting",
+        "."
+      ],
+      "explanation": "They were waiting.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-019",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "was",
+        "He",
+        "not",
+        "working",
+        "."
+      ],
+      "correctOrder": [
+        "He",
+        "was",
+        "not",
+        "working",
+        "."
+      ],
+      "explanation": "He was not working.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-020",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "midnight",
+        "at",
+        "tests",
+        "unit",
+        "writing",
+        "He",
+        "was"
+      ],
+      "correctOrder": [
+        "He",
+        "was",
+        "writing",
+        "unit",
+        "tests",
+        "at",
+        "midnight",
+        "."
+      ],
+      "explanation": "He was writing...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-021",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Were",
+        "they",
+        "deploying",
+        "to",
+        "staging",
+        "?"
+      ],
+      "correctOrder": [
+        "Were",
+        "they",
+        "deploying",
+        "to",
+        "staging",
+        "?"
+      ],
+      "explanation": "Were they deploying...?",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-022",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "cooking",
+        "She",
+        "was"
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "cooking",
+        "."
+      ],
+      "explanation": "She was cooking.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-023",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Were",
+        "you",
+        "studying",
+        "?"
+      ],
+      "correctOrder": [
+        "Were",
+        "you",
+        "studying",
+        "?"
+      ],
+      "explanation": "Were you studying?",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-024",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "called",
+        "she",
+        "when",
+        "reading",
+        "was",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "was",
+        "reading",
+        "when",
+        "she",
+        "called",
+        "."
+      ],
+      "explanation": "When she called.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-025",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "were",
+        "waiting",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "were",
+        "waiting",
+        "."
+      ],
+      "explanation": "They were waiting.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-026",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "working",
+        "not",
+        "He",
+        "was"
+      ],
+      "correctOrder": [
+        "He",
+        "was",
+        "not",
+        "working",
+        "."
+      ],
+      "explanation": "He was not working.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-027",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "was",
+        "He",
+        "writing",
+        "unit",
+        "tests",
+        "at",
+        "midnight",
+        "."
+      ],
+      "correctOrder": [
+        "He",
+        "was",
+        "writing",
+        "unit",
+        "tests",
+        "at",
+        "midnight",
+        "."
+      ],
+      "explanation": "He was writing...",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-028",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "staging",
+        "to",
+        "deploying",
+        "they",
+        "Were"
+      ],
+      "correctOrder": [
+        "Were",
+        "they",
+        "deploying",
+        "to",
+        "staging",
+        "?"
+      ],
+      "explanation": "Were they deploying...?",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-029",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "was",
+        "She",
+        "cooking",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "was",
+        "cooking",
+        "."
+      ],
+      "explanation": "She was cooking.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-030",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "studying",
+        "you",
+        "Were"
+      ],
+      "correctOrder": [
+        "Were",
+        "you",
+        "studying",
+        "?"
+      ],
+      "explanation": "Were you studying?",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-wo-031",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "I",
+        "was",
+        "reading",
+        "when",
+        "she",
+        "called",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "was",
+        "reading",
+        "when",
+        "she",
+        "called",
+        "."
+      ],
+      "explanation": "When she called.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-001",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She were cooking.",
+      "correctSentence": "She was cooking.",
+      "explanation": "She → was.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-002",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Was they sleeping?",
+      "correctSentence": "Were they sleeping?",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-003",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-09",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I was know the answer.",
+      "correctSentence": "I knew the answer.",
+      "explanation": "Stative: knew.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-004",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He was drive when it rained.",
+      "correctSentence": "He was driving when it rained.",
+      "explanation": "Drive → driving.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-005",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They was playing.",
+      "correctSentence": "They were playing.",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-006",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She were coding when I arrived.",
+      "correctSentence": "She was coding when I arrived.",
+      "explanation": "She → was.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-007",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He was merge the branch.",
+      "correctSentence": "He was merging the branch.",
+      "explanation": "Merge → merging.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-008",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She were cooking.",
+      "correctSentence": "She was cooking.",
+      "explanation": "She → was.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-009",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Was they sleeping?",
+      "correctSentence": "Were they sleeping?",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-010",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-09",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I was know the answer.",
+      "correctSentence": "I knew the answer.",
+      "explanation": "Stative: knew.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-011",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He was drive when it rained.",
+      "correctSentence": "He was driving when it rained.",
+      "explanation": "Drive → driving.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-012",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They was playing.",
+      "correctSentence": "They were playing.",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-013",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She were coding when I arrived.",
+      "correctSentence": "She was coding when I arrived.",
+      "explanation": "She → was.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-014",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He was merge the branch.",
+      "correctSentence": "He was merging the branch.",
+      "explanation": "Merge → merging.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-015",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She were cooking.",
+      "correctSentence": "She was cooking.",
+      "explanation": "She → was.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-016",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Was they sleeping?",
+      "correctSentence": "Were they sleeping?",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-017",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-09",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I was know the answer.",
+      "correctSentence": "I knew the answer.",
+      "explanation": "Stative: knew.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-018",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He was drive when it rained.",
+      "correctSentence": "He was driving when it rained.",
+      "explanation": "Drive → driving.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-019",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They was playing.",
+      "correctSentence": "They were playing.",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-020",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She were coding when I arrived.",
+      "correctSentence": "She was coding when I arrived.",
+      "explanation": "She → was.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-021",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He was merge the branch.",
+      "correctSentence": "He was merging the branch.",
+      "explanation": "Merge → merging.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-022",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She were cooking.",
+      "correctSentence": "She was cooking.",
+      "explanation": "She → was.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-023",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Was they sleeping?",
+      "correctSentence": "Were they sleeping?",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-024",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-09",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I was know the answer.",
+      "correctSentence": "I knew the answer.",
+      "explanation": "Stative: knew.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-025",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He was drive when it rained.",
+      "correctSentence": "He was driving when it rained.",
+      "explanation": "Drive → driving.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-026",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They was playing.",
+      "correctSentence": "They were playing.",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-027",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She were coding when I arrived.",
+      "correctSentence": "She was coding when I arrived.",
+      "explanation": "She → was.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-028",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-05",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He was merge the branch.",
+      "correctSentence": "He was merging the branch.",
+      "explanation": "Merge → merging.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-029",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She were cooking.",
+      "correctSentence": "She was cooking.",
+      "explanation": "She → was.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-030",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Was they sleeping?",
+      "correctSentence": "Were they sleeping?",
+      "explanation": "They → were.",
+      "xpReward": 10
+    },
+    {
+      "id": "past-progressive-er-031",
+      "moduleId": "past-progressive",
+      "lessonId": "past-progressive-09",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I was know the answer.",
+      "correctSentence": "I knew the answer.",
+      "explanation": "Stative: knew.",
+      "xpReward": 10
+    }
+  ]
+}

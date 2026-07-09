@@ -1,0 +1,2191 @@
+{
+  "exercises": [
+    {
+      "id": "present-perfect-mu-001",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "She ___ finished the code review.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "She has finished.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-002",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "They ___ not deployed yet.",
+      "options": [
+        "have",
+        "has",
+        "are",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "They have not.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-003",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you ever worked with microservices?",
+      "options": [
+        "Have",
+        "Has",
+        "Did",
+        "Are"
+      ],
+      "correctIndex": 0,
+      "explanation": "Have you ever worked...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-004",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I ___ never used Rust before.",
+      "options": [
+        "have",
+        "has",
+        "am",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "I have never used.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-005",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "He ___ just pushed the fix.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "Has just pushed.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-006",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Over the past year, our team _______ (ship) twelve production releases.",
+      "options": [
+        "has shipped",
+        "shipped",
+        "ships",
+        "is shipping"
+      ],
+      "correctIndex": 0,
+      "explanation": "Experiência/resultado acumulado → Present Perfect.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-007",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "She ___ already merged the hotfix.",
+      "options": [
+        "has",
+        "have",
+        "is",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "She has merged.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-008",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "We ___ not finished the sprint backlog yet.",
+      "options": [
+        "have",
+        "has",
+        "are",
+        "did"
+      ],
+      "correctIndex": 0,
+      "explanation": "We have not finished yet.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-009",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "___ you ever deployed with zero downtime?",
+      "options": [
+        "Have",
+        "Has",
+        "Did",
+        "Are"
+      ],
+      "correctIndex": 0,
+      "explanation": "Have you ever deployed...?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-010",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "This year, our team _______ (ship) four major features to production.",
+      "options": [
+        "has shipped",
+        "shipped",
+        "ships",
+        "is shipping"
+      ],
+      "correctIndex": 0,
+      "explanation": "Resultado/experiência recente → has shipped.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-011",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Perfect / Interrogative) _______ the team _______ (ship) a production release this month yet?",
+      "options": [
+        "Have / shipped",
+        "Has / shipped",
+        "Have / ship",
+        "Did / ship"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (plural) → Have + past participle.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-012",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Perfect / Interrogative) _______ your team _______ (finish) the security audit yet?",
+      "options": [
+        "Has / finished",
+        "Have / finished",
+        "Has / finish",
+        "Did / finish"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → Has + past participle.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-013",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Perfect / Interrogative) _______ they _______ (integrate) OAuth 2.0 into the API yet?",
+      "options": [
+        "Have / integrated",
+        "Has / integrated",
+        "Have / integrate",
+        "Did / integrate"
+      ],
+      "correctIndex": 0,
+      "explanation": "They → Have + past participle.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-014",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Perfect / Interrogative) _______ he _______ (work) with event-driven architecture before?",
+      "options": [
+        "Has / worked",
+        "Have / worked",
+        "Has / work",
+        "Did / worked"
+      ],
+      "correctIndex": 0,
+      "explanation": "He → Has + worked.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-015",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "(Present Perfect / Interrogative) _______ the platform _______ (reduce) downtime since the last upgrade?",
+      "options": [
+        "Has / reduced",
+        "Have / reduced",
+        "Has / reduce",
+        "Did / reduce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Platform (singular) → Has + reduced.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-016",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Perfect / Interrogative) _______ she _______ (work) with Kubernetes before joining this company?",
+      "options": [
+        "Has / worked",
+        "Have / worked",
+        "Has / work",
+        "Did / worked"
+      ],
+      "correctIndex": 0,
+      "explanation": "She → Has + past participle.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-017",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Perfect / Affirmative) Since the migration, the team _______ _______ (deploy) to production five times.",
+      "options": [
+        "has / already",
+        "have / already",
+        "has / deployed",
+        "did / deploy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → has already deployed.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-018",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Perfect / Affirmative) Our squad _______ _______ (fix) twelve critical bugs since the last sprint.",
+      "options": [
+        "has / already",
+        "have / already",
+        "has / fixed",
+        "did / fix"
+      ],
+      "correctIndex": 0,
+      "explanation": "Squad (singular) → has already fixed.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-019",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Perfect / Affirmative) They _______ _______ (integrate) OAuth 2.0 into the API recently.",
+      "options": [
+        "have / already",
+        "has / already",
+        "have / integrate",
+        "did / integrate"
+      ],
+      "correctIndex": 0,
+      "explanation": "They → have already integrated.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-020",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Perfect / Negative) The team _______ _______ (finish) the security audit yet.",
+      "options": [
+        "has / not finished",
+        "have / not finished",
+        "has / not finish",
+        "did / not finish"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → has not finished yet.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-021",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Perfect / Negative) _______ they _______ (integrate) OAuth 2.0 into the API yet?",
+      "options": [
+        "Have / not integrated",
+        "Has / not integrated",
+        "Have / not integrate",
+        "Did / not integrate"
+      ],
+      "correctIndex": 0,
+      "explanation": "They → Have not integrated yet.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-022",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Present Perfect / Negative) She _______ _______ (work) with this framework before.",
+      "options": [
+        "has / not worked",
+        "have / not worked",
+        "has / not work",
+        "did / not worked"
+      ],
+      "correctIndex": 0,
+      "explanation": "She → has not worked before.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-023",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "She ___ finished the code review.",
+      "options": [
+        "is",
+        "did",
+        "has",
+        "have"
+      ],
+      "correctIndex": 2,
+      "explanation": "She has finished.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-024",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "They ___ not deployed yet.",
+      "options": [
+        "did",
+        "have",
+        "has",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanation": "They have not.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-025",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you ever worked with microservices?",
+      "options": [
+        "Has",
+        "Did",
+        "Are",
+        "Have"
+      ],
+      "correctIndex": 3,
+      "explanation": "Have you ever worked...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-026",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I ___ never used Rust before.",
+      "options": [
+        "am",
+        "did",
+        "have",
+        "has"
+      ],
+      "correctIndex": 2,
+      "explanation": "I have never used.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-027",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "He ___ just pushed the fix.",
+      "options": [
+        "did",
+        "has",
+        "have",
+        "is"
+      ],
+      "correctIndex": 1,
+      "explanation": "Has just pushed.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-028",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Over the past year, our team _______ (ship) twelve production releases.",
+      "options": [
+        "shipped",
+        "ships",
+        "is shipping",
+        "has shipped"
+      ],
+      "correctIndex": 3,
+      "explanation": "Experiência/resultado acumulado → Present Perfect.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-029",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "She ___ already merged the hotfix.",
+      "options": [
+        "is",
+        "did",
+        "has",
+        "have"
+      ],
+      "correctIndex": 2,
+      "explanation": "She has merged.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-030",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "We ___ not finished the sprint backlog yet.",
+      "options": [
+        "did",
+        "have",
+        "has",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanation": "We have not finished yet.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-031",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "___ you ever deployed with zero downtime?",
+      "options": [
+        "Has",
+        "Did",
+        "Are",
+        "Have"
+      ],
+      "correctIndex": 3,
+      "explanation": "Have you ever deployed...?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-mu-032",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "This year, our team _______ (ship) four major features to production.",
+      "options": [
+        "ships",
+        "is shipping",
+        "has shipped",
+        "shipped"
+      ],
+      "correctIndex": 2,
+      "explanation": "Resultado/experiência recente → has shipped.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-001",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu nunca trabalhei com GraphQL.",
+      "acceptedAnswers": [
+        "I have never worked with GraphQL.",
+        "I've never worked with GraphQL."
+      ],
+      "explanation": "Have never worked.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-002",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She has merged the PR.",
+      "acceptedAnswers": [
+        "Ela fez merge do PR.",
+        "Ela integrou o PR.",
+        "Ela mergeou o PR."
+      ],
+      "explanation": "Present Perfect.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-003",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles ainda não corrigiram o bug.",
+      "acceptedAnswers": [
+        "They haven't fixed the bug yet.",
+        "They have not fixed the bug yet."
+      ],
+      "explanation": "Yet em negativas.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-004",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Have you seen this error before?",
+      "acceptedAnswers": [
+        "Você já viu esse erro antes?",
+        "Você viu esse erro antes?"
+      ],
+      "explanation": "Have you seen...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-005",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Perdi o acesso ao ambiente de staging.",
+      "acceptedAnswers": [
+        "I have lost access to the staging environment.",
+        "I've lost access to the staging environment."
+      ],
+      "explanation": "Resultado no presente.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-006",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu nunca trabalhei com Kubernetes.",
+      "acceptedAnswers": [
+        "I have never worked with Kubernetes.",
+        "I've never worked with Kubernetes."
+      ],
+      "explanation": "Experiência de vida.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-007",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They have released three major versions.",
+      "acceptedAnswers": [
+        "Eles lançaram três versões principais.",
+        "Eles já lançaram três versões principais."
+      ],
+      "explanation": "Present Perfect.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-008",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu nunca trabalhei com GraphQL.",
+      "acceptedAnswers": [
+        "I have never worked with GraphQL.",
+        "I've never worked with GraphQL."
+      ],
+      "explanation": "Have never worked.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-009",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She has merged the PR.",
+      "acceptedAnswers": [
+        "Ela fez merge do PR.",
+        "Ela integrou o PR.",
+        "Ela mergeou o PR."
+      ],
+      "explanation": "Present Perfect.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-010",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles ainda não corrigiram o bug.",
+      "acceptedAnswers": [
+        "They haven't fixed the bug yet.",
+        "They have not fixed the bug yet."
+      ],
+      "explanation": "Yet em negativas.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-011",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Have you seen this error before?",
+      "acceptedAnswers": [
+        "Você já viu esse erro antes?",
+        "Você viu esse erro antes?"
+      ],
+      "explanation": "Have you seen...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-012",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-07",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Perdi o acesso ao ambiente de staging.",
+      "acceptedAnswers": [
+        "I have lost access to the staging environment.",
+        "I've lost access to the staging environment."
+      ],
+      "explanation": "Resultado no presente.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-013",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu nunca trabalhei com Kubernetes.",
+      "acceptedAnswers": [
+        "I have never worked with Kubernetes.",
+        "I've never worked with Kubernetes."
+      ],
+      "explanation": "Experiência de vida.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-014",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They have released three major versions.",
+      "acceptedAnswers": [
+        "Eles lançaram três versões principais.",
+        "Eles já lançaram três versões principais."
+      ],
+      "explanation": "Present Perfect.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-015",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu nunca trabalhei com GraphQL.",
+      "acceptedAnswers": [
+        "I have never worked with GraphQL.",
+        "I've never worked with GraphQL."
+      ],
+      "explanation": "Have never worked.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-016",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She has merged the PR.",
+      "acceptedAnswers": [
+        "Ela fez merge do PR.",
+        "Ela integrou o PR.",
+        "Ela mergeou o PR."
+      ],
+      "explanation": "Present Perfect.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-017",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles ainda não corrigiram o bug.",
+      "acceptedAnswers": [
+        "They haven't fixed the bug yet.",
+        "They have not fixed the bug yet."
+      ],
+      "explanation": "Yet em negativas.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-018",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Have you seen this error before?",
+      "acceptedAnswers": [
+        "Você já viu esse erro antes?",
+        "Você viu esse erro antes?"
+      ],
+      "explanation": "Have you seen...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-019",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Perdi o acesso ao ambiente de staging.",
+      "acceptedAnswers": [
+        "I have lost access to the staging environment.",
+        "I've lost access to the staging environment."
+      ],
+      "explanation": "Resultado no presente.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-020",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu nunca trabalhei com Kubernetes.",
+      "acceptedAnswers": [
+        "I have never worked with Kubernetes.",
+        "I've never worked with Kubernetes."
+      ],
+      "explanation": "Experiência de vida.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-021",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They have released three major versions.",
+      "acceptedAnswers": [
+        "Eles lançaram três versões principais.",
+        "Eles já lançaram três versões principais."
+      ],
+      "explanation": "Present Perfect.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-022",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu nunca trabalhei com GraphQL.",
+      "acceptedAnswers": [
+        "I have never worked with GraphQL.",
+        "I've never worked with GraphQL."
+      ],
+      "explanation": "Have never worked.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-023",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She has merged the PR.",
+      "acceptedAnswers": [
+        "Ela fez merge do PR.",
+        "Ela integrou o PR.",
+        "Ela mergeou o PR."
+      ],
+      "explanation": "Present Perfect.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-024",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles ainda não corrigiram o bug.",
+      "acceptedAnswers": [
+        "They haven't fixed the bug yet.",
+        "They have not fixed the bug yet."
+      ],
+      "explanation": "Yet em negativas.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-025",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Have you seen this error before?",
+      "acceptedAnswers": [
+        "Você já viu esse erro antes?",
+        "Você viu esse erro antes?"
+      ],
+      "explanation": "Have you seen...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-026",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Perdi o acesso ao ambiente de staging.",
+      "acceptedAnswers": [
+        "I have lost access to the staging environment.",
+        "I've lost access to the staging environment."
+      ],
+      "explanation": "Resultado no presente.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-027",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu nunca trabalhei com Kubernetes.",
+      "acceptedAnswers": [
+        "I have never worked with Kubernetes.",
+        "I've never worked with Kubernetes."
+      ],
+      "explanation": "Experiência de vida.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-028",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They have released three major versions.",
+      "acceptedAnswers": [
+        "Eles lançaram três versões principais.",
+        "Eles já lançaram três versões principais."
+      ],
+      "explanation": "Present Perfect.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-029",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eu nunca trabalhei com GraphQL.",
+      "acceptedAnswers": [
+        "I have never worked with GraphQL.",
+        "I've never worked with GraphQL."
+      ],
+      "explanation": "Have never worked.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-030",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She has merged the PR.",
+      "acceptedAnswers": [
+        "Ela fez merge do PR.",
+        "Ela integrou o PR.",
+        "Ela mergeou o PR."
+      ],
+      "explanation": "Present Perfect.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-tr-031",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Eles ainda não corrigiram o bug.",
+      "acceptedAnswers": [
+        "They haven't fixed the bug yet.",
+        "They have not fixed the bug yet."
+      ],
+      "explanation": "Yet em negativas.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-001",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "has",
+        "She",
+        "finished",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "has",
+        "finished",
+        "."
+      ],
+      "explanation": "She has finished.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-002",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Have",
+        "you",
+        "ever",
+        "been",
+        "there",
+        "?"
+      ],
+      "correctOrder": [
+        "Have",
+        "you",
+        "ever",
+        "been",
+        "there",
+        "?"
+      ],
+      "explanation": "Have you ever been...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-003",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "I",
+        "have",
+        "never",
+        "seen",
+        "it",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "never",
+        "seen",
+        "it",
+        "."
+      ],
+      "explanation": "Never seen.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-004",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "have",
+        "eaten",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "have",
+        "eaten",
+        "."
+      ],
+      "explanation": "Have eaten.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-005",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Has",
+        "he",
+        "gone",
+        "home",
+        "?"
+      ],
+      "correctOrder": [
+        "Has",
+        "he",
+        "gone",
+        "home",
+        "?"
+      ],
+      "explanation": "Has he gone?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-006",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "has",
+        "The",
+        "team",
+        "completed",
+        "the",
+        "migration",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "has",
+        "completed",
+        "the",
+        "migration",
+        "."
+      ],
+      "explanation": "Has completed.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-007",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Have",
+        "you",
+        "ever",
+        "used",
+        "Docker",
+        "?"
+      ],
+      "correctOrder": [
+        "Have",
+        "you",
+        "ever",
+        "used",
+        "Docker",
+        "?"
+      ],
+      "explanation": "Have you ever used...?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-008",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "finished",
+        "She",
+        "has"
+      ],
+      "correctOrder": [
+        "She",
+        "has",
+        "finished",
+        "."
+      ],
+      "explanation": "She has finished.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-009",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Have",
+        "you",
+        "ever",
+        "been",
+        "there",
+        "?"
+      ],
+      "correctOrder": [
+        "Have",
+        "you",
+        "ever",
+        "been",
+        "there",
+        "?"
+      ],
+      "explanation": "Have you ever been...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-010",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "it",
+        "seen",
+        "never",
+        "have",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "never",
+        "seen",
+        "it",
+        "."
+      ],
+      "explanation": "Never seen.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-011",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "have",
+        "eaten",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "have",
+        "eaten",
+        "."
+      ],
+      "explanation": "Have eaten.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-012",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "home",
+        "gone",
+        "he",
+        "Has"
+      ],
+      "correctOrder": [
+        "Has",
+        "he",
+        "gone",
+        "home",
+        "?"
+      ],
+      "explanation": "Has he gone?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-013",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "has",
+        "The",
+        "team",
+        "completed",
+        "the",
+        "migration",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "has",
+        "completed",
+        "the",
+        "migration",
+        "."
+      ],
+      "explanation": "Has completed.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-014",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "Docker",
+        "used",
+        "ever",
+        "you",
+        "Have"
+      ],
+      "correctOrder": [
+        "Have",
+        "you",
+        "ever",
+        "used",
+        "Docker",
+        "?"
+      ],
+      "explanation": "Have you ever used...?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-015",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "has",
+        "She",
+        "finished",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "has",
+        "finished",
+        "."
+      ],
+      "explanation": "She has finished.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-016",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "there",
+        "been",
+        "ever",
+        "you",
+        "Have"
+      ],
+      "correctOrder": [
+        "Have",
+        "you",
+        "ever",
+        "been",
+        "there",
+        "?"
+      ],
+      "explanation": "Have you ever been...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-017",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "I",
+        "have",
+        "never",
+        "seen",
+        "it",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "never",
+        "seen",
+        "it",
+        "."
+      ],
+      "explanation": "Never seen.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-018",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "eaten",
+        "have",
+        "They"
+      ],
+      "correctOrder": [
+        "They",
+        "have",
+        "eaten",
+        "."
+      ],
+      "explanation": "Have eaten.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-019",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Has",
+        "he",
+        "gone",
+        "home",
+        "?"
+      ],
+      "correctOrder": [
+        "Has",
+        "he",
+        "gone",
+        "home",
+        "?"
+      ],
+      "explanation": "Has he gone?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-020",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "migration",
+        "the",
+        "completed",
+        "team",
+        "The",
+        "has"
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "has",
+        "completed",
+        "the",
+        "migration",
+        "."
+      ],
+      "explanation": "Has completed.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-021",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Have",
+        "you",
+        "ever",
+        "used",
+        "Docker",
+        "?"
+      ],
+      "correctOrder": [
+        "Have",
+        "you",
+        "ever",
+        "used",
+        "Docker",
+        "?"
+      ],
+      "explanation": "Have you ever used...?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-022",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "finished",
+        "She",
+        "has"
+      ],
+      "correctOrder": [
+        "She",
+        "has",
+        "finished",
+        "."
+      ],
+      "explanation": "She has finished.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-023",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Have",
+        "you",
+        "ever",
+        "been",
+        "there",
+        "?"
+      ],
+      "correctOrder": [
+        "Have",
+        "you",
+        "ever",
+        "been",
+        "there",
+        "?"
+      ],
+      "explanation": "Have you ever been...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-024",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "it",
+        "seen",
+        "never",
+        "have",
+        "I"
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "never",
+        "seen",
+        "it",
+        "."
+      ],
+      "explanation": "Never seen.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-025",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "have",
+        "eaten",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "have",
+        "eaten",
+        "."
+      ],
+      "explanation": "Have eaten.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-026",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "home",
+        "gone",
+        "he",
+        "Has"
+      ],
+      "correctOrder": [
+        "Has",
+        "he",
+        "gone",
+        "home",
+        "?"
+      ],
+      "explanation": "Has he gone?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-027",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "has",
+        "The",
+        "team",
+        "completed",
+        "the",
+        "migration",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "has",
+        "completed",
+        "the",
+        "migration",
+        "."
+      ],
+      "explanation": "Has completed.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-028",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "Docker",
+        "used",
+        "ever",
+        "you",
+        "Have"
+      ],
+      "correctOrder": [
+        "Have",
+        "you",
+        "ever",
+        "used",
+        "Docker",
+        "?"
+      ],
+      "explanation": "Have you ever used...?",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-029",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "has",
+        "She",
+        "finished",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "has",
+        "finished",
+        "."
+      ],
+      "explanation": "She has finished.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-030",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "there",
+        "been",
+        "ever",
+        "you",
+        "Have"
+      ],
+      "correctOrder": [
+        "Have",
+        "you",
+        "ever",
+        "been",
+        "there",
+        "?"
+      ],
+      "explanation": "Have you ever been...",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-wo-031",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "I",
+        "have",
+        "never",
+        "seen",
+        "it",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "have",
+        "never",
+        "seen",
+        "it",
+        "."
+      ],
+      "explanation": "Never seen.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-001",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She have finished.",
+      "correctSentence": "She has finished.",
+      "explanation": "She → has.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-002",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have saw him.",
+      "correctSentence": "I have seen him.",
+      "explanation": "See → seen.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-003",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Has they arrived?",
+      "correctSentence": "Have they arrived?",
+      "explanation": "They → have.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-004",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He has went home.",
+      "correctSentence": "He has gone home.",
+      "explanation": "Go → gone (pp).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-005",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have visit London.",
+      "correctSentence": "I have visited London.",
+      "explanation": "Visit → visited (regular pp).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-006",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He have pushed the commit.",
+      "correctSentence": "He has pushed the commit.",
+      "explanation": "He → has.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-007",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have wrote the documentation.",
+      "correctSentence": "I have written the documentation.",
+      "explanation": "Write → written (irregular).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-008",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She have finished.",
+      "correctSentence": "She has finished.",
+      "explanation": "She → has.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-009",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have saw him.",
+      "correctSentence": "I have seen him.",
+      "explanation": "See → seen.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-010",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Has they arrived?",
+      "correctSentence": "Have they arrived?",
+      "explanation": "They → have.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-011",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He has went home.",
+      "correctSentence": "He has gone home.",
+      "explanation": "Go → gone (pp).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-012",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have visit London.",
+      "correctSentence": "I have visited London.",
+      "explanation": "Visit → visited (regular pp).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-013",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He have pushed the commit.",
+      "correctSentence": "He has pushed the commit.",
+      "explanation": "He → has.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-014",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have wrote the documentation.",
+      "correctSentence": "I have written the documentation.",
+      "explanation": "Write → written (irregular).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-015",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She have finished.",
+      "correctSentence": "She has finished.",
+      "explanation": "She → has.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-016",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have saw him.",
+      "correctSentence": "I have seen him.",
+      "explanation": "See → seen.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-017",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Has they arrived?",
+      "correctSentence": "Have they arrived?",
+      "explanation": "They → have.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-018",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He has went home.",
+      "correctSentence": "He has gone home.",
+      "explanation": "Go → gone (pp).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-019",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have visit London.",
+      "correctSentence": "I have visited London.",
+      "explanation": "Visit → visited (regular pp).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-020",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He have pushed the commit.",
+      "correctSentence": "He has pushed the commit.",
+      "explanation": "He → has.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-021",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have wrote the documentation.",
+      "correctSentence": "I have written the documentation.",
+      "explanation": "Write → written (irregular).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-022",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She have finished.",
+      "correctSentence": "She has finished.",
+      "explanation": "She → has.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-023",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have saw him.",
+      "correctSentence": "I have seen him.",
+      "explanation": "See → seen.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-024",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Has they arrived?",
+      "correctSentence": "Have they arrived?",
+      "explanation": "They → have.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-025",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He has went home.",
+      "correctSentence": "He has gone home.",
+      "explanation": "Go → gone (pp).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-026",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have visit London.",
+      "correctSentence": "I have visited London.",
+      "explanation": "Visit → visited (regular pp).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-027",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He have pushed the commit.",
+      "correctSentence": "He has pushed the commit.",
+      "explanation": "He → has.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-028",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have wrote the documentation.",
+      "correctSentence": "I have written the documentation.",
+      "explanation": "Write → written (irregular).",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-029",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She have finished.",
+      "correctSentence": "She has finished.",
+      "explanation": "She → has.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-030",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-08",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I have saw him.",
+      "correctSentence": "I have seen him.",
+      "explanation": "See → seen.",
+      "xpReward": 10
+    },
+    {
+      "id": "present-perfect-er-031",
+      "moduleId": "present-perfect",
+      "lessonId": "present-perfect-04",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Has they arrived?",
+      "correctSentence": "Have they arrived?",
+      "explanation": "They → have.",
+      "xpReward": 10
+    }
+  ]
+}

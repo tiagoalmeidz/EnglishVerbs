@@ -1,0 +1,196 @@
+{
+  "lessons": [
+    {
+      "id": "past-progressive-01",
+      "moduleId": "past-progressive",
+      "title": "Introdução ao Past Progressive",
+      "order": 1,
+      "explanation": "Descreve ação em progresso em um momento específico no passado.",
+      "structure": "Subject + was/were + verb-ing",
+      "examples": [
+        {
+          "en": "I was sleeping at 10 pm.",
+          "pt": "Eu estava dormindo às 22h."
+        }
+      ],
+      "commonMistakes": [
+        "Ação interrompida ou em curso no passado.",
+        "Often combined with Simple Past."
+      ]
+    },
+    {
+      "id": "past-progressive-02",
+      "moduleId": "past-progressive",
+      "title": "Forma afirmativa",
+      "order": 2,
+      "explanation": "Was (I/he/she/it) ou were (you/we/they) + verb-ing.",
+      "structure": "I/He/She/It + was + -ing | You/We/They + were + -ing",
+      "examples": [
+        {
+          "en": "She was cooking.",
+          "pt": "Ela estava cozinhando."
+        },
+        {
+          "en": "They were waiting.",
+          "pt": "Eles estavam esperando."
+        }
+      ],
+      "commonMistakes": [
+        "Was/were + -ing sempre.",
+        "He was (não were)."
+      ]
+    },
+    {
+      "id": "past-progressive-03",
+      "moduleId": "past-progressive",
+      "title": "Forma negativa",
+      "order": 3,
+      "explanation": "Wasn't / weren't + verb-ing.",
+      "structure": "Subject + was/were + not + verb-ing",
+      "examples": [
+        {
+          "en": "I wasn't listening.",
+          "pt": "Não estava ouvindo."
+        },
+        {
+          "en": "They weren't working.",
+          "pt": "Não estavam trabalhando."
+        }
+      ],
+      "commonMistakes": [
+        "Wasn't studying.",
+        "I wasn't (não weren't)."
+      ]
+    },
+    {
+      "id": "past-progressive-04",
+      "moduleId": "past-progressive",
+      "title": "Forma interrogativa",
+      "order": 4,
+      "explanation": "Was/Were + subject + verb-ing?",
+      "structure": "Was/Were + subject + verb-ing?",
+      "examples": [
+        {
+          "en": "Was he driving?",
+          "pt": "Ele estava dirigindo?"
+        },
+        {
+          "en": "Were you studying?",
+          "pt": "Você estava estudando?"
+        }
+      ],
+      "commonMistakes": [
+        "Was she working?",
+        "Were they playing?"
+      ]
+    },
+    {
+      "id": "past-progressive-05",
+      "moduleId": "past-progressive",
+      "title": "Ação interrompida",
+      "order": 5,
+      "explanation": "Past Progressive + when + Simple Past.",
+      "structure": "Was/Were + -ing + when + past verb",
+      "examples": [
+        {
+          "en": "I was reading when she called.",
+          "pt": "Estava lendo quando ela ligou."
+        }
+      ],
+      "commonMistakes": [
+        "When + ação curta (Simple Past).",
+        "While + ação longa (-ing)."
+      ]
+    },
+    {
+      "id": "past-progressive-06",
+      "moduleId": "past-progressive",
+      "title": "Ações paralelas no passado",
+      "order": 6,
+      "explanation": "Duas ações simultâneas no passado usam Past Progressive.",
+      "structure": "While + was/were + -ing, + was/were + -ing",
+      "examples": [
+        {
+          "en": "While I was cooking, she was setting the table.",
+          "pt": "Enquanto cozinhava, ela arrumava a mesa."
+        }
+      ],
+      "commonMistakes": [
+        "While enfatiza simultaneidade.",
+        "Both actions in progress."
+      ]
+    },
+    {
+      "id": "past-progressive-07",
+      "moduleId": "past-progressive",
+      "title": "Atmosphere / background",
+      "order": 7,
+      "explanation": "Descreve cenário ou ambiente no passado.",
+      "structure": "Was/Were + -ing (background action)",
+      "examples": [
+        {
+          "en": "The sun was shining and birds were singing.",
+          "pt": "O sol brilhava e os pássaros cantavam."
+        }
+      ],
+      "commonMistakes": [
+        "Creates scene setting.",
+        "Common in storytelling."
+      ]
+    },
+    {
+      "id": "past-progressive-08",
+      "moduleId": "past-progressive",
+      "title": "Past Progressive vs Simple Past",
+      "order": 8,
+      "explanation": "Em progresso (was doing) vs completa (did).",
+      "structure": "Progressive: was working | Simple: worked",
+      "examples": [
+        {
+          "en": "I worked all day vs I was working at 3 pm.",
+          "pt": "Trabalhei o dia todo vs Estava trabalhando às 15h."
+        }
+      ],
+      "commonMistakes": [
+        "Specific moment → Progressive.",
+        "Completed action → Simple Past."
+      ]
+    },
+    {
+      "id": "past-progressive-09",
+      "moduleId": "past-progressive",
+      "title": "Stative verbs no passado",
+      "order": 9,
+      "explanation": "Stative verbs raramente usam -ing, mesmo no passado.",
+      "structure": "I knew (não I was knowing)",
+      "examples": [
+        {
+          "en": "I knew the answer.",
+          "pt": "Eu sabia a resposta."
+        }
+      ],
+      "commonMistakes": [
+        "Was knowing é incorreto.",
+        "Use Simple Past for stative."
+      ]
+    },
+    {
+      "id": "past-progressive-10",
+      "moduleId": "past-progressive",
+      "title": "Revisão do Past Progressive",
+      "order": 10,
+      "explanation": "Consolide was/were + -ing e combinações com Simple Past.",
+      "structure": "Was/Were + (not) + verb-ing",
+      "examples": [
+        {
+          "en": "Were they sleeping when you arrived?",
+          "pt": "Eles estavam dormindo quando você chegou?"
+        }
+      ],
+      "commonMistakes": [
+        "Revise when vs while.",
+        "Pratique was/were."
+      ]
+    }
+  ]
+}

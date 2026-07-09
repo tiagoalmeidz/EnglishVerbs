@@ -1,0 +1,2264 @@
+{
+  "exercises": [
+    {
+      "id": "future-going-to-mu-001",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I ___ going to refactor this service tonight.",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "will"
+      ],
+      "correctIndex": 0,
+      "explanation": "I am going to.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-002",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "She ___ going to migrate the database.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "will"
+      ],
+      "correctIndex": 0,
+      "explanation": "She is going to.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-003",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you going to open a pull request?",
+      "options": [
+        "Are",
+        "Will",
+        "Do",
+        "Is"
+      ],
+      "correctIndex": 0,
+      "explanation": "Are you going to...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-004",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "They ___ not going to skip tests.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "will"
+      ],
+      "correctIndex": 0,
+      "explanation": "They are not.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-005",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Look! The build ___ going to fail.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "will"
+      ],
+      "correctIndex": 0,
+      "explanation": "Evidência visível → is going to fail.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-006",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Later this quarter, I _______ (migrate) the monolith to a microservices architecture.",
+      "options": [
+        "am going to migrate",
+        "migrate",
+        "migrated",
+        "will migrated"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plano definido → am going to migrate.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-007",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "We ___ going to refactor the payment module next sprint.",
+      "options": [
+        "are",
+        "is",
+        "am",
+        "will"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plano → are going to.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-008",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "She ___ going to present the architecture review tomorrow.",
+      "options": [
+        "is",
+        "am",
+        "are",
+        "will"
+      ],
+      "correctIndex": 0,
+      "explanation": "She is going to present.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-009",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "___ you going to upgrade the Node.js version?",
+      "options": [
+        "Are",
+        "Will",
+        "Do",
+        "Is"
+      ],
+      "correctIndex": 0,
+      "explanation": "Are you going to upgrade...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-010",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Next quarter, we _______ (build) a new admin dashboard with Angular.",
+      "options": [
+        "are going to build",
+        "build",
+        "built",
+        "will built"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plano de produto → are going to build.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-011",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Going To) / Interrogative) _______ the engineers _______ (implement) rate limiting next sprint?",
+      "options": [
+        "Are / going to implement",
+        "Is / going to implement",
+        "Will / implement",
+        "Are / implementing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Engineers (plural) → Are going to + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-012",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Going To) / Interrogative) _______ they _______ (upgrade) the logging stack this month?",
+      "options": [
+        "Are / going to upgrade",
+        "Is / going to upgrade",
+        "Will / upgrade",
+        "Are / upgrading"
+      ],
+      "correctIndex": 0,
+      "explanation": "They → Are going to + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-013",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Going To) / Interrogative) _______ the backend team _______ (split) the monolith next sprint?",
+      "options": [
+        "Is / going to split",
+        "Are / going to split",
+        "Will / split",
+        "Is / splitting"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → Is going to split.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-014",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Future (Going To) / Interrogative) _______ we _______ (add) rate limiting to the public API?",
+      "options": [
+        "Are / going to add",
+        "Is / going to add",
+        "Will / add",
+        "Are / adding"
+      ],
+      "correctIndex": 0,
+      "explanation": "We → Are going to add.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-015",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Going To) / Interrogative) _______ she _______ (present) the architecture review on Friday?",
+      "options": [
+        "Is / going to present",
+        "Are / going to present",
+        "Will / present",
+        "Is / presenting"
+      ],
+      "correctIndex": 0,
+      "explanation": "She → Is going to present.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-016",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Going To) / Interrogative) _______ you _______ (refactor) the authentication module this week?",
+      "options": [
+        "Are / going to refactor",
+        "Will / refactor",
+        "Are / refactoring",
+        "Do / refactor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Are you going to refactor...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-017",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Going To) / Affirmative) The engineers _______ _______ (implement) rate limiting next sprint.",
+      "options": [
+        "are / going to implement",
+        "is / going to implement",
+        "will / implement",
+        "are / implementing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Engineers (plural) → are going to implement.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-018",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Going To) / Affirmative) The platform team _______ _______ (migrate) the database next quarter.",
+      "options": [
+        "is / going to migrate",
+        "are / going to migrate",
+        "will / migrate",
+        "is / migrating"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → is going to migrate.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-019",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Going To) / Affirmative) We _______ _______ (refactor) the authentication module this week.",
+      "options": [
+        "are / going to refactor",
+        "is / going to refactor",
+        "will / refactor",
+        "are / refactoring"
+      ],
+      "correctIndex": 0,
+      "explanation": "We → are going to refactor.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-020",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Going To) / Negative) The engineers _______ _______ (deploy) on Friday after all.",
+      "options": [
+        "are / not going to deploy",
+        "is / not going to deploy",
+        "will / not deploy",
+        "are / not deploying"
+      ],
+      "correctIndex": 0,
+      "explanation": "Engineers → are not going to deploy.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-021",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Going To) / Negative) _______ the team _______ (migrate) the database this quarter?",
+      "options": [
+        "Is / not going to migrate",
+        "Are / not going to migrate",
+        "Will / not migrate",
+        "Is / not migrating"
+      ],
+      "correctIndex": 0,
+      "explanation": "Team (singular) → Is not going to migrate.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-022",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Going To) / Negative) We _______ _______ (skip) the code review this week.",
+      "options": [
+        "are / not going to skip",
+        "is / not going to skip",
+        "will / not skip",
+        "are / not skipping"
+      ],
+      "correctIndex": 0,
+      "explanation": "We → are not going to skip.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-023",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I ___ going to refactor this service tonight.",
+      "options": [
+        "are",
+        "will",
+        "am",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanation": "I am going to.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-024",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "She ___ going to migrate the database.",
+      "options": [
+        "will",
+        "is",
+        "am",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanation": "She is going to.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-025",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ you going to open a pull request?",
+      "options": [
+        "Will",
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "correctIndex": 3,
+      "explanation": "Are you going to...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-026",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "They ___ not going to skip tests.",
+      "options": [
+        "am",
+        "will",
+        "are",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanation": "They are not.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-027",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-06",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "Look! The build ___ going to fail.",
+      "options": [
+        "will",
+        "is",
+        "am",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanation": "Evidência visível → is going to fail.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-028",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Later this quarter, I _______ (migrate) the monolith to a microservices architecture.",
+      "options": [
+        "migrate",
+        "migrated",
+        "will migrated",
+        "am going to migrate"
+      ],
+      "correctIndex": 3,
+      "explanation": "Plano definido → am going to migrate.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-029",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "We ___ going to refactor the payment module next sprint.",
+      "options": [
+        "am",
+        "will",
+        "are",
+        "is"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plano → are going to.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-030",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "She ___ going to present the architecture review tomorrow.",
+      "options": [
+        "will",
+        "is",
+        "am",
+        "are"
+      ],
+      "correctIndex": 1,
+      "explanation": "She is going to present.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-031",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "___ you going to upgrade the Node.js version?",
+      "options": [
+        "Will",
+        "Do",
+        "Is",
+        "Are"
+      ],
+      "correctIndex": 3,
+      "explanation": "Are you going to upgrade...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-mu-032",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Next quarter, we _______ (build) a new admin dashboard with Angular.",
+      "options": [
+        "built",
+        "will built",
+        "are going to build",
+        "build"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plano de produto → are going to build.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-001",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou implementar autenticação esta semana.",
+      "acceptedAnswers": [
+        "I am going to implement authentication this week.",
+        "I'm going to implement authentication this week."
+      ],
+      "explanation": "I am going to implement.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-002",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She is going to lead the sprint.",
+      "acceptedAnswers": [
+        "Ela vai liderar a sprint.",
+        "Ela irá liderar a sprint."
+      ],
+      "explanation": "Plano.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-003",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Não vou fazer deploy sem aprovação.",
+      "acceptedAnswers": [
+        "I am not going to deploy without approval.",
+        "I'm not going to deploy without approval."
+      ],
+      "explanation": "Am not going to.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-004",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Are you going to update the docs?",
+      "acceptedAnswers": [
+        "Você vai atualizar a documentação?",
+        "Você irá atualizar a documentação?"
+      ],
+      "explanation": "Are you going to update...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-005",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-06",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Olha! O pipeline vai quebrar.",
+      "acceptedAnswers": [
+        "Look! The pipeline is going to break.",
+        "Look! The pipeline's going to break."
+      ],
+      "explanation": "Evidence prediction.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-006",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou implementar cache na API esta semana.",
+      "acceptedAnswers": [
+        "I am going to implement cache in the API this week.",
+        "I'm going to implement caching in the API this week."
+      ],
+      "explanation": "Plano definido.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-007",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are going to migrate to the cloud.",
+      "acceptedAnswers": [
+        "Eles vão migrar para a nuvem.",
+        "Eles irão migrar para a nuvem."
+      ],
+      "explanation": "Plano/intenção.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-008",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou implementar autenticação esta semana.",
+      "acceptedAnswers": [
+        "I am going to implement authentication this week.",
+        "I'm going to implement authentication this week."
+      ],
+      "explanation": "I am going to implement.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-009",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She is going to lead the sprint.",
+      "acceptedAnswers": [
+        "Ela vai liderar a sprint.",
+        "Ela irá liderar a sprint."
+      ],
+      "explanation": "Plano.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-010",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Não vou fazer deploy sem aprovação.",
+      "acceptedAnswers": [
+        "I am not going to deploy without approval.",
+        "I'm not going to deploy without approval."
+      ],
+      "explanation": "Am not going to.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-011",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Are you going to update the docs?",
+      "acceptedAnswers": [
+        "Você vai atualizar a documentação?",
+        "Você irá atualizar a documentação?"
+      ],
+      "explanation": "Are you going to update...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-012",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-06",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Olha! O pipeline vai quebrar.",
+      "acceptedAnswers": [
+        "Look! The pipeline is going to break.",
+        "Look! The pipeline's going to break."
+      ],
+      "explanation": "Evidence prediction.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-013",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou implementar cache na API esta semana.",
+      "acceptedAnswers": [
+        "I am going to implement cache in the API this week.",
+        "I'm going to implement caching in the API this week."
+      ],
+      "explanation": "Plano definido.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-014",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are going to migrate to the cloud.",
+      "acceptedAnswers": [
+        "Eles vão migrar para a nuvem.",
+        "Eles irão migrar para a nuvem."
+      ],
+      "explanation": "Plano/intenção.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-015",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou implementar autenticação esta semana.",
+      "acceptedAnswers": [
+        "I am going to implement authentication this week.",
+        "I'm going to implement authentication this week."
+      ],
+      "explanation": "I am going to implement.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-016",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She is going to lead the sprint.",
+      "acceptedAnswers": [
+        "Ela vai liderar a sprint.",
+        "Ela irá liderar a sprint."
+      ],
+      "explanation": "Plano.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-017",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Não vou fazer deploy sem aprovação.",
+      "acceptedAnswers": [
+        "I am not going to deploy without approval.",
+        "I'm not going to deploy without approval."
+      ],
+      "explanation": "Am not going to.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-018",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Are you going to update the docs?",
+      "acceptedAnswers": [
+        "Você vai atualizar a documentação?",
+        "Você irá atualizar a documentação?"
+      ],
+      "explanation": "Are you going to update...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-019",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-06",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Olha! O pipeline vai quebrar.",
+      "acceptedAnswers": [
+        "Look! The pipeline is going to break.",
+        "Look! The pipeline's going to break."
+      ],
+      "explanation": "Evidence prediction.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-020",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou implementar cache na API esta semana.",
+      "acceptedAnswers": [
+        "I am going to implement cache in the API this week.",
+        "I'm going to implement caching in the API this week."
+      ],
+      "explanation": "Plano definido.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-021",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are going to migrate to the cloud.",
+      "acceptedAnswers": [
+        "Eles vão migrar para a nuvem.",
+        "Eles irão migrar para a nuvem."
+      ],
+      "explanation": "Plano/intenção.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-022",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou implementar autenticação esta semana.",
+      "acceptedAnswers": [
+        "I am going to implement authentication this week.",
+        "I'm going to implement authentication this week."
+      ],
+      "explanation": "I am going to implement.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-023",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She is going to lead the sprint.",
+      "acceptedAnswers": [
+        "Ela vai liderar a sprint.",
+        "Ela irá liderar a sprint."
+      ],
+      "explanation": "Plano.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-024",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Não vou fazer deploy sem aprovação.",
+      "acceptedAnswers": [
+        "I am not going to deploy without approval.",
+        "I'm not going to deploy without approval."
+      ],
+      "explanation": "Am not going to.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-025",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Are you going to update the docs?",
+      "acceptedAnswers": [
+        "Você vai atualizar a documentação?",
+        "Você irá atualizar a documentação?"
+      ],
+      "explanation": "Are you going to update...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-026",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Olha! O pipeline vai quebrar.",
+      "acceptedAnswers": [
+        "Look! The pipeline is going to break.",
+        "Look! The pipeline's going to break."
+      ],
+      "explanation": "Evidence prediction.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-027",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou implementar cache na API esta semana.",
+      "acceptedAnswers": [
+        "I am going to implement cache in the API this week.",
+        "I'm going to implement caching in the API this week."
+      ],
+      "explanation": "Plano definido.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-028",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "They are going to migrate to the cloud.",
+      "acceptedAnswers": [
+        "Eles vão migrar para a nuvem.",
+        "Eles irão migrar para a nuvem."
+      ],
+      "explanation": "Plano/intenção.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-029",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou implementar autenticação esta semana.",
+      "acceptedAnswers": [
+        "I am going to implement authentication this week.",
+        "I'm going to implement authentication this week."
+      ],
+      "explanation": "I am going to implement.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-030",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "She is going to lead the sprint.",
+      "acceptedAnswers": [
+        "Ela vai liderar a sprint.",
+        "Ela irá liderar a sprint."
+      ],
+      "explanation": "Plano.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-tr-031",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Não vou fazer deploy sem aprovação.",
+      "acceptedAnswers": [
+        "I am not going to deploy without approval.",
+        "I'm not going to deploy without approval."
+      ],
+      "explanation": "Am not going to.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-001",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "am",
+        "I",
+        "going",
+        "to",
+        "study",
+        "tonight",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "study",
+        "tonight",
+        "."
+      ],
+      "explanation": "I am going to study.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-002",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "come",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "come",
+        "?"
+      ],
+      "explanation": "Are you going to come?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-003",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "is",
+        "going",
+        "to",
+        "travel",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "going",
+        "to",
+        "travel",
+        "."
+      ],
+      "explanation": "She is going to travel.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-004",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "are",
+        "not",
+        "going",
+        "to",
+        "wait",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "not",
+        "going",
+        "to",
+        "wait",
+        "."
+      ],
+      "explanation": "Are not going to wait.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-005",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-06",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "It",
+        "is",
+        "going",
+        "to",
+        "rain",
+        "."
+      ],
+      "correctOrder": [
+        "It",
+        "is",
+        "going",
+        "to",
+        "rain",
+        "."
+      ],
+      "explanation": "It is going to rain.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-006",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "The",
+        "team",
+        "going",
+        "to",
+        "release",
+        "v2",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "is",
+        "going",
+        "to",
+        "release",
+        "v2",
+        "."
+      ],
+      "explanation": "Is going to release.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-007",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "write",
+        "tests",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "write",
+        "tests",
+        "?"
+      ],
+      "explanation": "Are you going to write...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-008",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "tonight",
+        "study",
+        "to",
+        "going",
+        "I",
+        "am"
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "study",
+        "tonight",
+        "."
+      ],
+      "explanation": "I am going to study.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-009",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "come",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "come",
+        "?"
+      ],
+      "explanation": "Are you going to come?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-010",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "travel",
+        "to",
+        "going",
+        "is",
+        "She"
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "going",
+        "to",
+        "travel",
+        "."
+      ],
+      "explanation": "She is going to travel.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-011",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "are",
+        "not",
+        "going",
+        "to",
+        "wait",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "not",
+        "going",
+        "to",
+        "wait",
+        "."
+      ],
+      "explanation": "Are not going to wait.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-012",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-06",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "rain",
+        "to",
+        "going",
+        "is",
+        "It"
+      ],
+      "correctOrder": [
+        "It",
+        "is",
+        "going",
+        "to",
+        "rain",
+        "."
+      ],
+      "explanation": "It is going to rain.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-013",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "The",
+        "team",
+        "going",
+        "to",
+        "release",
+        "v2",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "is",
+        "going",
+        "to",
+        "release",
+        "v2",
+        "."
+      ],
+      "explanation": "Is going to release.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-014",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "tests",
+        "write",
+        "to",
+        "going",
+        "you",
+        "Are"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "write",
+        "tests",
+        "?"
+      ],
+      "explanation": "Are you going to write...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-015",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "am",
+        "I",
+        "going",
+        "to",
+        "study",
+        "tonight",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "study",
+        "tonight",
+        "."
+      ],
+      "explanation": "I am going to study.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-016",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "come",
+        "to",
+        "going",
+        "you",
+        "Are"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "come",
+        "?"
+      ],
+      "explanation": "Are you going to come?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-017",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "is",
+        "going",
+        "to",
+        "travel",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "going",
+        "to",
+        "travel",
+        "."
+      ],
+      "explanation": "She is going to travel.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-018",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "wait",
+        "to",
+        "going",
+        "not",
+        "are",
+        "They"
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "not",
+        "going",
+        "to",
+        "wait",
+        "."
+      ],
+      "explanation": "Are not going to wait.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-019",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-06",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "It",
+        "is",
+        "going",
+        "to",
+        "rain",
+        "."
+      ],
+      "correctOrder": [
+        "It",
+        "is",
+        "going",
+        "to",
+        "rain",
+        "."
+      ],
+      "explanation": "It is going to rain.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-020",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "v2",
+        "release",
+        "to",
+        "going",
+        "team",
+        "The",
+        "is"
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "is",
+        "going",
+        "to",
+        "release",
+        "v2",
+        "."
+      ],
+      "explanation": "Is going to release.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-021",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "write",
+        "tests",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "write",
+        "tests",
+        "?"
+      ],
+      "explanation": "Are you going to write...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-022",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "tonight",
+        "study",
+        "to",
+        "going",
+        "I",
+        "am"
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "study",
+        "tonight",
+        "."
+      ],
+      "explanation": "I am going to study.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-023",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "come",
+        "?"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "come",
+        "?"
+      ],
+      "explanation": "Are you going to come?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-024",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "travel",
+        "to",
+        "going",
+        "is",
+        "She"
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "going",
+        "to",
+        "travel",
+        "."
+      ],
+      "explanation": "She is going to travel.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-025",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "are",
+        "not",
+        "going",
+        "to",
+        "wait",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "are",
+        "not",
+        "going",
+        "to",
+        "wait",
+        "."
+      ],
+      "explanation": "Are not going to wait.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-026",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-06",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "rain",
+        "to",
+        "going",
+        "is",
+        "It"
+      ],
+      "correctOrder": [
+        "It",
+        "is",
+        "going",
+        "to",
+        "rain",
+        "."
+      ],
+      "explanation": "It is going to rain.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-027",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "is",
+        "The",
+        "team",
+        "going",
+        "to",
+        "release",
+        "v2",
+        "."
+      ],
+      "correctOrder": [
+        "The",
+        "team",
+        "is",
+        "going",
+        "to",
+        "release",
+        "v2",
+        "."
+      ],
+      "explanation": "Is going to release.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-028",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "tests",
+        "write",
+        "to",
+        "going",
+        "you",
+        "Are"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "write",
+        "tests",
+        "?"
+      ],
+      "explanation": "Are you going to write...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-029",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "am",
+        "I",
+        "going",
+        "to",
+        "study",
+        "tonight",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "am",
+        "going",
+        "to",
+        "study",
+        "tonight",
+        "."
+      ],
+      "explanation": "I am going to study.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-030",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "come",
+        "to",
+        "going",
+        "you",
+        "Are"
+      ],
+      "correctOrder": [
+        "Are",
+        "you",
+        "going",
+        "to",
+        "come",
+        "?"
+      ],
+      "explanation": "Are you going to come?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-wo-031",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "is",
+        "going",
+        "to",
+        "travel",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "is",
+        "going",
+        "to",
+        "travel",
+        "."
+      ],
+      "explanation": "She is going to travel.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-001",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I going to study.",
+      "correctSentence": "I am going to study.",
+      "explanation": "Falta am/is/are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-002",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are going to travel.",
+      "correctSentence": "She is going to travel.",
+      "explanation": "She → is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-003",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she going to come?",
+      "correctSentence": "Is she going to come?",
+      "explanation": "She → Is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-004",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is going to wait.",
+      "correctSentence": "They are going to wait.",
+      "explanation": "They → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-005",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am going to went.",
+      "correctSentence": "I am going to go.",
+      "explanation": "Going to + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-006",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I going to deploy tonight.",
+      "correctSentence": "I am going to deploy tonight.",
+      "explanation": "Falta am/is/are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-007",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are going to fix the bug.",
+      "correctSentence": "She is going to fix the bug.",
+      "explanation": "She → is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-008",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I going to study.",
+      "correctSentence": "I am going to study.",
+      "explanation": "Falta am/is/are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-009",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are going to travel.",
+      "correctSentence": "She is going to travel.",
+      "explanation": "She → is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-010",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she going to come?",
+      "correctSentence": "Is she going to come?",
+      "explanation": "She → Is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-011",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is going to wait.",
+      "correctSentence": "They are going to wait.",
+      "explanation": "They → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-012",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am going to went.",
+      "correctSentence": "I am going to go.",
+      "explanation": "Going to + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-013",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I going to deploy tonight.",
+      "correctSentence": "I am going to deploy tonight.",
+      "explanation": "Falta am/is/are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-014",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are going to fix the bug.",
+      "correctSentence": "She is going to fix the bug.",
+      "explanation": "She → is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-015",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I going to study.",
+      "correctSentence": "I am going to study.",
+      "explanation": "Falta am/is/are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-016",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are going to travel.",
+      "correctSentence": "She is going to travel.",
+      "explanation": "She → is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-017",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she going to come?",
+      "correctSentence": "Is she going to come?",
+      "explanation": "She → Is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-018",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is going to wait.",
+      "correctSentence": "They are going to wait.",
+      "explanation": "They → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-019",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am going to went.",
+      "correctSentence": "I am going to go.",
+      "explanation": "Going to + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-020",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I going to deploy tonight.",
+      "correctSentence": "I am going to deploy tonight.",
+      "explanation": "Falta am/is/are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-021",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are going to fix the bug.",
+      "correctSentence": "She is going to fix the bug.",
+      "explanation": "She → is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-022",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I going to study.",
+      "correctSentence": "I am going to study.",
+      "explanation": "Falta am/is/are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-023",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are going to travel.",
+      "correctSentence": "She is going to travel.",
+      "explanation": "She → is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-024",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she going to come?",
+      "correctSentence": "Is she going to come?",
+      "explanation": "She → Is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-025",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They is going to wait.",
+      "correctSentence": "They are going to wait.",
+      "explanation": "They → are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-026",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I am going to went.",
+      "correctSentence": "I am going to go.",
+      "explanation": "Going to + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-027",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I going to deploy tonight.",
+      "correctSentence": "I am going to deploy tonight.",
+      "explanation": "Falta am/is/are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-028",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are going to fix the bug.",
+      "correctSentence": "She is going to fix the bug.",
+      "explanation": "She → is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-029",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I going to study.",
+      "correctSentence": "I am going to study.",
+      "explanation": "Falta am/is/are.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-030",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She are going to travel.",
+      "correctSentence": "She is going to travel.",
+      "explanation": "She → is.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-going-to-er-031",
+      "moduleId": "future-going-to",
+      "lessonId": "future-going-to-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Are she going to come?",
+      "correctSentence": "Is she going to come?",
+      "explanation": "She → Is.",
+      "xpReward": 10
+    }
+  ]
+}

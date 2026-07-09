@@ -1,0 +1,196 @@
+{
+  "lessons": [
+    {
+      "id": "future-going-to-01",
+      "moduleId": "future-going-to",
+      "title": "Introdução ao Going To",
+      "order": 1,
+      "explanation": "Going to expressa planos, intenções e previsões com evidência.",
+      "structure": "Subject + am/is/are + going to + base verb",
+      "examples": [
+        {
+          "en": "I am going to study tonight.",
+          "pt": "Vou estudar hoje à noite."
+        }
+      ],
+      "commonMistakes": [
+        "Plano já decidido.",
+        "Evidence-based predictions."
+      ]
+    },
+    {
+      "id": "future-going-to-02",
+      "moduleId": "future-going-to",
+      "title": "Forma afirmativa",
+      "order": 2,
+      "explanation": "Am/is/are + going to + base verb.",
+      "structure": "I am / He is / They are + going to + verb",
+      "examples": [
+        {
+          "en": "She is going to travel.",
+          "pt": "Ela vai viajar."
+        },
+        {
+          "en": "We are going to move.",
+          "pt": "Vamos nos mudar."
+        }
+      ],
+      "commonMistakes": [
+        "Going to + base (sem to duplo).",
+        "He is going to go."
+      ]
+    },
+    {
+      "id": "future-going-to-03",
+      "moduleId": "future-going-to",
+      "title": "Forma negativa",
+      "order": 3,
+      "explanation": "Am not / isn't / aren't + going to + base verb.",
+      "structure": "Subject + am/is/are + not + going to + verb",
+      "examples": [
+        {
+          "en": "I am not going to wait.",
+          "pt": "Não vou esperar."
+        },
+        {
+          "en": "They aren't going to sell.",
+          "pt": "Não vão vender."
+        }
+      ],
+      "commonMistakes": [
+        "Isn't going to.",
+        "Aren't going to."
+      ]
+    },
+    {
+      "id": "future-going-to-04",
+      "moduleId": "future-going-to",
+      "title": "Forma interrogativa",
+      "order": 4,
+      "explanation": "Am/Is/Are + subject + going to + base verb?",
+      "structure": "Am/Is/Are + subject + going to + verb?",
+      "examples": [
+        {
+          "en": "Are you going to come?",
+          "pt": "Você vai vir?"
+        },
+        {
+          "en": "Is he going to apply?",
+          "pt": "Ele vai se candidatar?"
+        }
+      ],
+      "commonMistakes": [
+        "Are they going to...?",
+        "Is she going to...?"
+      ]
+    },
+    {
+      "id": "future-going-to-05",
+      "moduleId": "future-going-to",
+      "title": "Planos e intenções",
+      "order": 5,
+      "explanation": "Planos já pensados antes do momento da fala.",
+      "structure": "Subject + am/is/are + going to + verb (plan)",
+      "examples": [
+        {
+          "en": "I am going to start a course next month.",
+          "pt": "Vou começar um curso mês que vem."
+        }
+      ],
+      "commonMistakes": [
+        "Plan made in advance.",
+        "Next month/week → going to."
+      ]
+    },
+    {
+      "id": "future-going-to-06",
+      "moduleId": "future-going-to",
+      "title": "Previsões com evidência",
+      "order": 6,
+      "explanation": "Olhe! Parece que... → going to.",
+      "structure": "Look! + going to (evidence)",
+      "examples": [
+        {
+          "en": "Look at those clouds! It is going to rain.",
+          "pt": "Olha aquelas nuvens! Vai chover."
+        }
+      ],
+      "commonMistakes": [
+        "Visible evidence → going to.",
+        "Will for opinion without evidence."
+      ]
+    },
+    {
+      "id": "future-going-to-07",
+      "moduleId": "future-going-to",
+      "title": "Going to vs Will",
+      "order": 7,
+      "explanation": "Going to = plano. Will = decisão instantânea.",
+      "structure": "Plan: going to | Spontaneous: will",
+      "examples": [
+        {
+          "en": "I am going to visit my parents this weekend.",
+          "pt": "Vou visitar meus pais neste fim de semana."
+        }
+      ],
+      "commonMistakes": [
+        "Already decided → going to.",
+        "Just decided → will."
+      ]
+    },
+    {
+      "id": "future-going-to-08",
+      "moduleId": "future-going-to",
+      "title": "Contrações",
+      "order": 8,
+      "explanation": "I'm going to, she's going to. Informal: gonna (fala).",
+      "structure": "I'm gonna = I'm going to (informal)",
+      "examples": [
+        {
+          "en": "I'm going to call her.",
+          "pt": "Vou ligar para ela."
+        }
+      ],
+      "commonMistakes": [
+        "Gonna é informal.",
+        "Writing: going to."
+      ]
+    },
+    {
+      "id": "future-going-to-09",
+      "moduleId": "future-going-to",
+      "title": "Going to + place",
+      "order": 9,
+      "explanation": "Going to + lugar = ir a algum lugar.",
+      "structure": "Subject + am/is/are + going to + place",
+      "examples": [
+        {
+          "en": "We are going to the beach.",
+          "pt": "Vamos à praia."
+        }
+      ],
+      "commonMistakes": [
+        "Going to the beach (destination).",
+        "Different from going to + verb."
+      ]
+    },
+    {
+      "id": "future-going-to-10",
+      "moduleId": "future-going-to",
+      "title": "Revisão do Going To",
+      "order": 10,
+      "explanation": "Consolide planos, previsões com evidência e formas neg/interrog.",
+      "structure": "Am/Is/Are + (not) + going to + verb",
+      "examples": [
+        {
+          "en": "Are they going to finish today?",
+          "pt": "Eles vão terminar hoje?"
+        }
+      ],
+      "commonMistakes": [
+        "Revise vs will.",
+        "Pratique am/is/are."
+      ]
+    }
+  ]
+}

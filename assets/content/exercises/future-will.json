@@ -1,0 +1,2184 @@
+{
+  "exercises": [
+    {
+      "id": "future-will-mu-001",
+      "moduleId": "future-will",
+      "lessonId": "future-will-06",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I ___ review your pull request.",
+      "options": [
+        "will",
+        "am",
+        "going",
+        "would"
+      ],
+      "correctIndex": 0,
+      "explanation": "I will review (promessa).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-002",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "She ___ not approve without tests.",
+      "options": [
+        "will",
+        "is",
+        "does",
+        "won't"
+      ],
+      "correctIndex": 0,
+      "explanation": "She will not / won't.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-003",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ the build pass tomorrow?",
+      "options": [
+        "Will",
+        "Is",
+        "Does",
+        "Are"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will the build pass...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-004",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "They ___ probably ship the hotfix tonight.",
+      "options": [
+        "will",
+        "are",
+        "do",
+        "going"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will probably ship.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-005",
+      "moduleId": "future-will",
+      "lessonId": "future-will-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I ___ rollback the release. (decisão agora)",
+      "options": [
+        "will",
+        "am going to",
+        "go",
+        "would"
+      ],
+      "correctIndex": 0,
+      "explanation": "Decisão espontânea → I'll rollback.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-006",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Next sprint, she _______ (refactor) the legacy authentication module.",
+      "options": [
+        "will refactor",
+        "refactors",
+        "is refactoring",
+        "refactored"
+      ],
+      "correctIndex": 0,
+      "explanation": "Plano/decisão futura → will refactor.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-007",
+      "moduleId": "future-will",
+      "lessonId": "future-will-06",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "I ___ help you debug this issue.",
+      "options": [
+        "will",
+        "am",
+        "going",
+        "would"
+      ],
+      "correctIndex": 0,
+      "explanation": "Promessa espontânea → will.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-008",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "The release ___ probably roll out tonight.",
+      "options": [
+        "will",
+        "is",
+        "does",
+        "going"
+      ],
+      "correctIndex": 0,
+      "explanation": "Previsão → will roll out.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-009",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "___ the CI pipeline pass on the next run?",
+      "options": [
+        "Will",
+        "Is",
+        "Does",
+        "Are"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will the CI pipeline pass...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-010",
+      "moduleId": "future-will",
+      "lessonId": "future-will-07",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "If the tests fail again, we _______ (rollback) the deployment immediately.",
+      "options": [
+        "will rollback",
+        "rollback",
+        "are rolling back",
+        "rolled back"
+      ],
+      "correctIndex": 0,
+      "explanation": "Decisão condicional futura → will rollback.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-011",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Will) / Interrogative) _______ the platform _______ (support) multi-factor authentication next quarter?",
+      "options": [
+        "Will / support",
+        "Will / supports",
+        "Is / support",
+        "Will / supporting"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-012",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Will) / Interrogative) _______ the DevOps team _______ (notify) everyone before the maintenance window?",
+      "options": [
+        "Will / notify",
+        "Will / notifies",
+        "Are / notify",
+        "Will / notified"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will + base verb (notify).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-013",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Will) / Interrogative) _______ the API _______ (handle) more concurrent users after the upgrade?",
+      "options": [
+        "Will / handle",
+        "Will / handles",
+        "Is / handle",
+        "Will / handling"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will + handle.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-014",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Future (Will) / Interrogative) _______ she _______ (fix) the regression before the release?",
+      "options": [
+        "Will / fix",
+        "Will / fixes",
+        "Is / fix",
+        "Will / fixed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will + fix.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-015",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Will) / Interrogative) _______ we _______ (migrate) to the cloud provider next month?",
+      "options": [
+        "Will / migrate",
+        "Will / migrates",
+        "Are / migrate",
+        "Will / migrated"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will + migrate.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-016",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Future (Will) / Interrogative) _______ you _______ (join) the architecture review call tomorrow?",
+      "options": [
+        "Will / join",
+        "Will / joins",
+        "Are / join",
+        "Do / join"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will you join...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-017",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Will) / Affirmative) The platform _______ _______ (notify) all users before the scheduled maintenance.",
+      "options": [
+        "will / notify",
+        "will / notifies",
+        "is / notifying",
+        "will / notified"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will + notify (base form).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-018",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Will) / Affirmative) The release manager _______ _______ (send) a status update before the deployment window.",
+      "options": [
+        "will / send",
+        "will / sends",
+        "is / send",
+        "will / sent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will + send.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-019",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "(Future (Will) / Affirmative) She _______ _______ (fix) the regression before the release.",
+      "options": [
+        "will / fix",
+        "will / fixes",
+        "is / fix",
+        "will / fixed"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will + fix (base form).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-020",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Will) / Negative) The platform _______ _______ (notify) users without prior approval.",
+      "options": [
+        "will / not notify",
+        "will / not notifies",
+        "is / not notify",
+        "will / not notified"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will not + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-021",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Will) / Negative) _______ the API _______ (handle) that traffic after the upgrade?",
+      "options": [
+        "Will / not handle",
+        "Will / not handles",
+        "Is / not handle",
+        "Will / not handling"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will not handle.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-022",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "(Future (Will) / Negative) We _______ _______ (rollback) unless the tests pass.",
+      "options": [
+        "will / not rollback",
+        "will / not rollbacks",
+        "are / not rollback",
+        "will / not rolled back"
+      ],
+      "correctIndex": 0,
+      "explanation": "Will not rollback.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-023",
+      "moduleId": "future-will",
+      "lessonId": "future-will-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I ___ review your pull request.",
+      "options": [
+        "going",
+        "would",
+        "will",
+        "am"
+      ],
+      "correctIndex": 2,
+      "explanation": "I will review (promessa).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-024",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "She ___ not approve without tests.",
+      "options": [
+        "won't",
+        "will",
+        "is",
+        "does"
+      ],
+      "correctIndex": 1,
+      "explanation": "She will not / won't.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-025",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "prompt": "___ the build pass tomorrow?",
+      "options": [
+        "Is",
+        "Does",
+        "Are",
+        "Will"
+      ],
+      "correctIndex": 3,
+      "explanation": "Will the build pass...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-026",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "They ___ probably ship the hotfix tonight.",
+      "options": [
+        "do",
+        "going",
+        "will",
+        "are"
+      ],
+      "correctIndex": 2,
+      "explanation": "Will probably ship.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-027",
+      "moduleId": "future-will",
+      "lessonId": "future-will-07",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "I ___ rollback the release. (decisão agora)",
+      "options": [
+        "would",
+        "will",
+        "am going to",
+        "go"
+      ],
+      "correctIndex": 1,
+      "explanation": "Decisão espontânea → I'll rollback.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-028",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "Next sprint, she _______ (refactor) the legacy authentication module.",
+      "options": [
+        "refactors",
+        "is refactoring",
+        "refactored",
+        "will refactor"
+      ],
+      "correctIndex": 3,
+      "explanation": "Plano/decisão futura → will refactor.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-029",
+      "moduleId": "future-will",
+      "lessonId": "future-will-06",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "I ___ help you debug this issue.",
+      "options": [
+        "going",
+        "would",
+        "will",
+        "am"
+      ],
+      "correctIndex": 2,
+      "explanation": "Promessa espontânea → will.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-030",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "prompt": "The release ___ probably roll out tonight.",
+      "options": [
+        "going",
+        "will",
+        "is",
+        "does"
+      ],
+      "correctIndex": 1,
+      "explanation": "Previsão → will roll out.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-031",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "___ the CI pipeline pass on the next run?",
+      "options": [
+        "Is",
+        "Does",
+        "Are",
+        "Will"
+      ],
+      "correctIndex": 3,
+      "explanation": "Will the CI pipeline pass...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-mu-032",
+      "moduleId": "future-will",
+      "lessonId": "future-will-07",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "prompt": "If the tests fail again, we _______ (rollback) the deployment immediately.",
+      "options": [
+        "are rolling back",
+        "rolled back",
+        "will rollback",
+        "rollback"
+      ],
+      "correctIndex": 2,
+      "explanation": "Decisão condicional futura → will rollback.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-001",
+      "moduleId": "future-will",
+      "lessonId": "future-will-06",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou corrigir esse bug agora.",
+      "acceptedAnswers": [
+        "I will fix this bug now.",
+        "I'll fix this bug now."
+      ],
+      "explanation": "I will fix this bug.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-002",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The pipeline will fail without coverage.",
+      "acceptedAnswers": [
+        "O pipeline vai falhar sem cobertura.",
+        "A pipeline falhará sem cobertura."
+      ],
+      "explanation": "Previsão.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-003",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Não vou esquecer de rodar os testes.",
+      "acceptedAnswers": [
+        "I won't forget to run the tests.",
+        "I will not forget to run the tests."
+      ],
+      "explanation": "Won't forget.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-004",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Will you join the architecture call?",
+      "acceptedAnswers": [
+        "Você vai entrar na call de arquitetura?",
+        "Você participará da call de arquitetura?"
+      ],
+      "explanation": "Will you join...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-005",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Acho que o deploy vai funcionar.",
+      "acceptedAnswers": [
+        "I think the deploy will work.",
+        "I think the deploy'll work."
+      ],
+      "explanation": "I think the deploy will work.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-006",
+      "moduleId": "future-will",
+      "lessonId": "future-will-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou revisar seu pull request agora.",
+      "acceptedAnswers": [
+        "I will review your pull request now.",
+        "I'll review your pull request now."
+      ],
+      "explanation": "Decisão instantânea → will.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-007",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The build will fail without tests.",
+      "acceptedAnswers": [
+        "O build vai falhar sem testes.",
+        "A build falhará sem testes."
+      ],
+      "explanation": "Previsão.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-008",
+      "moduleId": "future-will",
+      "lessonId": "future-will-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou corrigir esse bug agora.",
+      "acceptedAnswers": [
+        "I will fix this bug now.",
+        "I'll fix this bug now."
+      ],
+      "explanation": "I will fix this bug.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-009",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The pipeline will fail without coverage.",
+      "acceptedAnswers": [
+        "O pipeline vai falhar sem cobertura.",
+        "A pipeline falhará sem cobertura."
+      ],
+      "explanation": "Previsão.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-010",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Não vou esquecer de rodar os testes.",
+      "acceptedAnswers": [
+        "I won't forget to run the tests.",
+        "I will not forget to run the tests."
+      ],
+      "explanation": "Won't forget.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-011",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Will you join the architecture call?",
+      "acceptedAnswers": [
+        "Você vai entrar na call de arquitetura?",
+        "Você participará da call de arquitetura?"
+      ],
+      "explanation": "Will you join...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-012",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Acho que o deploy vai funcionar.",
+      "acceptedAnswers": [
+        "I think the deploy will work.",
+        "I think the deploy'll work."
+      ],
+      "explanation": "I think the deploy will work.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-013",
+      "moduleId": "future-will",
+      "lessonId": "future-will-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou revisar seu pull request agora.",
+      "acceptedAnswers": [
+        "I will review your pull request now.",
+        "I'll review your pull request now."
+      ],
+      "explanation": "Decisão instantânea → will.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-014",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The build will fail without tests.",
+      "acceptedAnswers": [
+        "O build vai falhar sem testes.",
+        "A build falhará sem testes."
+      ],
+      "explanation": "Previsão.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-015",
+      "moduleId": "future-will",
+      "lessonId": "future-will-06",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou corrigir esse bug agora.",
+      "acceptedAnswers": [
+        "I will fix this bug now.",
+        "I'll fix this bug now."
+      ],
+      "explanation": "I will fix this bug.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-016",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The pipeline will fail without coverage.",
+      "acceptedAnswers": [
+        "O pipeline vai falhar sem cobertura.",
+        "A pipeline falhará sem cobertura."
+      ],
+      "explanation": "Previsão.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-017",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Não vou esquecer de rodar os testes.",
+      "acceptedAnswers": [
+        "I won't forget to run the tests.",
+        "I will not forget to run the tests."
+      ],
+      "explanation": "Won't forget.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-018",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Will you join the architecture call?",
+      "acceptedAnswers": [
+        "Você vai entrar na call de arquitetura?",
+        "Você participará da call de arquitetura?"
+      ],
+      "explanation": "Will you join...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-019",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Acho que o deploy vai funcionar.",
+      "acceptedAnswers": [
+        "I think the deploy will work.",
+        "I think the deploy'll work."
+      ],
+      "explanation": "I think the deploy will work.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-020",
+      "moduleId": "future-will",
+      "lessonId": "future-will-07",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou revisar seu pull request agora.",
+      "acceptedAnswers": [
+        "I will review your pull request now.",
+        "I'll review your pull request now."
+      ],
+      "explanation": "Decisão instantânea → will.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-021",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The build will fail without tests.",
+      "acceptedAnswers": [
+        "O build vai falhar sem testes.",
+        "A build falhará sem testes."
+      ],
+      "explanation": "Previsão.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-022",
+      "moduleId": "future-will",
+      "lessonId": "future-will-06",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou corrigir esse bug agora.",
+      "acceptedAnswers": [
+        "I will fix this bug now.",
+        "I'll fix this bug now."
+      ],
+      "explanation": "I will fix this bug.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-023",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The pipeline will fail without coverage.",
+      "acceptedAnswers": [
+        "O pipeline vai falhar sem cobertura.",
+        "A pipeline falhará sem cobertura."
+      ],
+      "explanation": "Previsão.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-024",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Não vou esquecer de rodar os testes.",
+      "acceptedAnswers": [
+        "I won't forget to run the tests.",
+        "I will not forget to run the tests."
+      ],
+      "explanation": "Won't forget.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-025",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "Will you join the architecture call?",
+      "acceptedAnswers": [
+        "Você vai entrar na call de arquitetura?",
+        "Você participará da call de arquitetura?"
+      ],
+      "explanation": "Will you join...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-026",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Acho que o deploy vai funcionar.",
+      "acceptedAnswers": [
+        "I think the deploy will work.",
+        "I think the deploy'll work."
+      ],
+      "explanation": "I think the deploy will work.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-027",
+      "moduleId": "future-will",
+      "lessonId": "future-will-07",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou revisar seu pull request agora.",
+      "acceptedAnswers": [
+        "I will review your pull request now.",
+        "I'll review your pull request now."
+      ],
+      "explanation": "Decisão instantânea → will.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-028",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The build will fail without tests.",
+      "acceptedAnswers": [
+        "O build vai falhar sem testes.",
+        "A build falhará sem testes."
+      ],
+      "explanation": "Previsão.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-029",
+      "moduleId": "future-will",
+      "lessonId": "future-will-06",
+      "type": "translation",
+      "difficulty": "medium",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Vou corrigir esse bug agora.",
+      "acceptedAnswers": [
+        "I will fix this bug now.",
+        "I'll fix this bug now."
+      ],
+      "explanation": "I will fix this bug.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-030",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "translation",
+      "difficulty": "hard",
+      "prompt": "Traduza para o português:",
+      "direction": "en_to_pt",
+      "sourceText": "The pipeline will fail without coverage.",
+      "acceptedAnswers": [
+        "O pipeline vai falhar sem cobertura.",
+        "A pipeline falhará sem cobertura."
+      ],
+      "explanation": "Previsão.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-tr-031",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "translation",
+      "difficulty": "easy",
+      "prompt": "Traduza para o inglês:",
+      "direction": "pt_to_en",
+      "sourceText": "Não vou esquecer de rodar os testes.",
+      "acceptedAnswers": [
+        "I won't forget to run the tests.",
+        "I will not forget to run the tests."
+      ],
+      "explanation": "Won't forget.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-001",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "will",
+        "I",
+        "help",
+        "you",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "will",
+        "help",
+        "you",
+        "."
+      ],
+      "explanation": "I will help you.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-002",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Will",
+        "you",
+        "join",
+        "us",
+        "?"
+      ],
+      "correctOrder": [
+        "Will",
+        "you",
+        "join",
+        "us",
+        "?"
+      ],
+      "explanation": "Will you join us?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-003",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "will",
+        "call",
+        "you",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "will",
+        "call",
+        "you",
+        "."
+      ],
+      "explanation": "She will call you.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-004",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "won't",
+        "come",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "won't",
+        "come",
+        "."
+      ],
+      "explanation": "They won't come.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-005",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "It",
+        "will",
+        "rain",
+        "tomorrow",
+        "."
+      ],
+      "correctOrder": [
+        "It",
+        "will",
+        "rain",
+        "tomorrow",
+        "."
+      ],
+      "explanation": "It will rain tomorrow.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-006",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "will",
+        "She",
+        "fix",
+        "the",
+        "regression",
+        "today",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "will",
+        "fix",
+        "the",
+        "regression",
+        "today",
+        "."
+      ],
+      "explanation": "She will fix...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-007",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "Will",
+        "you",
+        "join",
+        "the",
+        "code",
+        "review",
+        "?"
+      ],
+      "correctOrder": [
+        "Will",
+        "you",
+        "join",
+        "the",
+        "code",
+        "review",
+        "?"
+      ],
+      "explanation": "Will you join...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-008",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "you",
+        "help",
+        "I",
+        "will"
+      ],
+      "correctOrder": [
+        "I",
+        "will",
+        "help",
+        "you",
+        "."
+      ],
+      "explanation": "I will help you.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-009",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Will",
+        "you",
+        "join",
+        "us",
+        "?"
+      ],
+      "correctOrder": [
+        "Will",
+        "you",
+        "join",
+        "us",
+        "?"
+      ],
+      "explanation": "Will you join us?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-010",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "you",
+        "call",
+        "will",
+        "She"
+      ],
+      "correctOrder": [
+        "She",
+        "will",
+        "call",
+        "you",
+        "."
+      ],
+      "explanation": "She will call you.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-011",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "won't",
+        "come",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "won't",
+        "come",
+        "."
+      ],
+      "explanation": "They won't come.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-012",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "tomorrow",
+        "rain",
+        "will",
+        "It"
+      ],
+      "correctOrder": [
+        "It",
+        "will",
+        "rain",
+        "tomorrow",
+        "."
+      ],
+      "explanation": "It will rain tomorrow.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-013",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "will",
+        "She",
+        "fix",
+        "the",
+        "regression",
+        "today",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "will",
+        "fix",
+        "the",
+        "regression",
+        "today",
+        "."
+      ],
+      "explanation": "She will fix...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-014",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "review",
+        "code",
+        "the",
+        "join",
+        "you",
+        "Will"
+      ],
+      "correctOrder": [
+        "Will",
+        "you",
+        "join",
+        "the",
+        "code",
+        "review",
+        "?"
+      ],
+      "explanation": "Will you join...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-015",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "will",
+        "I",
+        "help",
+        "you",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "will",
+        "help",
+        "you",
+        "."
+      ],
+      "explanation": "I will help you.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-016",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "us",
+        "join",
+        "you",
+        "Will"
+      ],
+      "correctOrder": [
+        "Will",
+        "you",
+        "join",
+        "us",
+        "?"
+      ],
+      "explanation": "Will you join us?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-017",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "will",
+        "call",
+        "you",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "will",
+        "call",
+        "you",
+        "."
+      ],
+      "explanation": "She will call you.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-018",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "come",
+        "won't",
+        "They"
+      ],
+      "correctOrder": [
+        "They",
+        "won't",
+        "come",
+        "."
+      ],
+      "explanation": "They won't come.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-019",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "It",
+        "will",
+        "rain",
+        "tomorrow",
+        "."
+      ],
+      "correctOrder": [
+        "It",
+        "will",
+        "rain",
+        "tomorrow",
+        "."
+      ],
+      "explanation": "It will rain tomorrow.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-020",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "today",
+        "regression",
+        "the",
+        "fix",
+        "She",
+        "will"
+      ],
+      "correctOrder": [
+        "She",
+        "will",
+        "fix",
+        "the",
+        "regression",
+        "today",
+        "."
+      ],
+      "explanation": "She will fix...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-021",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "Will",
+        "you",
+        "join",
+        "the",
+        "code",
+        "review",
+        "?"
+      ],
+      "correctOrder": [
+        "Will",
+        "you",
+        "join",
+        "the",
+        "code",
+        "review",
+        "?"
+      ],
+      "explanation": "Will you join...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-022",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "you",
+        "help",
+        "I",
+        "will"
+      ],
+      "correctOrder": [
+        "I",
+        "will",
+        "help",
+        "you",
+        "."
+      ],
+      "explanation": "I will help you.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-023",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "Will",
+        "you",
+        "join",
+        "us",
+        "?"
+      ],
+      "correctOrder": [
+        "Will",
+        "you",
+        "join",
+        "us",
+        "?"
+      ],
+      "explanation": "Will you join us?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-024",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "you",
+        "call",
+        "will",
+        "She"
+      ],
+      "correctOrder": [
+        "She",
+        "will",
+        "call",
+        "you",
+        "."
+      ],
+      "explanation": "She will call you.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-025",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "They",
+        "won't",
+        "come",
+        "."
+      ],
+      "correctOrder": [
+        "They",
+        "won't",
+        "come",
+        "."
+      ],
+      "explanation": "They won't come.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-026",
+      "moduleId": "future-will",
+      "lessonId": "future-will-05",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        ".",
+        "tomorrow",
+        "rain",
+        "will",
+        "It"
+      ],
+      "correctOrder": [
+        "It",
+        "will",
+        "rain",
+        "tomorrow",
+        "."
+      ],
+      "explanation": "It will rain tomorrow.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-027",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "will",
+        "She",
+        "fix",
+        "the",
+        "regression",
+        "today",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "will",
+        "fix",
+        "the",
+        "regression",
+        "today",
+        "."
+      ],
+      "explanation": "She will fix...",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-028",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "review",
+        "code",
+        "the",
+        "join",
+        "you",
+        "Will"
+      ],
+      "correctOrder": [
+        "Will",
+        "you",
+        "join",
+        "the",
+        "code",
+        "review",
+        "?"
+      ],
+      "explanation": "Will you join...?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-029",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "medium",
+      "prompt": "Ordene:",
+      "words": [
+        "will",
+        "I",
+        "help",
+        "you",
+        "."
+      ],
+      "correctOrder": [
+        "I",
+        "will",
+        "help",
+        "you",
+        "."
+      ],
+      "explanation": "I will help you.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-030",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "word_order",
+      "difficulty": "hard",
+      "prompt": "Ordene:",
+      "words": [
+        "?",
+        "us",
+        "join",
+        "you",
+        "Will"
+      ],
+      "correctOrder": [
+        "Will",
+        "you",
+        "join",
+        "us",
+        "?"
+      ],
+      "explanation": "Will you join us?",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-wo-031",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "word_order",
+      "difficulty": "easy",
+      "prompt": "Ordene:",
+      "words": [
+        "She",
+        "will",
+        "call",
+        "you",
+        "."
+      ],
+      "correctOrder": [
+        "She",
+        "will",
+        "call",
+        "you",
+        "."
+      ],
+      "explanation": "She will call you.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-001",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She will goes home.",
+      "correctSentence": "She will go home.",
+      "explanation": "Will + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-002",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Will she comes?",
+      "correctSentence": "Will she come?",
+      "explanation": "Will + base (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-003",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I will to help you.",
+      "correctSentence": "I will help you.",
+      "explanation": "Sem to após will.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-004",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They will not comes.",
+      "correctSentence": "They will not come.",
+      "explanation": "Will not + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-005",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He wills call you.",
+      "correctSentence": "He will call you.",
+      "explanation": "Will não flexiona.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-006",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The team will deploys tonight.",
+      "correctSentence": "The team will deploy tonight.",
+      "explanation": "Will + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-007",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Will she merges the branch?",
+      "correctSentence": "Will she merge the branch?",
+      "explanation": "Will + merge (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-008",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She will goes home.",
+      "correctSentence": "She will go home.",
+      "explanation": "Will + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-009",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Will she comes?",
+      "correctSentence": "Will she come?",
+      "explanation": "Will + base (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-010",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I will to help you.",
+      "correctSentence": "I will help you.",
+      "explanation": "Sem to após will.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-011",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They will not comes.",
+      "correctSentence": "They will not come.",
+      "explanation": "Will not + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-012",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He wills call you.",
+      "correctSentence": "He will call you.",
+      "explanation": "Will não flexiona.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-013",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The team will deploys tonight.",
+      "correctSentence": "The team will deploy tonight.",
+      "explanation": "Will + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-014",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Will she merges the branch?",
+      "correctSentence": "Will she merge the branch?",
+      "explanation": "Will + merge (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-015",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She will goes home.",
+      "correctSentence": "She will go home.",
+      "explanation": "Will + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-016",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Will she comes?",
+      "correctSentence": "Will she come?",
+      "explanation": "Will + base (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-017",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I will to help you.",
+      "correctSentence": "I will help you.",
+      "explanation": "Sem to após will.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-018",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They will not comes.",
+      "correctSentence": "They will not come.",
+      "explanation": "Will not + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-019",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He wills call you.",
+      "correctSentence": "He will call you.",
+      "explanation": "Will não flexiona.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-020",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The team will deploys tonight.",
+      "correctSentence": "The team will deploy tonight.",
+      "explanation": "Will + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-021",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Will she merges the branch?",
+      "correctSentence": "Will she merge the branch?",
+      "explanation": "Will + merge (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-022",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She will goes home.",
+      "correctSentence": "She will go home.",
+      "explanation": "Will + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-023",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Will she comes?",
+      "correctSentence": "Will she come?",
+      "explanation": "Will + base (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-024",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I will to help you.",
+      "correctSentence": "I will help you.",
+      "explanation": "Sem to após will.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-025",
+      "moduleId": "future-will",
+      "lessonId": "future-will-03",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "They will not comes.",
+      "correctSentence": "They will not come.",
+      "explanation": "Will not + base.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-026",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "He wills call you.",
+      "correctSentence": "He will call you.",
+      "explanation": "Will não flexiona.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-027",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "The team will deploys tonight.",
+      "correctSentence": "The team will deploy tonight.",
+      "explanation": "Will + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-028",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Will she merges the branch?",
+      "correctSentence": "Will she merge the branch?",
+      "explanation": "Will + merge (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-029",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "medium",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "She will goes home.",
+      "correctSentence": "She will go home.",
+      "explanation": "Will + base verb.",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-030",
+      "moduleId": "future-will",
+      "lessonId": "future-will-04",
+      "type": "error_identification",
+      "difficulty": "hard",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "Will she comes?",
+      "correctSentence": "Will she come?",
+      "explanation": "Will + base (sem -s).",
+      "xpReward": 10
+    },
+    {
+      "id": "future-will-er-031",
+      "moduleId": "future-will",
+      "lessonId": "future-will-02",
+      "type": "error_identification",
+      "difficulty": "easy",
+      "prompt": "Identifique e corrija o erro na frase:",
+      "incorrectSentence": "I will to help you.",
+      "correctSentence": "I will help you.",
+      "explanation": "Sem to após will.",
+      "xpReward": 10
+    }
+  ]
+}

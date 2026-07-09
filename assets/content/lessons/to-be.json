@@ -1,0 +1,264 @@
+{
+  "lessons": [
+    {
+      "id": "to-be-01",
+      "moduleId": "to-be",
+      "title": "Introdução ao To Be",
+      "order": 1,
+      "explanation": "O verbo to be (ser/estar) é o verbo mais fundamental do inglês. Ele conecta o sujeito a uma característica, estado ou identidade.",
+      "structure": "Subject + am/is/are + complement",
+      "examples": [
+        {
+          "en": "I am a student.",
+          "pt": "Eu sou estudante."
+        },
+        {
+          "en": "She is happy.",
+          "pt": "Ela está feliz."
+        },
+        {
+          "en": "They are friends.",
+          "pt": "Eles são amigos."
+        }
+      ],
+      "commonMistakes": [
+        "Nunca omita o to be: *I student* → I am a student.",
+        "Use is com he/she/it, não are."
+      ]
+    },
+    {
+      "id": "to-be-02",
+      "moduleId": "to-be",
+      "title": "Forma afirmativa",
+      "order": 2,
+      "explanation": "Na afirmativa, usamos am com I, is com he/she/it, e are com you/we/they.",
+      "structure": "I + am | He/She/It + is | You/We/They + are",
+      "examples": [
+        {
+          "en": "I am tired.",
+          "pt": "Eu estou cansado."
+        },
+        {
+          "en": "He is a doctor.",
+          "pt": "Ele é médico."
+        },
+        {
+          "en": "We are ready.",
+          "pt": "Nós estamos prontos."
+        }
+      ],
+      "commonMistakes": [
+        "He/She/It exige is, nunca are.",
+        "I sempre usa am, nunca is ou are."
+      ]
+    },
+    {
+      "id": "to-be-03",
+      "moduleId": "to-be",
+      "title": "Forma negativa",
+      "order": 3,
+      "explanation": "A negativa adiciona not após o verbo: am not, is not (isn't), are not (aren't).",
+      "structure": "Subject + am/is/are + not + complement",
+      "examples": [
+        {
+          "en": "I am not late.",
+          "pt": "Eu não estou atrasado."
+        },
+        {
+          "en": "She isn't here.",
+          "pt": "Ela não está aqui."
+        },
+        {
+          "en": "They aren't students.",
+          "pt": "Eles não são estudantes."
+        }
+      ],
+      "commonMistakes": [
+        "Não use don't com to be — use isn't/aren't.",
+        "I am not (não I not am)."
+      ]
+    },
+    {
+      "id": "to-be-04",
+      "moduleId": "to-be",
+      "title": "Forma interrogativa",
+      "order": 4,
+      "explanation": "Inverte-se a ordem: Am I? Is he? Are they?",
+      "structure": "Am/Is/Are + subject + complement?",
+      "examples": [
+        {
+          "en": "Are you okay?",
+          "pt": "Você está bem?"
+        },
+        {
+          "en": "Is he from Brazil?",
+          "pt": "Ele é do Brasil?"
+        },
+        {
+          "en": "Am I right?",
+          "pt": "Estou certo?"
+        }
+      ],
+      "commonMistakes": [
+        "A palavra interrogativa vem no início.",
+        "Não use do/does com to be."
+      ]
+    },
+    {
+      "id": "to-be-05",
+      "moduleId": "to-be",
+      "title": "To Be com adjetivos",
+      "order": 5,
+      "explanation": "Adjetivos descrevem estados ou qualidades e vêm após o to be, sem mudar de forma.",
+      "structure": "Subject + am/is/are + adjective",
+      "examples": [
+        {
+          "en": "The coffee is hot.",
+          "pt": "O café está quente."
+        },
+        {
+          "en": "We are busy.",
+          "pt": "Nós estamos ocupados."
+        },
+        {
+          "en": "It is important.",
+          "pt": "Isso é importante."
+        }
+      ],
+      "commonMistakes": [
+        "Adjetivos não flexionam em número.",
+        "Não use very antes de is/are sem o adjetivo."
+      ]
+    },
+    {
+      "id": "to-be-06",
+      "moduleId": "to-be",
+      "title": "To Be com profissões e nacionalidades",
+      "order": 6,
+      "explanation": "Profissões e nacionalidades usam artigo a/an antes do substantivo.",
+      "structure": "Subject + am/is/are + a/an + noun",
+      "examples": [
+        {
+          "en": "She is an engineer.",
+          "pt": "Ela é engenheira."
+        },
+        {
+          "en": "I am a Brazilian.",
+          "pt": "Eu sou brasileiro."
+        },
+        {
+          "en": "He is a teacher.",
+          "pt": "Ele é professor."
+        }
+      ],
+      "commonMistakes": [
+        "Use an antes de vogal: an engineer.",
+        "Profissões em inglês não têm gênero."
+      ]
+    },
+    {
+      "id": "to-be-07",
+      "moduleId": "to-be",
+      "title": "To Be com lugares",
+      "order": 7,
+      "explanation": "Para indicar localização, usamos preposições in, on ou at após o to be.",
+      "structure": "Subject + am/is/are + in/on/at + place",
+      "examples": [
+        {
+          "en": "I am at home.",
+          "pt": "Estou em casa."
+        },
+        {
+          "en": "She is in the office.",
+          "pt": "Ela está no escritório."
+        },
+        {
+          "en": "They are at school.",
+          "pt": "Eles estão na escola."
+        }
+      ],
+      "commonMistakes": [
+        "At home (não in home).",
+        "In the office (com the)."
+      ]
+    },
+    {
+      "id": "to-be-08",
+      "moduleId": "to-be",
+      "title": "Contrações",
+      "order": 8,
+      "explanation": "Contrações são comuns na fala: I'm, you're, he's, isn't, aren't.",
+      "structure": "I'm = I am | isn't = is not | they're = they are",
+      "examples": [
+        {
+          "en": "I'm fine, thanks.",
+          "pt": "Estou bem, obrigado."
+        },
+        {
+          "en": "He's not here.",
+          "pt": "Ele não está aqui."
+        },
+        {
+          "en": "We're ready.",
+          "pt": "Estamos prontos."
+        }
+      ],
+      "commonMistakes": [
+        "Em textos formais, evite contrações.",
+        "Your're não existe — use you're."
+      ]
+    },
+    {
+      "id": "to-be-09",
+      "moduleId": "to-be",
+      "title": "To Be vs outros verbos",
+      "order": 9,
+      "explanation": "Português usa \"estar\" e \"ser\"; inglês usa to be para ambos. Não confunda com have ou action verbs.",
+      "structure": "Estado/identidade → to be | Posse → have | Ação → verbos comuns",
+      "examples": [
+        {
+          "en": "I am hungry. (not I have hungry)",
+          "pt": "Estou com fome."
+        },
+        {
+          "en": "She is 25 years old.",
+          "pt": "Ela tem 25 anos."
+        },
+        {
+          "en": "They are at the park.",
+          "pt": "Eles estão no parque."
+        }
+      ],
+      "commonMistakes": [
+        "Idade usa to be: She is 25.",
+        "Fome/sede: I am hungry/thirsty."
+      ]
+    },
+    {
+      "id": "to-be-10",
+      "moduleId": "to-be",
+      "title": "Revisão do To Be",
+      "order": 10,
+      "explanation": "Revise afirmativa, negativa, interrogativa e usos com adjetivos, profissões e lugares.",
+      "structure": "Am/Is/Are + (not) + complement",
+      "examples": [
+        {
+          "en": "Isn't she a nurse?",
+          "pt": "Ela não é enfermeira?"
+        },
+        {
+          "en": "We aren't late.",
+          "pt": "Não estamos atrasados."
+        },
+        {
+          "en": "Are they at work?",
+          "pt": "Eles estão no trabalho?"
+        }
+      ],
+      "commonMistakes": [
+        "Revise contrações e preposições.",
+        "Pratique todas as três formas."
+      ]
+    }
+  ]
+}

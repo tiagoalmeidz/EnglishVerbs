@@ -1,0 +1,204 @@
+{
+  "lessons": [
+    {
+      "id": "present-perfect-01",
+      "moduleId": "present-perfect",
+      "title": "Introdução ao Present Perfect",
+      "order": 1,
+      "explanation": "Conecta passado ao presente: experiências, resultados ou ações recentes.",
+      "structure": "Subject + have/has + past participle",
+      "examples": [
+        {
+          "en": "I have visited London.",
+          "pt": "Visitei Londres (tenho essa experiência)."
+        }
+      ],
+      "commonMistakes": [
+        "Momento exato não importa.",
+        "Foco na conexão com agora."
+      ]
+    },
+    {
+      "id": "present-perfect-02",
+      "moduleId": "present-perfect",
+      "title": "Forma afirmativa",
+      "order": 2,
+      "explanation": "Have (I/you/we/they) ou has (he/she/it) + past participle.",
+      "structure": "I/You/We/They + have + pp | He/She/It + has + pp",
+      "examples": [
+        {
+          "en": "She has finished.",
+          "pt": "Ela terminou."
+        },
+        {
+          "en": "We have eaten.",
+          "pt": "Nós comemos."
+        }
+      ],
+      "commonMistakes": [
+        "Has com he/she/it.",
+        "Past participle: done, seen, gone."
+      ]
+    },
+    {
+      "id": "present-perfect-03",
+      "moduleId": "present-perfect",
+      "title": "Forma negativa",
+      "order": 3,
+      "explanation": "Haven't / hasn't + past participle.",
+      "structure": "Subject + have/has + not + past participle",
+      "examples": [
+        {
+          "en": "I haven't seen him.",
+          "pt": "Não o vi."
+        },
+        {
+          "en": "She hasn't arrived.",
+          "pt": "Ela não chegou."
+        }
+      ],
+      "commonMistakes": [
+        "Haven't seen (não haven't saw).",
+        "Hasn't + pp."
+      ]
+    },
+    {
+      "id": "present-perfect-04",
+      "moduleId": "present-perfect",
+      "title": "Forma interrogativa",
+      "order": 4,
+      "explanation": "Have/Has + subject + past participle?",
+      "structure": "Have/Has + subject + past participle?",
+      "examples": [
+        {
+          "en": "Have you ever been to Japan?",
+          "pt": "Você já foi ao Japão?"
+        },
+        {
+          "en": "Has she called?",
+          "pt": "Ela ligou?"
+        }
+      ],
+      "commonMistakes": [
+        "Have you finished?",
+        "Has he gone?"
+      ]
+    },
+    {
+      "id": "present-perfect-05",
+      "moduleId": "present-perfect",
+      "title": "Experiências de vida",
+      "order": 5,
+      "explanation": "Ever, never, before indicam experiências.",
+      "structure": "Have/Has + ever/never + past participle",
+      "examples": [
+        {
+          "en": "I have never tried sushi.",
+          "pt": "Nunca experimentei sushi."
+        }
+      ],
+      "commonMistakes": [
+        "Ever em perguntas.",
+        "Never = nunca (negativo)."
+      ]
+    },
+    {
+      "id": "present-perfect-06",
+      "moduleId": "present-perfect",
+      "title": "Ações recentes",
+      "order": 6,
+      "explanation": "Just, already, yet para ações recentes ou pendentes.",
+      "structure": "Have/Has + just/already/yet + past participle",
+      "examples": [
+        {
+          "en": "She has just left.",
+          "pt": "Ela acabou de sair."
+        },
+        {
+          "en": "Have you finished yet?",
+          "pt": "Já terminou?"
+        }
+      ],
+      "commonMistakes": [
+        "Just = acabou de.",
+        "Yet em perguntas/negativas."
+      ]
+    },
+    {
+      "id": "present-perfect-07",
+      "moduleId": "present-perfect",
+      "title": "Resultado no presente",
+      "order": 7,
+      "explanation": "Ação passada com efeito agora.",
+      "structure": "Have/Has + past participle (present result)",
+      "examples": [
+        {
+          "en": "I have lost my keys.",
+          "pt": "Perdi minhas chaves (ainda não as tenho)."
+        }
+      ],
+      "commonMistakes": [
+        "Resultado visível agora.",
+        "Lost → still don't have keys."
+      ]
+    },
+    {
+      "id": "present-perfect-08",
+      "moduleId": "present-perfect",
+      "title": "Past participle irregular",
+      "order": 8,
+      "explanation": "Memorize: go→gone, see→seen, do→done, eat→eaten.",
+      "structure": "Regular: verb+ed | Irregular: unique form",
+      "examples": [
+        {
+          "en": "He has gone home.",
+          "pt": "Ele foi para casa."
+        },
+        {
+          "en": "They have eaten.",
+          "pt": "Eles comeram."
+        }
+      ],
+      "commonMistakes": [
+        "Go → gone (não went).",
+        "See → seen."
+      ]
+    },
+    {
+      "id": "present-perfect-09",
+      "moduleId": "present-perfect",
+      "title": "Present Perfect vs Simple Past",
+      "order": 9,
+      "explanation": "Perfect: sem tempo definido. Past: yesterday, last week.",
+      "structure": "Perfect: I have seen it | Past: I saw it yesterday",
+      "examples": [
+        {
+          "en": "I have lived here for 5 years.",
+          "pt": "Moro aqui há 5 anos."
+        }
+      ],
+      "commonMistakes": [
+        "For/since → often Perfect.",
+        "Yesterday → Simple Past."
+      ]
+    },
+    {
+      "id": "present-perfect-10",
+      "moduleId": "present-perfect",
+      "title": "Revisão do Present Perfect",
+      "order": 10,
+      "explanation": "Consolide have/has + pp, ever/never, just/already/yet.",
+      "structure": "Have/Has + (not) + past participle",
+      "examples": [
+        {
+          "en": "Has she ever been abroad?",
+          "pt": "Ela já esteve no exterior?"
+        }
+      ],
+      "commonMistakes": [
+        "Revise irregular participles.",
+        "Compare with Simple Past."
+      ]
+    }
+  ]
+}
