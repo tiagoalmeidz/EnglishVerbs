@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, OnChanges, Output } from '@angular/core';
+import { Component, EventEmitter, Input, OnChanges, Output, SimpleChanges } from '@angular/core';
 import { WordOrderExercise } from '../../../../core/models';
 
 @Component({
@@ -7,15 +7,15 @@ import { WordOrderExercise } from '../../../../core/models';
   styleUrls: ['./exercise-word-order.component.scss']
 })
 export class ExerciseWordOrderComponent implements OnChanges {
-  @Input() exercise: WordOrderExercise;
+  @Input() exercise!: WordOrderExercise;
   @Input() disabled = false;
   @Output() submitted = new EventEmitter<string[]>();
 
   pool: string[] = [];
   selected: string[] = [];
 
-  ngOnChanges(): void {
-    if (this.exercise) {
+  ngOnChanges(changes: SimpleChanges): void {
+    if (changes.exercise?.currentValue) {
       this.reset();
     }
   }
